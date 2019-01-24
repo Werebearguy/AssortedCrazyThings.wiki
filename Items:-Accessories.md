@@ -4,7 +4,6 @@ Dropped By Enemies
 * Anomalous Wings
 	* In water; acts like Flippers, allows uninhibited movement through liquid
 	* Out of water; allows for slowfall
-	* Drop from Giant Anomalocaris
 	* Source: rare drop from Giant Anomalocaris
 
 * Sigil of Emergency
