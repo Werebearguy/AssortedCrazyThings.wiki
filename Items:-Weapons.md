@@ -24,7 +24,7 @@ Crafted by Players
 
 * Pocket Sand
 	* 1 throwing damage
-	* 4* critical strike chance
+	* 4% critical strike chance
 	* Slow speed
 	* Very weak knockback
 	* Throw a clump of sand at an enemy to confuse it
