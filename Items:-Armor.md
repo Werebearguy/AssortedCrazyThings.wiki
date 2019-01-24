@@ -8,5 +8,6 @@ Vanity, Dropped By Enemies
 ------------
 Vanity, Not Yet Implemented
 ------------
-* Henkam Mask
+* Pretty Mask
 	* "Goes well with a red scarf, red gloves, and red boots"
+
