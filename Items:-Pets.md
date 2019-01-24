@@ -1,6 +1,4 @@
-------------
-Caught With Bug Net
-------------
+## Caught With Bug Net
 * Bottled Black Slime, caught with a Bug Net whenever you see a black Cute Slime
 * Bottled Blue Slime, caught with a Bug Net whenever you see a blue Cute Slime
 * Bottled Christmas Slime, caught with a Bug Net whenever you see a Christmas Cute Slime
@@ -12,18 +10,15 @@ Caught With Bug Net
 * Cute Gastropod, caught with a net in the Hallow
 * Young Harpy, caught with a net in the Sky
 
-------------
-Dropped By Enemies
-------------
+## Dropped By Enemies
 * Baby Ocram, rare drop from Spawn of Ocram
 * Mini Megalodon, guaranteed drop from Little Megalodon
 * Origami Crane, rare drop from Foldfish
 * Small Megalodon, guaranteed drop from Megalodon
 * Goblet, rare drop from Goblin Invasions
 
-------------
-Crafted By Players
-------------
+
+## Crafted By Players
 * Alien Hornet, crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
 * Baby Crimera, crafted at a Demon Altar with Vertebrae x30
 * Baby Ichor Sticker, crafted at a Demon Altar with Vertebrae x30
@@ -37,13 +32,12 @@ Crafted By Players
 * Vampire Bat, crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Wyverntail, crafted at a Workbench with Wyverntail x1
 
-------------
-Light Pets
-------------
+## Light Pets
 * Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
 
-------------
-Expert Mode Only
-------------
+## Expert Mode Only
 * Brain of Confusion, crafted at a Demon Altar with Brain of Confusion x1
 * Demon Heart, crafted at a Demon Altar with Demon Heart x1
+
+## Not Yet Implemented
+* Abeemination +, crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
