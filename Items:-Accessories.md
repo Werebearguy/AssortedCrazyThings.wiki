@@ -4,7 +4,7 @@ Dropped By Enemies
 * Anomalous Wings
 	* In water; acts like Flippers, allows uninhibited movement through liquid
 	* Out of water; allows for slowfall
-	* Source: rare drop from Giant Anomalocaris
+	* Source: Rare drop from Giant Anomalocaris
 
 * Sigil of Emergency
 	* Summons a temporary minion to help you upon reaching critical health
@@ -14,7 +14,7 @@ Dropped By Enemies
 	* Increases your max number of minions
 		* +1 Minion slot
 	* 10% increased summon damage
-	* Source: rare drop from Soul Harvester
+	* Source: Rare drop from Soul Harvester
 
 * Sigil of Pain Suppression
 	* Drastically increases your defensde when you are at critically low health
@@ -24,7 +24,7 @@ Dropped By Enemies
 	* Has a ten minute cooldown
 		* Cooldown ticks down even when not worn or worn in the vanity slot
 		* Remaining cooldown in minutes can be seen in the tooltip
-	* Source: rare drop from Soul Harvester
+	* Source: Rare drop from Soul Harvester
 
 * Sigil of Retreat
 	* Teleports you home when health is dangerously low
@@ -33,7 +33,7 @@ Dropped By Enemies
 	* Has a ten minute cooldown
 		* Cooldown ticks down even when not worn or worn in the vanity slot
 		* Remaining cooldown in minutes can be seen in the tooltip
-	* Source: rare drop from Soul Harvester
+	* Source: Rare drop from Soul Harvester
 
 ------------
 Crafted by Player:
