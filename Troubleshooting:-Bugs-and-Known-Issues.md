@@ -1,0 +1,27 @@
+------------
+Bugs
+------------
+* Soul Harvester may behave weirdly at times
+	* Fix: You can't fix bird brains
+	
+* Soul Harvester may become stuck or act strangely under extreme circumstances
+	* Fix: break any platforms or blocks under it, causing it to fall down to a flat surface
+
+------------
+Compatibility
+------------
+* No known issues with other mods
+
+------------
+Issues
+------------
+* Cute Rainbow Slime can not wear Cute Mittens
+	* Unknown reason
+	
+* Empowerment Flask's effect resets when dodging damage
+
+* Loose Dungeon Soul does not upgrade when stored in chests prior to defeating Soul Harvester
+	* This is similar to how Etherian Mana does not disappear when in chests
+	
+* Pet vanity items are client-sided only
+	* Planned to be fixed in a future release
