@@ -5,7 +5,7 @@ Vanity, Dropped By Enemies
 * Soul Harvester Mask, rare drop from Soul Harvester
 
 ------------
-Vanity, not yet Implemented
+Vanity, Not Yet Implemented
 ------------
 * Henkam Mask
 	* Goes well with a red scarf, red gloves, and red boots
