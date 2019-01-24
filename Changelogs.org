@@ -58,6 +58,7 @@ CHANGES
 				- Seriously
 
 ADDITONS
+
 	Accessories:
 		- Everburning Candelabra, a combination of all four Everburning Candle accessories
 		- Sigil of Emergency, an accessory that gives you an extra minion slot and spawns a temporary minion when at critically low health
