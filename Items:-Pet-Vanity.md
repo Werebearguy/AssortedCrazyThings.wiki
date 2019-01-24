@@ -14,6 +14,7 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Highlight any Cute Vanity item on your hotbar and hold right click to return the previous costume part(s)
 	* Cute Slimes have four available slots; Head, Chest, Hand, and Accessory
 		* Only one item per slot can be equipped
+	* Mouse over the Bottled Slime item in your pet slot to check what items are equipped in each slot
 
 * Available Items:
 	* Cute Bowtie, chest slot
