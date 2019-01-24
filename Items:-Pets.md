@@ -17,7 +17,6 @@
 * Small Megalodon, guaranteed drop from Megalodon
 * Goblet, rare drop from Goblin Invasions
 
-
 ## Crafted By Players
 * Alien Hornet, crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
 * Baby Crimera, crafted at a Demon Altar with Vertebrae x30
