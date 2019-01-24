@@ -49,3 +49,18 @@ Crafted by Players
 	* Inflicts Shadowflame on enemies
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 	
+------------
+Not Yet Implemented
+------------
+* Everhallowed Lantern
+	* 26 summon damage
+	* Extremely weak knockback
+	* Uses 10 mana
+	* Summons a Dungeon Soul to fight for you
+		* Only summons one minion at a time, unlike Everglow Lantern's two minions
+	* Right Click to cycle through available forms
+	* Fight mechanical bosses to unlock new minions
+		* Defeating the Destroyer unlocks Might Soul, which (EFFECT HERE)
+		* Defeating the Twins unlocks Sight Soul, which (EFFECT HERE)
+		* Defeating Skeletron Prime unlocks Fright Soul, which (EFFECT HERE)
+	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
