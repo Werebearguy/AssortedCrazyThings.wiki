@@ -1,6 +1,5 @@
-------------
-Surface, Any Biome
-------------
+## Surface, Any Biome
+
 * Cute Slime, an assortment of colorful and friendly slime girls that can be caught with a Bug Net and used as a pet
 * Demon Eye, various additional skins for the Demon Eye enemies
 * Fractured Eye, a variant of Demon Eye that begins appearing after Eye of Cthulhu has been defeated
@@ -13,46 +12,40 @@ Surface, Any Biome
 * Walking Tombstone, a nocturnal Crab that uses a variety of tombstones as natural camouflage
 * Wandering Eye, various additional skins for the Wandering Eye enemies
 
-------------
-Town
-------------
+## Town
+
 * Bass, a non-fishing source of Bass for cooking
 * Bloated Bait Thief, a fat fish that drops Worms and rarely Golden Worms
 * Slimefish, a blob that can be caught for the quest item of the same name or killed for a Gel
 
-------------
-Desert
-------------
+## Desert
+
 * Sting Slime, a scorpion-themed slime that comes in two colors and drops a stinger on defeat
 
-------------
-Corruption
-------------
+## Corruption
+
 * Chunky, a slime with eyes that always drops a Rotten Chunk
 * Chunky's Eye, a Demon Eye that spawns rarely when defeating Chunky that can be caught with a Bug Net
 * Toxikarp, a Hardmode fish that drops the weapon of the same name
 
-------------
-Crimson
-------------
+## Crimson
+
 * Bladetongue, a Hardmode fish that drops the weapon of the same name
 * Meatball, a slime with a big eye that always drops a Vertebrae
 * Meatball's Eye, a Demon Eye that spawns rarely when defeating Meatball that can be caught with a Bug Net
-------------
-Jungle
-------------
+
+## Jungle
+
 * Turtle Slime, a Jungle Slime with a turtle shell on its head
 * Zombie Florist, a Zombie wearing Flower Boots that rarely spawns underground
 
-------------
-Dungeon
-------------
+## Dungeon
+
 * Animated Spell Tome, a flying tome that drops a Spell Tome on defeat
 * Animated Tome, a flying tome that drops a Book on defeat
 
-------------
-Ocean
-------------
+## Ocean
+
 * Anomalocaris, an ancient predator that drops a Shrimp on defeat
 * Blood Shark, a Blood Moon enemy that can drop Shark Tooth Necklace
 * Giant Anomalocaris, a larger Anomalocaris that has a low chance of dropping unique wings, even before Hardmode
@@ -70,36 +63,31 @@ Ocean
 * Whale Shark, a Shark variant that can drop a Wooden Crate
 * Whale Shark Pup, a smaller version of the aforementioned enemy
 
-------------
-Sky
-------------
+## Sky
+
 * Cloudfish, a passive fish that can be caught with a Bug Net for the quest item, or killed for an assortment of Cloud Blocks
 * Young Harpy, a passive Harpy that can be caught with a Bug Net and used as a pet
 
-------------
-Underground, Cavern
-------------
+## Underground, Cavern
+
 * Deep Salamander, a Hardmode Salamander with a fast rate of spit-firing
 * Stone Soldier, animated staues with gemstone eyes of increasing rarity as they are found deeper in the world
 * Walking Chest, a Crab that uses a Chest as natural camouflage
-------------
-Underworld
-------------
+
+## Underworld
+
 * Horned Slime, a pink slime that has a very obvious horn and lack of lava resistance
 
-------------
-Hallow
-------------
+## Hallow
+
 * Crystal Serpent, a Hardmode fish that drops the weapon of the same name
 * Cute Gastropod, a rare friendly NPC that you can capture with a Bug Net as a pet
 * Fairy Slime, a cute white slime that bounces in the Hallow
 
-------------
-Spider Nest
-------------
+## Spider Nest
+
 * Flying Spider, a nightmare you wish didn't exist
 
-------------
-Marble Caves
-------------
+## Marble Caves
+
 * Unfortunate Delver, a statue(?) that moans when hit
