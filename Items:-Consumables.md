@@ -1,6 +1,5 @@
-------------
-Crafted By Players
-------------
+## Crafted By Players
+
 * Empowerment Flask
 	* Incrementally increases damage dealt over time
 	* Bonus resets upon taking damage
