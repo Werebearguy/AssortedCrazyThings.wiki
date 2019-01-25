@@ -1,6 +1,5 @@
-------------
-Crafted by Players
-------------
+## Crafted by Players
+
 * Breath of Spazmatism
 	* 20 Ranged Damage
 	* 4% critical strike chance
@@ -49,9 +48,8 @@ Crafted by Players
 	* Inflicts Shadowflame on enemies
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 	
-------------
-Not Yet Implemented
-------------
+## Not Yet Implemented
+
 * Everhallowed Lantern
 	* 26 summon damage
 	* Extremely weak knockback
