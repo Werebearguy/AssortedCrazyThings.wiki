@@ -39,7 +39,7 @@ In Progress, 2019
 			* Now runs on the ground with you instead of flying all the time
 		
 * ADDITIONS
-	* Added Abeemination +
+	* Added Abeemination
 		* A cute little Abeemination pet that follows you around
 		* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 	* Added Demon Eye Lens Case
@@ -59,6 +59,9 @@ In Progress, 2019
 		* Unfortunate Delver
 		* Walking Chest
 		* Walking Tombstone
+	* Added Harvester Wings
+		* Allows flight and slowfall, increases your max number of minions (+1), 10% increased summon damage
+		* Crafted at a Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
