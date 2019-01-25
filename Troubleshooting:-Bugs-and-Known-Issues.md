@@ -1,20 +1,17 @@
-------------
-Bugs
-------------
+## Bugs
+
 * Soul Harvester may behave weirdly at times
 	* Fix: You can't fix bird brains
 	
 * Soul Harvester may become stuck or act strangely under extreme circumstances
 	* Fix: break any platforms or blocks under it, causing it to fall down to a flat surface
 
-------------
-Compatibility
-------------
+## Compatibility
+
 * No known issues with other mods
 
-------------
-Issues
-------------
+## Issues
+
 * Cute Rainbow Slime can not wear Cute Mittens
 	* Unknown reason
 	
