@@ -65,6 +65,10 @@ In Progress, 2019
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+	* Added Slime Handler's Knapsack
+		* Post-Mech version of the Slime Staff
+		* Call out a random slime minion to attack your foes
+		* Recipe: Crafted at a ??? with ??? x?
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 
