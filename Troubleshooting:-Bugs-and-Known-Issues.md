@@ -8,7 +8,7 @@
 
 ## Compatibility
 
-* No known issues with other mods
+* With "Leveled Mod" the Soul Harvester might display the wrong status on its health bar
 
 ## Issues
 
