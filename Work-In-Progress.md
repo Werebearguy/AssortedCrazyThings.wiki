@@ -16,4 +16,5 @@ Current Status: Making Stuff
 * Brainstorm on Slime Handler's Knapsack (Low Priority)
 
 ## To-Do List: Werebearguy
-Nothing specific just yet
+* Brainstorm on Slime Handler's Knapsack (Low Priority)
+* Make Mummy Pet for the one anon (It's about time this finally happened)
