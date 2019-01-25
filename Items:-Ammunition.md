@@ -1,6 +1,5 @@
-------------
-Crafted By Players
-------------
+## Crafted By Players
+
 * Infinity Rocket
 	* 40 ranged damage
 	* 4% critical strike
