@@ -1,6 +1,5 @@
-------------
-Cute Slime Vanity
-------------
+## Cute Slime Vanity
+
 Cute Slimes can wear accessories and hats, just like you. These worn items will persist through most forms of dismissing, including logging out and changing pets. In Multiplayer, the accessories will only show up for the player that owns the Cute Slime.
 
 * How to use:
@@ -34,9 +33,8 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Staff, accessory slot
 		* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
 		
-------------
-Docile Demon Eye Vanity
-------------
+## Docile Demon Eye Vanity
+
 In previous versions, there were twelve Unconscious Demon Eye pets. Now, there is only one Docile Demon Eye pet. This pet, thanks to advancements in eye surgery technology, can cover itself with various costumes to look like one of twelve different Demon Eyes. The new appearance will persist through dismissing, logging out, and so on, but will show as the default red eye to others in Multiplayer.
 
 In the current version, the old items are still around for eleven of the Unconcious Demon Eye pets, but those will be removed in the next release to clean up code. Be sure to swap to the Docile Demon Eye when you can.
@@ -60,9 +58,8 @@ In the current version, the old items are still around for eleven of the Unconci
 			* Green Laser
 			* Purple Laser
 			
-------------
-Lifelike Mechanical Frog Vanity
-------------
+## Lifelike Mechanical Frog Vanity
+
 What is a prince (or princess) without their crown? The Lifelike Mechanical Frog can wear a cute little crown on their head. The crown will persist through logging out and dismissing, and only you can see your own frog's wonderful little crown in Multiplayer.
 
 * How to use:	
