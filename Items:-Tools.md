@@ -1,6 +1,5 @@
-------------
-Crafted By Players
-------------
+## Crafted By Players
+
 * Extendo-Net
 	* Catches those hard to reach critters
 	* Acts like a polearm, allowing you to grab critters from a greater distance
