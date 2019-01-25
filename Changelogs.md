@@ -59,6 +59,9 @@ In Progress, 2019
 		* Unfortunate Delver
 		* Walking Chest
 		* Walking Tombstone
+	* Added Pigronata pet
+		* A pigronata you chose not to bust
+		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 
