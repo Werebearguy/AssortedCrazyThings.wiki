@@ -9,12 +9,9 @@ Current Status: Making Stuff
 * Test everything before releasing
 * Remove debug messages before releasing
 * Balance Everhallowed Lantern and summoned minions
-
+* Recipe for Slime Pack Knapsack
 
 ## To-Do List: direwolf420
-* Figure out a way to make Sigil of Last Stand show both cooldowns separately
-* Brainstorm on Slime Handler's Knapsack (Low Priority)
 
 ## To-Do List: Werebearguy
-* Brainstorm on Slime Handler's Knapsack (Low Priority)
 * Make Mummy Pet for the one anon (It's about time this finally happened)
