@@ -54,11 +54,13 @@
 	* 26 summon damage
 	* Extremely weak knockback
 	* Uses 10 mana
-	* Summons a Dungeon Soul to fight for you
+	* Summons a Soul to fight for you
 		* Only summons one minion at a time, unlike Everglow Lantern's two minions
 	* Right Click to cycle through available forms
+	* Summons only a Dungeon Soul at first
 	* Fight mechanical bosses to unlock new minions
-		* Defeating the Destroyer unlocks Might Soul, which (EFFECT HERE)
-		* Defeating the Twins unlocks Sight Soul, which (EFFECT HERE)
-		* Defeating Skeletron Prime unlocks Fright Soul, which (EFFECT HERE)
+		* Defeating the Destroyer unlocks Soul of Might with high damage and knockback as well as wide dashes
+		* Defeating the Twins unlocks Soul of Sight, which will rapidly fly and then stick to enemies, causing them to recieve the Cursed Fire debuff with a 10% chance on each hit
+		* Defeating Skeletron Prime unlocks Soul of Fright, which can inflict the Ichor or Poisoned debuffs with a 10% chance on each hit
+	* Those new minions have more dps than the Dungeon Soul
 	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
