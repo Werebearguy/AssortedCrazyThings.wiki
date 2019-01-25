@@ -1,6 +1,5 @@
-------------
-Dropped By Enemies
-------------
+## Dropped By Enemies
+
 * Anomalous Wings
 	* In water; acts like Flippers, allows uninhibited movement through liquid
 	* Out of water; allows for slowfall
@@ -35,9 +34,8 @@ Dropped By Enemies
 		* Remaining cooldown in minutes can be seen in the tooltip
 	* Source: Rare drop from Soul Harvester
 
-------------
-Crafted by Player:
-------------
+## Crafted by Player:
+
 * Bottled Dreams
 	* Allows the holder to double jump
 		* Note; does not stack with the Blessed Apple mount's double jump
@@ -103,9 +101,8 @@ Crafted by Player:
 		* Jump height is equal to Shiny Red Balloon
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Wisp in a Bottle x1
 
-------------
-Vanity
-------------
+## Vanity
+
 * Eye-lloon
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Comes in four shapes and three colors each
@@ -121,9 +118,8 @@ Vanity
 		* Eye-lloon that resembles Spazmatism
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
 	
-------------
-Combined Accessories
-------------
+## Combined Accessories
+
 * Bipolar Candle in a Balloon
 	* Increased enemy spawn rate, reduced enemy spawn rate, and increases jump height
 		* Jump height is equal to Shiny Red Balloon
