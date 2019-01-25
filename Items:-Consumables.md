@@ -2,7 +2,7 @@
 
 * Empowerment Flask
 	* Incrementally increases damage dealt over time
-	* damage increase cap is 50% pre-HM, 75% pre-Plantera and 100% pre-ML
+	* Damage increase cap is 50% pre-HM, 75% pre-Plantera and 100% pre-ML
 	* Bonus resets upon taking damage
 		* Also resets from dodging, such as with Master Ninja Gear
 	* (Summon damage only increases marginally)
