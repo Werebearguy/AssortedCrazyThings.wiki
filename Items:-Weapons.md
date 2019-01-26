@@ -21,6 +21,19 @@
 	* Each Dungeon Soul occupies only half a minion slot
 	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
+* Everhallowed Lantern
+	* 26 summon damage
+	* Extremely weak knockback
+	* Uses 10 mana
+	* Summons a Dungeon Soul to fight for you
+	* Right click to cycle through available forms
+	* Fight mechanical bosses to unlock new minions
+		* Freed : Available right away, as strong as two of Everglow Lantern's minions
+		* Might : Unlocked after defeating Destroyer, hits far harder than the other souls
+		* Sight : Unlocked after defeating The Twins, clings to enemies and inflicts Cursed Inferno
+		* Fright : Unlocked after defeating Skeletron Prime, inflicts Ichor and Poison on hit
+	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+
 * Pocket Sand
 	* 1 throwing damage
 	* 4% critical strike chance
