@@ -41,16 +41,25 @@ In Progress, 2019
 * ADDITIONS
 	* Added Abeemination
 		* A cute little Abeemination pet that follows you around
-		* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 	* Added Demon Eye Lens Case
-		* Use it to cycle through a total of twelve appearances for your Docile Demon Eye
-		* Replacing the twelve Demon Eye pets with one pet as a result
-			* Currently owned Unconscious Demon Eye pets will not be deleted until a future update
-			* Upgrade to Docile Demon Eye before then so there are no issues
+		* Use to switch your Docile Demon Eye pet's appearance
+			* Cycles through twelve appearances
+			* Unconscious Demon Eye pets will be removed in the next build
+			* Make sure to switch over to Docile Demon Eye before then
+		* Recipe: Crafted at any Anvil with Lens x11
 	* Added Everhallowed Lantern
-		* Hardmode upgrade to the Everglow Lantern
-		* Has three new souls that can come out to play, based on mech boss progression
-		* Right Click to cycle through souls
+		* 26 summon damage
+		* Extremely weak knockback
+		* Uses 10 mana
+		* Summons a Dungeon Soul to fight for you
+		* Right click to cycle through available forms
+		* Fight mechanical bosses to unlock new minions
+			* Freed : Available right away, as strong as two of Everglow Lantern's minions
+			* Might : Unlocked after defeating Destroyer, hits far harder than the other souls
+			* Sight : Unlocked after defeating The Twins, can chase through walls and inflicts Cursed Inferno
+			* Fright : Unlocked after defeating Skeletron Prime, inflicts Ichor and Poison on hit
+		* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 	* Added gore to several enemies
 		* Giant Golden Grasshopper
 		* Giant Grasshopper
@@ -60,17 +69,24 @@ In Progress, 2019
 		* Walking Chest
 		* Walking Tombstone
 	* Added Harvester Wings
-		* Allows flight and slowfall, increases your max number of minions (+1), 10% increased summon damage
+		* Allows flight and slowfall
+		* Increases your max number of minions
+			* One extra minion
+		* 10% increased summon damage
 		* Crafted at a Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 	* Added Slime Handler's Knapsack
-		* Post-Mech version of the Slime Staff
-		* Call out a random slime minion to attack your foes
-		* Recipe: Crafted at a ??? with ??? x?
+		* 36 summon damage
+		* Weak knockback
+		* Uses 10 mana
+		* Summons a friendly Slime from your Knapsack to fight for you
+			* 17 possible slimes with both spiked and non-spiked variants
+		* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
+		* Recipe: Crafted at any Anvil with Gold Bar x1
 
 -------------
 Jan 17, 2019
