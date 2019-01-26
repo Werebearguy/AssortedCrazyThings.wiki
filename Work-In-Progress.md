@@ -8,8 +8,14 @@ Current Status: Making Stuff
 * Bug Fixes where necessary
 * Test everything before releasing
 * Remove debug messages before releasing
-* Balance Everhallowed Lantern and summoned minions
+* Balance all items added during this release
 * Recipe for Slime Pack Knapsack
+* Brainstorm set that deals Summon damage to attackers
+	* Set Bonus: Attackers take Summon damage based on number of Minion slots
+		* Damage reflection is 10% per minion slot
+		* IE 10 minion slots = 100% reflection
+		* Anything over is bonus damage, such as 12 minion slots = 120% reflect
+		* Additional damage comes from your own Summon damage bonuses
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
