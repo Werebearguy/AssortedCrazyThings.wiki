@@ -12,6 +12,8 @@ Current Status: Making Stuff
 * Recipe for Slime Pack Knapsack
 
 ## To-Do List: direwolf420
+* Make Slime Pack textures sync in mp
+* Slime Vanity picker with hair and stuff
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one anon (It's about time this finally happened)
