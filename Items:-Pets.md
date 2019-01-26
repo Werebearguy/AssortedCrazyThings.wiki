@@ -18,6 +18,7 @@
 * Goblet, rare drop from Goblin Invasions
 
 ## Crafted By Players
+* Abeemination, crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 * Alien Hornet, crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
 * Baby Crimera, crafted at a Demon Altar with Vertebrae x30
 * Baby Ichor Sticker, crafted at a Demon Altar with Vertebrae x30
@@ -27,6 +28,7 @@
 * Docile Demon Eye, crafted at a Demon Altar with Black Lens x1 + Lens x1
 * Enchanted Sword, crafted at a Demon Altar with Enchanted Sword x1
 * Lifelike Mechanical Frog, crafted at any Anvil with Frog x1
+* Pigronata, crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 * Tortured Soul, crafted at a Demon Altar with Classy Cane x1
 * Vampire Bat, crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Wyverntail, crafted at a Workbench with Wyverntail x1
