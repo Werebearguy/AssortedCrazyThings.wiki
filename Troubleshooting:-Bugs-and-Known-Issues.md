@@ -12,6 +12,9 @@
 
 ## Issues
 
+* Abeemination (pet) will move to the back of the line when multiple summons are following you
+	* Due to the fact that it uses modified Baby Slime AI
+
 * Cute Rainbow Slime can not wear Cute Mittens
 	* Unknown reason
 	
