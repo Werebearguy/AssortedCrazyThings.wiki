@@ -28,10 +28,10 @@
 	* Summons a Dungeon Soul to fight for you
 	* Right click to cycle through available forms
 	* Fight mechanical bosses to unlock new minions
-		* Freed : Available right away, as strong as two of Everglow Lantern's minions
-		* Might : Unlocked after defeating Destroyer, hits far harder than the other souls
-		* Sight : Unlocked after defeating The Twins, clings to enemies and inflicts Cursed Inferno
-		* Fright : Unlocked after defeating Skeletron Prime, inflicts Ichor and Poison on hit
+		* Freed : Default, as strong as two of Everglow Lantern's minions
+		* Might : Post-Destroyer, highest damage and knockback
+		* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
+		* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
 	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 
 * Pocket Sand
@@ -52,6 +52,14 @@
 	* Note: Does not use ammo of any kind
 	* Recipe: Crafted at a Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
 
+* Slime Handler's Knapsack
+	* 36 summon damage
+	* Weak knockback
+	* Uses 10 mana
+	* Summons a friendly Slime from your Knapsack to fight for you
+		* 17 possible slimes with both spiked and non-spiked variants
+	* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+
 * Tome of Shadowflame Skulls
 	* 50 magic damage
 	* 4% critical strike chance
@@ -61,19 +69,3 @@
 	* Inflicts Shadowflame on enemies
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 	
-## Not Yet Implemented
-
-* Everhallowed Lantern
-	* 26 summon damage
-	* Extremely weak knockback
-	* Uses 10 mana
-	* Summons a Soul to fight for you
-		* Only summons one minion at a time, unlike Everglow Lantern's two minions
-	* Right Click to cycle through available forms
-	* Summons only a Dungeon Soul at first
-	* Fight mechanical bosses to unlock new minions
-		* Defeating the Destroyer unlocks Soul of Might with high damage and knockback as well as wide dashes
-		* Defeating the Twins unlocks Soul of Sight, which will rapidly fly and then stick to enemies, causing them to recieve the Cursed Fire debuff with a 10% chance on each hit
-		* Defeating Skeletron Prime unlocks Soul of Fright, which can inflict the Ichor or Poisoned debuffs with a 10% chance on each hit
-	* Those new minions have more dps than the Dungeon Soul
-	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
