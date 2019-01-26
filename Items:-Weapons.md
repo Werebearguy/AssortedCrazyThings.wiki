@@ -25,14 +25,14 @@
 	* 26 summon damage
 	* Extremely weak knockback
 	* Uses 10 mana
-	* Summons a Dungeon Soul to fight for you
+	* Summons a Soul to fight for you
 	* Right click to cycle through available forms
 	* Fight mechanical bosses to unlock new minions
 		* Freed : Default, as strong as two of Everglow Lantern's minions
 		* Might : Post-Destroyer, highest damage and knockback
 		* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 		* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-	* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+	* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 
 * Pocket Sand
 	* 1 throwing damage
