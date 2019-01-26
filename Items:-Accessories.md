@@ -64,6 +64,13 @@
 * Festive Mirror
 	* Provides immunity to Chilled, Frozen, and Stoned
 	* Recipe: Crafted at a Tinkerer's Workbench with Hand Warmers x1 + Pocket Mirror x1
+
+* Harvester Wings
+	* Allows flight and slowfall
+	* Increases your max number of minions
+		* One extra minion
+	* 10% increased summon damage
+	* Crafted at a Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
 	
 * Loot Magnet
 	* Increased Coin Pickup Range
