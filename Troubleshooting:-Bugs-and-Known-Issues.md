@@ -25,3 +25,6 @@
 	
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
+
+* (not yet implemented) Everhallowed Lantern right click unsummons the last minion
+	* It's a feature :smirk:
