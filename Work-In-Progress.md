@@ -16,4 +16,4 @@ Current Status: Making Stuff
 * Slime Vanity picker with hair and stuff
 
 ## To-Do List: Werebearguy
-* Make Mummy Pet for the one anon (It's about time this finally happened)
+* Make Mummy Pet for the one guy (It's about time this finally happened)
