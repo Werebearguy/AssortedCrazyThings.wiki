@@ -20,6 +20,7 @@ Current Status: Making Stuff
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
 * Slime Vanity picker with hair and stuff
+* Remove tooltip saying you need to fight mech bosses for everhallowed lantern
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
