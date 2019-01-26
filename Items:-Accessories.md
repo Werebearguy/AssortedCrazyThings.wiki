@@ -141,6 +141,8 @@
 * Sigil of Last Stand
 	* Combines the effects of Sigil of Retreat and Sigil of Pain Suppression
 	* 10 minute cooldown for each effect
+		* Will activate Pain Suppression before Retreat
+		* Shows both cooldowns separately in tooltip
 		* Shares a cooldown with the materials used to create this accessory
 	* Recipe: Crafted at a Tinkerer's Workbench with Sigil of Pain Suppression x1 + Sigil of Retreat x1
 	
