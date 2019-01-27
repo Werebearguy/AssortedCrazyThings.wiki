@@ -1,9 +1,9 @@
 ## Caught With a Net
 
+* Loose Dungeon Soul, obtained by capturing with a net during the Soul Harvester encounter
+
 * Freed Dungeon Soul, obtained by capturing with a net after defeating Soul Harvester
 	* All instances of Loose Dungeon Soul will convert to Freed upon defeating Soul Harvester
-
-* Loose Dungeon Soul, obtained by capturing with a net during the Soul Harvester encounter
 
 * Chunky's Eye, obtained by capturing Chunky's Eye with a net after defeating Chunky
 
