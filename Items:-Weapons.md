@@ -52,13 +52,13 @@
 	* Note: Does not use ammo of any kind
 	* Recipe: Crafted at a Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
 
-* Slime Handler's Knapsack
+* Added Slime Handler's Knapsack
 	* 36 summon damage
 	* Weak knockback
 	* Uses 10 mana
 	* Summons a friendly Slime from your Knapsack to fight for you
 		* 17 possible slimes with both spiked and non-spiked variants
-	* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 
 * Tome of Shadowflame Skulls
 	* 50 magic damage
