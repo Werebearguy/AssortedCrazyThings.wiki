@@ -57,7 +57,7 @@ In Progress, 2019
 		* Uses 10 mana
 		* Summons a friendly Slime from your Knapsack to fight for you
 			* 17 possible slimes with both spiked and non-spiked variants
-		* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+		* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 	* Added gore to several enemies
 		* Giant Golden Grasshopper
 		* Giant Grasshopper
