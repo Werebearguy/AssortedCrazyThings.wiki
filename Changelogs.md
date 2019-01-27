@@ -48,18 +48,18 @@ In Progress, 2019
 			* Unconscious Demon Eye pets will be removed in the next build
 			* Make sure to switch over to Docile Demon Eye before then
 		* Recipe: Crafted at any Anvil with Lens x11
-	* Added Everhallowed Lantern
-		* 26 summon damage
-		* Extremely weak knockback
+	* Everhallowed Lantern
+		* 26 summon damage (Default)
+		* Extremely weak knockback (Default)
 		* Uses 10 mana
-		* Summons a Dungeon Soul to fight for you
+		* Summons a Soul to fight for you
 		* Right click to cycle through available forms
 		* Fight mechanical bosses to unlock new minions
-			* Freed : Available right away, as strong as two of Everglow Lantern's minions
-			* Might : Unlocked after defeating Destroyer, hits far harder than the other souls
-			* Sight : Unlocked after defeating The Twins, can chase through walls and inflicts Cursed Inferno
-			* Fright : Unlocked after defeating Skeletron Prime, inflicts Ichor and Poison on hit
-		* Recipe: Crafted at any Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+			* Freed : Default, as strong as two of Everglow Lantern's minions
+			* Might : Post-Destroyer, highest damage and knockback
+			* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
+			* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
+		* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 	* Added gore to several enemies
 		* Giant Golden Grasshopper
 		* Giant Grasshopper
