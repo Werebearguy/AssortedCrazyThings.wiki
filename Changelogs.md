@@ -39,15 +39,6 @@ In Progress, 2019
 			* Now runs on the ground with you instead of flying all the time
 		
 * ADDITIONS
-	* Added Abeemination
-		* A cute little Abeemination pet that follows you around
-		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
-	* Added Demon Eye Lens Case
-		* Use to switch your Docile Demon Eye pet's appearance
-			* Cycles through twelve appearances
-			* Unconscious Demon Eye pets will be removed in the next build
-			* Make sure to switch over to Docile Demon Eye before then
-		* Recipe: Crafted at any Anvil with Lens x11
 	* Everhallowed Lantern
 		* 26 summon damage (Default)
 		* Extremely weak knockback (Default)
@@ -60,6 +51,13 @@ In Progress, 2019
 			* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 			* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
 		* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+	* Added Slime Handler's Knapsack
+		* 36 summon damage
+		* Weak knockback
+		* Uses 10 mana
+		* Summons a friendly Slime from your Knapsack to fight for you
+			* 17 possible slimes with both spiked and non-spiked variants
+		* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 	* Added gore to several enemies
 		* Giant Golden Grasshopper
 		* Giant Grasshopper
@@ -77,13 +75,15 @@ In Progress, 2019
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
-	* Added Slime Handler's Knapsack
-		* 36 summon damage
-		* Weak knockback
-		* Uses 10 mana
-		* Summons a friendly Slime from your Knapsack to fight for you
-			* 17 possible slimes with both spiked and non-spiked variants
-		* Recipe: Crafted at any Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+	* Added Abeemination
+		* A cute little Abeemination pet that follows you around
+		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+	* Added Demon Eye Lens Case
+		* Use to switch your Docile Demon Eye pet's appearance
+			* Cycles through twelve appearances
+			* Unconscious Demon Eye pets will be removed in the next build
+			* Make sure to switch over to Docile Demon Eye before then
+		* Recipe: Crafted at any Anvil with Lens x11
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 		* Recipe: Crafted at any Anvil with Gold Bar x1
