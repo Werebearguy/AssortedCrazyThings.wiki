@@ -7,7 +7,7 @@
 * Joyous Slime, the happiest little fellow you'll ever see and a slime that won't attack you
 * Mechanical Eye, mechanical Demon Eyes that begin appearing after The Twins have been defeated
 * Mechanical Laser Eye, mechanical Demon Eyes that shoot lasers and begin appearing after the Twins have been defeated
-* Spawn of Ocram, a Hardmode enemy that has a vicious attack and can drop a pet
+* Spawn of Ocram, a post-Golem enemy that has a vicious attack and can drop a pet
 * Strange Slime, slimes carrying Strange Plants on their head
 * Walking Tombstone, a nocturnal Crab that uses a variety of tombstones as natural camouflage
 * Wandering Eye, various additional skins for the Wandering Eye enemies
