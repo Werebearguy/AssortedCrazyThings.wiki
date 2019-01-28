@@ -10,12 +10,16 @@ Current Status: Making Stuff
 * Remove debug messages before releasing
 * Balance all items added during this release
 * Recipe for Slime Pack Knapsack
-* Brainstorm set that deals Summon damage to attackers
-	* Set Bonus: Attackers take Summon damage based on number of Minion slots
-		* Damage reflection is 10% per minion slot
-		* IE 10 minion slots = 100% reflection
-		* Anything over is bonus damage, such as 12 minion slots = 120% reflect
-		* Additional damage comes from your own Summon damage bonuses
+* Brainstorm set that deals Summon damage to attacker (Below is what we have so far)
+	* Head: 12 Defense, +1 Minion Slots, +10% Minion Damage
+	* Body: 18 Defense, +2 Minion Slots, +10% Minion Damage
+	* Legs: 14 Defense, +1 Minion Slots, +10% Minion Damage
+	* Total: 44 Defense, +4 Minion Slots, +30% Minion Damage
+	* Set Bonus: Reflects 10% of damage taken as Summon Damage per available Minion Slot
+		* 10 available minion slots = 100% damage reflected
+		* 11+ minion slots = 110% and more
+		* Set Bonus' damage also gets boosted from any +% Summon damage, such as the boosts from the armor itself
+		* Ex: 123 damage taken = 74, then 15% extra would make it reflect a total of 85 damage
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
