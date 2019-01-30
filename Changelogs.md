@@ -104,6 +104,9 @@ In Progress, 2019
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 		* Recipe: Crafted at any Anvil with Gold Bar x1
 
+* REMOVALS
+	* Baby Ocram no longer has a crafting recipe
+
 -------------
 Jan 17, 2019
 -------------
