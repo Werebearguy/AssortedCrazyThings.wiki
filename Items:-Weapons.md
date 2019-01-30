@@ -68,4 +68,27 @@
 	* Uses 6 mana
 	* Inflicts Shadowflame on enemies
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
+
+* True Legendary Wooden Sword
+	* 48 melee damage
+	* 4% critical strike chance
+	* Fast speed
+	* Weak knockback
+	* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
+	* Notes:
+		* Creates sparkles when swung
+		* Fires an arcing projectile when swung
+		* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
+
+## Dropped from Environment
+
+* Legendary Wooden Sword
+	* 9 melee damage
+	* 4% critical strike chance
+	* Very fast speed
+	* Weak knockback
+	* Drop: 10% chance to be found when breaking a false sword shrine
+	* Notes:
+		* creates sparkles when swung
+		* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
 	
