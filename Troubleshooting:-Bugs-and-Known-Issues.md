@@ -20,11 +20,10 @@
 	
 * Empowerment Flask's effect resets when dodging damage
 
+* Harvester Wings do not glow when you have the Slime Hander's Knapsack selected on your hotbar
+
 * Loose Dungeon Soul does not upgrade when stored in chests prior to defeating Soul Harvester
 	* This is similar to how Etherian Mana does not disappear when in chests
 	
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
-
-* (not yet implemented) Everhallowed Lantern right click unsummons the last minion
-	* It's a feature :smirk:
