@@ -70,7 +70,7 @@
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 
 * True Legendary Wooden Sword
-	* 48 melee damage
+	* 39 melee damage
 	* 4% critical strike chance
 	* Fast speed
 	* Weak knockback
@@ -83,7 +83,7 @@
 ## Dropped from Environment
 
 * Legendary Wooden Sword
-	* 9 melee damage
+	* 8 melee damage
 	* 4% critical strike chance
 	* Very fast speed
 	* Weak knockback
