@@ -10,10 +10,7 @@ Current Status: Making Stuff
 * Remove debug messages before releasing
 * Balance all items added during this release
 * Brainstorm set that deals Summon damage to attacker (Below is what we have so far)
-	* Head: 12 Defense, +1 Minion Slots, +10% Minion Damage
-	* Body: 18 Defense, +2 Minion Slots, +10% Minion Damage
-	* Legs: 14 Defense, +1 Minion Slots, +10% Minion Damage
-	* Total: 44 Defense, +4 Minion Slots, +30% Minion Damage
+	* Continue balancing set
 	* Set Bonus: Reflects 10% of damage taken as Summon Damage per available Minion Slot
 		* 10 available minion slots = 100% damage reflected
 		* 11+ minion slots = 110% and more
@@ -23,6 +20,9 @@ Current Status: Making Stuff
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
 * Cute Slime accessories selected properly, as explained in "README FOR PET VANITY.txt" in root folder
+* Change Legendary Wooden Sword drop rate to 10%
+* Give Legendary Wooden Sword very few light-producing particles when swung
+* Give True Legendary Wooden Sword arcing projectile, discuss damage value of projectile
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
