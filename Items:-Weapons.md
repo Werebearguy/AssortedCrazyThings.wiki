@@ -52,7 +52,7 @@
 	* Note: Does not use ammo of any kind
 	* Recipe: Crafted at any Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
 
-* Added Slime Handler's Knapsack
+* Slime Handler's Knapsack
 	* 36 summon damage
 	* Weak knockback
 	* Uses 10 mana
