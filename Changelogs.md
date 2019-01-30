@@ -94,7 +94,7 @@ In Progress, 2019
 	* Added Summoner Accessories --MAY REMOVE?--
 		* Several accessories which grant additional Minion slots
 		* For use with Soul Savior Garb
-		* Heart-Shaped Soul Stone, Skull-Shaped Soul Stone, Torch-Shaped Soul Stone
+		* Heart-Shaped Soul Stone, Lantern-Shaped Soul Stone, Torch-Shaped Soul Stone
 	* Added True Legendary Wooden Sword
 		* Same stats as Cobalt Sword
 		* Fires an arcing projectile
