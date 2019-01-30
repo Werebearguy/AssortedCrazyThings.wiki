@@ -23,6 +23,7 @@ Current Status: Making Stuff
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
 * Cute Slime accessories selected properly, as explained in "README FOR PET VANITY.txt" in root folder
+* Apply HarvesterWings_Wings_Glowmask to matching accessory
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
