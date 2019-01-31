@@ -14,8 +14,6 @@ Current Status: Making Stuff
 	* Set Bonus: Reflects 10% of damage taken as Summon Damage per available Minion Slot
 		* 10 available minion slots = 100% damage reflected
 		* 11+ minion slots = 110% and more
-		* Set Bonus' damage also gets boosted from any +% Summon damage, such as the boosts from the armor itself
-		* Ex: 123 damage taken = 74, then 15% extra would make it reflect a total of 85 damage
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
