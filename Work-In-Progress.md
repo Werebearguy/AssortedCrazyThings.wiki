@@ -14,6 +14,7 @@ Current Status: Making Stuff
 	* Set Bonus: Reflects 10% of damage taken as Summon Damage per available Minion Slot
 		* 10 available minion slots = 100% damage reflected
 		* 11+ minion slots = 110% and more
+* Remove Unconscious Demon Eye pets and code in next update
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
