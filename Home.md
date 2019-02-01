@@ -17,4 +17,4 @@ You can view a text listing of all of the content in the mod on the right, organ
 * Mod Homepage on Terraria Community Forums:
 	* https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/
 
-![](javid.ddns.net/tModLoader/widget/widgetimage/AssortedCrazyThings.png)
+![Image](javid.ddns.net/tModLoader/widget/widgetimage/AssortedCrazyThings.png)
