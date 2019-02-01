@@ -23,12 +23,15 @@ Current Status: Making Stuff
 * Give Legendary Wooden Sword very few light-producing particles when swung
 * Give True Legendary Wooden Sword arcing projectile, discuss damage value of projectile
 * Make Pet Accessories not apply and show on Legacy Pets
+* Item that summons Slime Rain
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create suitable sprite for True Legendary Wooden Sword projectile
 * Create Wizard Hat and Witch Hat for Cute Slimes
+* Create sprite for Slime Rain item
+* Create sprite for stone balloon
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
-* Consider creating an item that summons the Slime Rain event
+* Item that summons the Slime Rain event and works in multiplayer
