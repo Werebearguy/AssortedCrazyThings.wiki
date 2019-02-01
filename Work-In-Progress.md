@@ -30,3 +30,4 @@ Current Status: Making Stuff
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
+* Consider creating an item that summons the Slime Rain event
