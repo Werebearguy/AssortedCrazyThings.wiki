@@ -18,11 +18,11 @@ Current Status: Making Stuff
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
-* Cute Slime accessories selected properly, as explained in "README FOR PET VANITY.txt" in root folder
 * Apply glowmask to Soul Savior Breastplate
 * Change Legendary Wooden Sword drop rate to 10%
 * Give Legendary Wooden Sword very few light-producing particles when swung
 * Give True Legendary Wooden Sword arcing projectile, discuss damage value of projectile
+* Make Pet Accessories not apply and show on Legacy Pets
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
