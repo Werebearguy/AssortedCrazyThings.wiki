@@ -1,7 +1,8 @@
 -------------
-In Progress, 2019
+FEB ??, 2019
 -------------
 * FIXES
+	* Adjusted names and tooltips so that they say the correct things
 	* Crystal Serpent (NPC) now properly drops the Crystal Serpent weapon
 	* Spawned Companion Soul from the Sigil of Emergency now despawns properly on player death
 
@@ -37,7 +38,9 @@ In Progress, 2019
 			* They will be phased out in the future, see Additions below
 		* Young Wyvern animations updated
 			* Now runs on the ground with you instead of flying all the time
+
 	* PET ACCESSORIES
+		* All pet accessories now show tooltips that explain where the item is equipped
 		* Legacy appearance for Cute Slimes will no longer show accessories
 			* This is due to how the accessories are designed around the new slimes instead
 		
@@ -95,7 +98,7 @@ In Progress, 2019
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 	* Added Slime Beacon
 		* Placeable object that activates the Slime Rain background
-		* Recipe TBD
+		* Sold by Party Girl after defeating King Slime
 	* Added Slime Handler's Knapsack
 		* 36 summon damage
 		* Weak knockback
@@ -106,10 +109,6 @@ In Progress, 2019
 	* Added Soul Savior Garb armor set
 		* Hardmode armor crafted post-Plantera
 		* Set Bonus: Reflects 10% damage taken for every Minion slot you have as Summon damage
-	* Added Summoner Accessories --MAY REMOVE?--
-		* Several accessories which grant additional Minion slots
-		* For use with Soul Savior Garb
-		* Heart-Shaped Soul Stone, Lantern-Shaped Soul Stone, Torch-Shaped Soul Stone
 	* Added True Legendary Wooden Sword
 		* Same stats as Cobalt Sword
 		* Fires an arcing projectile that's pretty weak
