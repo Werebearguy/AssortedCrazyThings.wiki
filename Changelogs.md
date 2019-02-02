@@ -43,9 +43,6 @@ In Progress, 2019
 		
 * ADDITIONS
 
-	* Added (INSERT SLIME RAIN ITEM NAME HERE)
-		* Placeable object that activates the Slime Rain background
-		* Recipe TBD
 	* Added Abeemination
 		* A cute little Abeemination pet that follows you around
 		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
@@ -91,6 +88,9 @@ In Progress, 2019
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+	* Added Slime Beacon
+		* Placeable object that activates the Slime Rain background
+		* Recipe TBD
 	* Added Slime Handler's Knapsack
 		* 36 summon damage
 		* Weak knockback
@@ -107,7 +107,7 @@ In Progress, 2019
 		* Heart-Shaped Soul Stone, Lantern-Shaped Soul Stone, Torch-Shaped Soul Stone
 	* Added True Legendary Wooden Sword
 		* Same stats as Cobalt Sword
-		* Fires an arcing projectile
+		* Fires an arcing projectile that's pretty weak
 		* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
 		* Joke weapon
 	* Added Tiny Prince's Tiny Crown
