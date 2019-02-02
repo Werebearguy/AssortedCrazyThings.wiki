@@ -6,9 +6,11 @@
 * Soul Harvester may become stuck or act strangely under extreme circumstances
 	* Fix: break any platforms or blocks under it, causing it to fall down to a flat surface
 
+
 ## Compatibility
 
 * With "Leveled Mod" the Soul Harvester might display the wrong status on its health bar
+
 
 ## Issues
 
@@ -27,3 +29,5 @@
 	
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
+* Slime Rain Item only works clientside
+	* Planned to be fixed later
