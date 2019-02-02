@@ -21,7 +21,8 @@ Current Status: Making Stuff
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
 * Apply glowmask to Soul Savior Breastplate
-* make plantera thing limit to 5
+* Make Party Girl sell Slime Beacon once King Slime is defeated in a world
+* Make Plantera drop Green Thumb after 5 unsuccessful fights
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
