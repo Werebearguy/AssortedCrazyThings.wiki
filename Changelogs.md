@@ -42,6 +42,9 @@ In Progress, 2019
 	* Added Abeemination
 		* A cute little Abeemination pet that follows you around
 		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+	* Added Cobballoon
+		* Vanity accessory
+		* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
 	* Added Demon Eye Lens Case
 		* Use to switch your Docile Demon Eye pet's appearance
 			* Cycles through twelve appearances
