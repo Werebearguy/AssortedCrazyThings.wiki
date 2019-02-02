@@ -8,6 +8,8 @@ Current Status: Making Stuff
 * Bug Fixes where necessary
 * Test everything before releasing
 * Remove debug messages before releasing
+* Remove extra text files before releasing
+* Remove any unnecessary files before releasing
 * Balance all items added during this release
 * Brainstorm set that deals Summon damage to attacker (Below is what we have so far)
 	* Continue balancing set
@@ -29,8 +31,8 @@ Current Status: Making Stuff
 * Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create suitable sprite for True Legendary Wooden Sword projectile
 * Create Wizard Hat and Witch Hat for Cute Slimes
-* Create sprite for Slime Rain item
-* Create sprite for stone balloon
+* Create sprite for Slime Rain item --DONE?--
+* Create sprite for stone balloon --DONE?--
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
