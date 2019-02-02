@@ -24,10 +24,7 @@ Current Status: Making Stuff
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
-* Create suitable sprite for True Legendary Wooden Sword projectile
 * Create Wizard Hat and Witch Hat for Cute Slimes
-* Create sprite for Slime Rain item --DONE?--
-* Create sprite for stone balloon --DONE?--
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
