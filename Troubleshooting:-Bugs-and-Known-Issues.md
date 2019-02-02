@@ -29,5 +29,6 @@
 	
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
+
 * Slime Rain Item only works clientside
 	* Planned to be fixed later
