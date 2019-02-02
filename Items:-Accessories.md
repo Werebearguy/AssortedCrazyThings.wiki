@@ -110,6 +110,10 @@
 
 ## Vanity
 
+* Cobballoon
+	* A balloon made of rocks, don't ask how
+	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
+
 * Eye-lloon
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Comes in four shapes and three colors each
