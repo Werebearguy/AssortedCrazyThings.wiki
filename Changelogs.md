@@ -39,6 +39,10 @@ In Progress, 2019
 			* Now runs on the ground with you instead of flying all the time
 		
 * ADDITIONS
+
+	* Added (INSERT SLIME RAIN ITEM NAME HERE)
+		* Placeable object that activates the Slime Rain background
+		* Recipe TBD
 	* Added Abeemination
 		* A cute little Abeemination pet that follows you around
 		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
