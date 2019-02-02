@@ -36,4 +36,4 @@ Current Status: Making Stuff
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
-* Item that summons the Slime Rain event and works in multiplayer
+* Item that summons the Slime Rain Sky (not event, can be abused) and works in multiplayer
