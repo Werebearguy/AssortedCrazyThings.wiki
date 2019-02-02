@@ -162,3 +162,11 @@
 		* Jump height is equal to Shiny Red Balloon
 	* Glows in the dark
 	* Recipe: Crafted at a Tinkerer's Workbench with Star in a Balloon + Wisp in a Balloon
+
+## Consolation
+* Items below are rewarded for failing to defeat a vanilla boss within a certain amount of attempts
+	* Green Thumb
+		* 15% reduced damage taken from Plantera
+		* Immunity to poison while Plantera is alive
+		* 'git gud'
+		* Awarded after losing to Plantera 5 times in a row
