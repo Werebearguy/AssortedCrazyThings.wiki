@@ -38,9 +38,8 @@ In Progress, 2019
 		* Young Wyvern animations updated
 			* Now runs on the ground with you instead of flying all the time
 	* PET ACCESSORIES
-		* Legacy appearance for Cute Slimes will not show accessories anymore
-			* This is for the future, as new accessories will not fit with them
-			* This is also to save on filesize and bloat
+		* Legacy appearance for Cute Slimes will no longer show accessories
+			* This is due to how the accessories are designed around the new slimes instead
 		
 * ADDITIONS
 
