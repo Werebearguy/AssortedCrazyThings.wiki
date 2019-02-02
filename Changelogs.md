@@ -75,6 +75,11 @@ In Progress, 2019
 		* Unfortunate Delver
 		* Walking Chest
 		* Walking Tombstone
+	* Added Green Thumb, a consolation prize for losing to Plantera too often
+		* 15% reduced damage taken from Plantera
+		* Immunity to poison while Plantera is alive
+		* 'git gud'
+		* Awarded after losing to Plantera 5 times in a row
 	* Added Harvester Wings
 		* Allows flight and slowfall
 		* Increases your max number of minions
