@@ -1,4 +1,4 @@
 ## Not Yet Implemented
-* Slime Rain Item
-	* When activated, the Slime Rain background will be active
-	* Add extra details here when decided
+* Slime Beacon
+	* When activated, the Slime Rain background will occur until you log out of the world
+	* Currently does not work in Multiplayer
