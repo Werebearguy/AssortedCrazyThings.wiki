@@ -9,7 +9,7 @@
 ## Soul Harvester
 
 ![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/NPCs/DungeonBird/Harvester_Head_Boss.png)
-* Mini boss that spawns in the Dungeon after Skeletron has been defeated for the first time
+* Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
 * Initially spawns as a small skeletal bird that cannot be harmed
 * In its presence, all enemy kills spawn Loose Dungeon Soul NPCs
 * The unassuming skeletal bird will walk and jump towards these souls, and eat any it can grab
@@ -18,7 +18,7 @@
 * Once it has eaten a few souls, it will transform into a larger figure
 * Further consumption will result in it becoming a dangerous flying beast
 * Soul Harvester attacks by flying above the player and kicking with extending talons
-* Defeating the Soul Harvester releases transforms all Loose Dungeon Souls into Freed Dungeon Souls
+* Defeating the Soul Harvester transforms all Loose Dungeon Souls into Freed Dungeon Souls
 * Soul Harvester can drop a vanity mask, three accessories, and a unique type of leather
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * To fight the Soul Harvester again, you can craft an Idol of Decay and use it in the Dungeon
