@@ -70,7 +70,7 @@
 	* Increases your max number of minions
 		* One extra minion
 	* 10% increased summon damage
-	* Crafted at a Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
+	* Crafted at any Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
 	
 * Loot Magnet
 	* Increased Coin Pickup Range
