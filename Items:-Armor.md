@@ -18,6 +18,7 @@
 	* Ingredients Total: Desiccated Leather x3 + Ectoplasm x10 + Freed Dungeon Soul x52 
 	* Set Total: 44 defense, 30% minion damage, +4 minions
 	* Set Bonus: Reflects contact damage taken based on this formula:
+
 	`(Maximum amount of minions / 10) * current summon damage boost`
 
 ## Vanity
