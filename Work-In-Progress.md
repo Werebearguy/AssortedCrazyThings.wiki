@@ -15,7 +15,6 @@ Current Status: Making Stuff
 * Adjust contents for Armor to match final Armor implementation
 
 ## To-Do List: direwolf420
-* Make Party Girl sell Slime Beacon once King Slime is defeated in a world
 
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
