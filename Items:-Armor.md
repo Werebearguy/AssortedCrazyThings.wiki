@@ -16,7 +16,7 @@
 		* Increases your max number of minions
 		* Recipe: Crafted at a Hardmode Anvil with Desiccated Leather x1 + Ectoplasm x3 + Freed Dungeon Soul x12 
 	* Ingredients Total: Desiccated Leather x3 + Ectoplasm x10 + Freed Dungeon Soul x52 
-	* Set Total: 44 defense, 30% minion damage, +4 minions
+	* Set Total: 44 defense, +30% minion damage, +4 minions
 	* Set Bonus: Reflects contact damage taken based on this formula:
 
 	`(Maximum amount of minions / 10) * current summon damage boost`
