@@ -16,9 +16,6 @@
 
 * Abeemination (pet) will move to the back of the line when multiple summons are following you
 	* Due to the fact that it uses modified Baby Slime AI
-
-* Cute Rainbow Slime can not wear Cute Mittens
-	* Unknown reason
 	
 * Empowerment Flask's effect resets when dodging damage
 
@@ -30,5 +27,5 @@
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
 
-* Slime Rain Item only works clientside
+* Slime Rain Item only works in Singleplayer
 	* Planned to be fixed later
