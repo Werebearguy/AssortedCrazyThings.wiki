@@ -1,22 +1,24 @@
 ## Sets
 * Soul Savior Garb --NOT FINAL--
 	* Soul Savior Headdress
-		* 12 defense
+		* 14 defense
 		* Increases minion damage by 10%
 		* Increases your max number of minions
-		* Recipe: TBD
+		* Recipe: Crafted at a Hardmode Anvil with Desiccated Leather x1 + Ectoplasm x3 + Freed Dungeon Soul x16 
 	* Soul Savior Breastplate
 		* 18 defense
 		* Increases minion damage by 10%
 		* Increases your max number of minions by 2
-		* Recipe: TBD
+		* Recipe: Crafted at a Hardmode Anvil with Desiccated Leather x1 + Ectoplasm x4 + Freed Dungeon Soul x24 
 	* Soul Savior Robe
-		* 14 defense
+		* 12 defense
 		* Increases minion damage by 10%
 		* Increases your max number of minions
-		* Recipe: TBD
+		* Recipe: Crafted at a Hardmode Anvil with Desiccated Leather x1 + Ectoplasm x3 + Freed Dungeon Soul x12 
+	* Ingredients Total: Desiccated Leather x3 + Ectoplasm x10 + Freed Dungeon Soul x52 
 	* Set Total: 44 defense, 30% minion damage, +4 minions
-	* Set Bonus: Reflects 10% of damage taken per available minion slot
+	* Set Bonus: Reflects contact damage taken based on this formula:
+	`(Maximum amount of minions / 10) * current summon damage boost`
 
 ## Vanity
 
@@ -24,8 +26,6 @@
 
 * Soul Harvester Mask, rare drop from Soul Harvester
 
-## Not Yet Implemented
-
-* Pretty Mask
-	* "Goes well with a red scarf, red gloves, and red boots"
+* Pretty Mask --NO RECIPE YET--
+	* "Goes well with a red scarf, red gloves, red boots, and your birthday suit"
 
