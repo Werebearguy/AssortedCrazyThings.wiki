@@ -25,7 +25,8 @@ Current Status: Making Stuff
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create Wizard Hat and Witch Hat for Cute Slimes
+* Adjust contents for Armor to match current armor implementation
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
-* Change Massive Bundle of Balloons to infinite jumps
+* Change Massive Bundle of Balloons to infinite jumps (not possible, each jump is hardcoded)
