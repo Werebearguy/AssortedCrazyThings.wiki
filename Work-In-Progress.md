@@ -1,17 +1,15 @@
 ## Update As We Work
 This is basically where we will say what we're working on. Priority is "Get it all done and stop adding too much stuff before release".
 
-Current Status: Making Stuff
+Current Status: Adjusting for Release
 
 ## To-Do List: Both
 * Sprite adjustments where necessary
 * Bug Fixes where necessary
 * Test everything before releasing
 * Remove debug messages before releasing
-* Remove extra text files before releasing
 * Remove any unnecessary files before releasing
-* Balance all items added during this release
-* Remove Unconscious Demon Eye pets and code in next update
+* Balance all items added before releasing (As best as we can, anyway)
 * Adjust contents for Armor to match final Armor implementation
 
 ## To-Do List: direwolf420
@@ -22,4 +20,4 @@ Current Status: Making Stuff
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
-* Change Massive Bundle of Balloons to infinite jumps (not possible, each jump is hardcoded)
+* Remove Unconscious Demon Eye pets and code in next update
