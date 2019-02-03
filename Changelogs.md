@@ -46,12 +46,6 @@ FEB ??, 2019
 		
 * ADDITIONS
 
-	* Added Abeemination
-		* A cute little Abeemination pet that follows you around
-		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
-	* Added Cobballoon
-		* Vanity accessory
-		* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
 	* Added Demon Eye Lens Case
 		* Use to switch your Docile Demon Eye pet's appearance
 			* Cycles through twelve appearances
@@ -59,7 +53,7 @@ FEB ??, 2019
 			* Make sure to switch over to Docile Demon Eye before then
 		* Recipe: Crafted at any Anvil with Lens x11
 	* Added Everhallowed Lantern
-		* 26 summon damage (Default)
+		* 28 summon damage (Default)
 		* Extremely weak knockback (Default)
 		* Uses 10 mana
 		* Summons a Soul to fight for you
@@ -70,14 +64,6 @@ FEB ??, 2019
 			* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 			* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
 		* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
-	* Added gore to several enemies
-		* Giant Golden Grasshopper
-		* Giant Grasshopper
-		* Soul Harvester
-		* Stone Soldier
-		* Unfortunate Delver
-		* Walking Chest
-		* Walking Tombstone
 	* Added Green Thumb, a consolation prize for losing to Plantera too often
 		* 15% reduced damage taken from Plantera
 		* Immunity to poison while Plantera is alive
@@ -88,17 +74,16 @@ FEB ??, 2019
 		* Increases your max number of minions
 			* One extra minion
 		* 10% increased summon damage
-		* Crafted at a Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
+		* Crafted at any Hardmode Anvil with Freed Dungeon Soul x50 + Desiccated Leather x2
 	* Added Legendary Wooden Sword
 		* Same stats as Iron Shortsword
 		* Weak weapon that drops from false sword shrines
 		* Joke weapon
-	* Added Pigronata pet
-		* A pigronata you chose not to bust
-		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
-	* Added Slime Beacon
-		* Placeable object that activates the Slime Rain background
-		* Sold by Party Girl after defeating King Slime
+	* Added True Legendary Wooden Sword
+		* Same stats as Cobalt Sword
+		* Fires an arcing projectile that's pretty weak
+		* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
+		* Joke weapon
 	* Added Slime Handler's Knapsack
 		* 36 summon damage
 		* Weak knockback
@@ -108,15 +93,30 @@ FEB ??, 2019
 		* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 	* Added Soul Savior Garb armor set
 		* Hardmode armor crafted post-Plantera
-		* Set Bonus: Reflects 10% damage taken for every Minion slot you have as Summon damage
-	* Added True Legendary Wooden Sword
-		* Same stats as Cobalt Sword
-		* Fires an arcing projectile that's pretty weak
-		* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
-		* Joke weapon
+		* Set Bonus: Reflects contact damage based on the number of total available minion slots and your minion damage increase
+	* Added Slime Beacon
+		* Placeable object that activates the Slime Rain background
+		* Sold by Party Girl after defeating King Slime
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 		* Recipe: Crafted at any Anvil with Gold Bar x1
+	* Added Abeemination
+		* A cute little Abeemination pet that follows you around
+		* Recipe: Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+	* Added Pigronata pet
+		* A pigronata you chose not to bust
+		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+	* Added Cobballoon
+		* Vanity accessory
+		* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
+	* Added gore to several enemies
+		* Giant Golden Grasshopper
+		* Giant Grasshopper
+		* Soul Harvester
+		* Stone Soldier
+		* Unfortunate Delver
+		* Walking Chest
+		* Walking Tombstone
 
 * REMOVALS
 	* Baby Ocram no longer has a crafting recipe
