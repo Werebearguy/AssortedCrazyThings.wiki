@@ -8,7 +8,7 @@
 	* Fires a stream of cursed flames
 		* Uses gel as ammo
 		* hidden; has a chance to not consume ammo
-	* Recipe: Crafted at a Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
+	* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 * Everglow Lantern
 	* 13x2 summon damage
@@ -22,8 +22,8 @@
 	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
 * Everhallowed Lantern
-	* 26 summon damage
-	* Extremely weak knockback
+	* 28 summon damage (default)
+	* Extremely weak knockback (default)
 	* Uses 10 mana
 	* Summons a Soul to fight for you
 	* Right click to cycle through available forms
