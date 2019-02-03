@@ -11,12 +11,8 @@ Current Status: Making Stuff
 * Remove extra text files before releasing
 * Remove any unnecessary files before releasing
 * Balance all items added during this release
-* Brainstorm set that deals Summon damage to attacker (Below is what we have so far)
-	* Continue balancing set
-	* Set Bonus: Reflects 10% of damage taken as Summon Damage per available Minion Slot
-		* 10 available minion slots = 100% damage reflected
-		* 11+ minion slots = 110% and more
 * Remove Unconscious Demon Eye pets and code in next update
+* Adjust contents for Armor to match final Armor implementation
 
 ## To-Do List: direwolf420
 * Make Slime Pack textures sync in mp
@@ -25,7 +21,6 @@ Current Status: Making Stuff
 ## To-Do List: Werebearguy
 * Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create Wizard Hat and Witch Hat for Cute Slimes
-* Adjust contents for Armor to match current armor implementation
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
