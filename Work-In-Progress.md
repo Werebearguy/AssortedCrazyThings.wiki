@@ -7,8 +7,6 @@ Current Status: Adjusting for Release
 * Sprite adjustments where necessary
 * Bug Fixes where necessary
 * Test everything before releasing
-* Remove debug messages before releasing
-* Remove any unnecessary files before releasing
 * Balance all items added before releasing (As best as we can, anyway)
 * Adjust contents for Armor to match final Armor implementation
 
