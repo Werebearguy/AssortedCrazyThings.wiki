@@ -27,7 +27,7 @@ FEB ??, 2019
 		* Toxikarp received a sprite update
 
 	* CONSUMABLES
-		* Empowerment Flask no longer resets if you avoid damage, such as with Master Ninja Gear's effect
+		* Empowerment Flask no longer resets if you avoid damage via Titanium Armor
 
 	* PETS
 		* Cute Christmas Hat received a sprite update
