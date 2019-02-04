@@ -39,6 +39,3 @@
 ## Expert Mode Only
 * Brain of Confusion, crafted at a Demon Altar with Brain of Confusion x1
 * Demon Heart, crafted at a Demon Altar with Demon Heart x1
-
-## Not Yet Implemented
-* Abeemination +, crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
