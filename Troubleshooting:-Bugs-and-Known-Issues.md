@@ -14,11 +14,6 @@
 
 ## Issues
 
-* Abeemination (pet) will move to the back of the line when multiple summons are following you
-	* Due to the fact that it uses modified Baby Slime AI
-	
-* Empowerment Flask's effect resets when dodging damage
-
 * Harvester Wings do not glow when you have the Slime Hander's Knapsack selected on your hotbar
 
 * Loose Dungeon Soul does not upgrade when stored in chests prior to defeating Soul Harvester
@@ -28,4 +23,4 @@
 	* Planned to be fixed in a future release
 
 * Slime Rain Item only works in Singleplayer
-	* Planned to be fixed later
+	* Planned to be fixed in a future release
