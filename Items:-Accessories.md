@@ -12,7 +12,6 @@
 		* Temporary minion despawns after ten seconds of taking no damage
 	* Increases your max number of minions
 		* +1 Minion slot
-	* 10% increased summon damage
 	* Source: Rare drop from Soul Harvester
 
 * Sigil of Pain Suppression
