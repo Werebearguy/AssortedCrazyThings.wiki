@@ -26,11 +26,11 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 		* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
 	* Cute Kitchen Knife, accessory slot
 		* Your Cute Slime can't hurt itself with this knife, don't worry
-	* Cute Mittens, hand slot
+	* Cute Mittens, accessory slot
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Santa Hat, head slot
 		* Comes in Red, Green
-	* Cute Staff, accessory slot
+	* Cute Staff, hand slot
 		* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
 		
 ## Docile Demon Eye Vanity
