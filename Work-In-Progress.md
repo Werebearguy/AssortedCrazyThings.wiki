@@ -16,6 +16,7 @@ Current Status: Adjusting for Release
 * Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create Wizard Hat and Witch Hat for Cute Slimes
 * Make first frame of slime beacon a bit darker (like the party station)
+* Recipe for Pretty Mask
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
