@@ -73,7 +73,7 @@ FEB ??, 2019
 		* Allows flight and slowfall
 		* Increases your max number of minions
 			* One extra minion
-		* 10% increased summon damage
+		* 5% increased summon damage
 		* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + Freed Dungeon Soul x10 + Desiccated Leather x2
 	* Added Legendary Wooden Sword
 		* Same stats as Iron Shortsword
