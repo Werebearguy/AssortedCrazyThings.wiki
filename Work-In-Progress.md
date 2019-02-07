@@ -11,6 +11,7 @@ Current Status: Adjusting for Release
 * Adjust contents for Armor to match final Armor implementation
 
 ## To-Do List: direwolf420
+* Make queen bee larva pet drop from queen bee
 
 ## To-Do List: Werebearguy
 * Create Wizard Hat and Witch Hat for Cute Slimes
