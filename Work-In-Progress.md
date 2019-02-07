@@ -13,11 +13,10 @@ Current Status: Adjusting for Release
 ## To-Do List: direwolf420
 
 ## To-Do List: Werebearguy
-* Make Mummy Pet for the one guy (It's about time this finally happened)
 * Create Wizard Hat and Witch Hat for Cute Slimes
-* Make first frame of slime beacon a bit darker (like the party station)
 * Recipe for Pretty Mask
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen
 * Remove Unconscious Demon Eye pets and code in next update
+* Make Mummy Pet for the one guy (Taking a while to make a nice design)
