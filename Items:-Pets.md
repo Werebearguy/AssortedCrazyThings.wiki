@@ -12,10 +12,11 @@
 
 ## Dropped By Enemies
 * Baby Ocram, rare drop from Spawn of Ocram
+* Goblet, rare drop from Goblin Invasions
 * Mini Megalodon, guaranteed drop from Little Megalodon
 * Origami Crane, rare drop from Foldfish
+* Queen Larva, rare drop from Queen Bee 
 * Small Megalodon, guaranteed drop from Megalodon
-* Goblet, rare drop from Goblin Invasions
 
 ## Crafted By Players
 * Abeemination, crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
