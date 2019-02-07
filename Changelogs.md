@@ -109,6 +109,9 @@ FEB ??, 2019
 	* Added Pigronata pet
 		* A pigronata you chose not to bust
 		* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+	* Added Queen Larva
+		* A tiny Queen Bee larva that happily follows behind you
+		* Drops from Queen Bee on any difficulty
 	* Added Cobballoon
 		* Vanity accessory
 		* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
