@@ -51,6 +51,9 @@ FEB ??, 2019
 			* This is due to how the accessories are designed around the new slimes instead
 		
 * ADDITIONS
+	* Added Companion Soul
+		* Pet version of the Light Pet, allowing you to have two souls follow you now
+		* Same crafting recipe as the light pet
 	* Added Everhallowed Lantern
 		* 28 summon damage (Default)
 		* Extremely weak knockback (Default)
