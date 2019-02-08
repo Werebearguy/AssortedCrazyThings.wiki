@@ -1,4 +1,4 @@
-## Not Yet Implemented
+## Vanity/Decoration
 * Slime Beacon
 	* Sold by Party Girl after King Slime has been defeated
 	* When activated, the Slime Rain background will occur after a short delay
