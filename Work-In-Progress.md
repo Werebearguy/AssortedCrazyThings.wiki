@@ -15,7 +15,6 @@ Current Status: Adjusting for Release
 ## To-Do List: Werebearguy
 * Create Wizard Hat and Witch Hat for Cute Slimes
 * Recipe for Pretty Mask
-* Make projectile from true legendary wooden sword less "red"
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
