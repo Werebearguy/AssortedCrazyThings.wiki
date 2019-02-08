@@ -42,6 +42,8 @@ FEB ??, 2019
 		* Unconscious Demon Eye (Red, Eye) renamed to Docile Demon Eye
 		* Unconscious Demon Eye pets' recipes removed
 			* They will be phased out in the future, see Additions below
+		* Unconscious Demon Eye pets now craft into Docile Demon Eye, so please swap over when you can
+			* They will be phased out in the future, see Additions below
 		* Young Wyvern animations updated
 			* Now runs on the ground with you instead of flying all the time
 
