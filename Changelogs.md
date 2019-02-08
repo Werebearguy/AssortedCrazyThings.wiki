@@ -5,10 +5,13 @@ FEB ??, 2019
 	* Adjusted names and tooltips so that they say the correct things
 	* Crystal Serpent (NPC) now properly drops the Crystal Serpent weapon
 	* Spawned Companion Soul from the Sigil of Emergency now despawns properly on player death
+	* Soul Harvester now despawns if all players die while in his first two forms
+	* Soul Harvester now does not scale in size in conjunction with the mod "Prefixes For Enemies"
 
 * CHANGES
 	* ACCESSORIES
 		* Updated Tooltips for accessories dropped by Soul Harvester
+		* Halved summon damage increase of Sigil of Emergency
 
 	* ARMOR
 		* Updated Soul Harvester Mask sprite
@@ -33,7 +36,7 @@ FEB ??, 2019
 		* Cute Christmas Hat received a sprite update
 			* Also matches the Cute Slime it fits on
 		* Cute Crowns, both Gold and Platinum, recevied a minor sprite update
-			* Also matched the Cute Slime it fits on
+			* Also matches the Cute Slime it fits on
 		* Cute Slime Pets received a minor sprite update
 			* This allows for easier customization for Cute Slime accessories
 		* Unconscious Demon Eye (Red, Eye) renamed to Docile Demon Eye
@@ -48,13 +51,6 @@ FEB ??, 2019
 			* This is due to how the accessories are designed around the new slimes instead
 		
 * ADDITIONS
-
-	* Added Demon Eye Lens Case
-		* Use to switch your Docile Demon Eye pet's appearance
-			* Cycles through twelve appearances
-			* Unconscious Demon Eye pets will be removed in the next build
-			* Make sure to switch over to Docile Demon Eye before then
-		* Recipe: Crafted at any Anvil with Lens x11
 	* Added Everhallowed Lantern
 		* 28 summon damage (Default)
 		* Extremely weak knockback (Default)
@@ -100,6 +96,12 @@ FEB ??, 2019
 	* Added Slime Beacon
 		* Placeable object that activates the Slime Rain background
 		* Sold by Party Girl after defeating King Slime
+	* Added Demon Eye Lens Case
+		* Use to switch your Docile Demon Eye pet's appearance
+			* Cycles through twelve appearances
+			* Unconscious Demon Eye pets will be removed in the next build
+			* Make sure to switch over to Docile Demon Eye before then
+		* Recipe: Crafted at any Anvil with Lens x11
 	* Added Tiny Prince's Tiny Crown
 		* Use it to add or remove a crown from your Lifelike Mechanical Frog
 		* Recipe: Crafted at any Anvil with Gold Bar x1
