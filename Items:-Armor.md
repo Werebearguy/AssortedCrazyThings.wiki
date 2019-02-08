@@ -1,5 +1,5 @@
 ## Sets
-* Soul Savior Garb --NOT FINAL--
+* Soul Savior Garb
 	* Soul Savior Headdress
 		* 14 defense
 		* Increases minion damage by 10%
@@ -27,6 +27,6 @@
 
 * Soul Harvester Mask, rare drop from Soul Harvester
 
-* Pretty Mask --NO RECIPE YET--
+* Pretty Mask --NOT YET IMPLEMENTED--
 	* "Goes well with a red scarf, red gloves, red boots, and your birthday suit"
 
