@@ -41,7 +41,7 @@
 	* Very weak knockback
 	* Throw a clump of sand at an enemy to confuse it
 		* Note; this does not work on every enemy, as some are immune to the Confuse debuff
-	* Recipe: Crafted anywhere with Sand Block x2
+	* Recipe: Crafted anywhere with Sand Block x1
 		* Creates ten per block
 
 * Sight of Retinazer
