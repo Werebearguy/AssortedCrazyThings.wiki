@@ -6,7 +6,7 @@ Many of the enemies are simply flavor additions to the vanilla experience, inclu
 
 This mod also includes a plethora of items for you to use to your heart's content. Items included in this mod range from simple vanity, such as pets and balloons, to incredibly useful items that provide benefits under certain circumstances early on. Acessories that allow for increased or reduced enemy spawns, pets that can be dressed up, and more can be found in Assorted Crazy Things. There's a lot of toys to play with that won't ruin your vanilla experience, but may come in handy with modded playthroughs.
 
-You can view a text listing of all of the content in the mod on the right, organized by the type of content. You can also click <>Code up top to view our work in progress.
+You can view a text listing of all of the content in the mod on the right, organized by the type of content. You can also click <>Code up top to view our work in progress. The wiki is being worked on constantly so that it can be a useful resource for when you want to know just what you're getting in to.
 
 ## Mod Authors:
 * Werebearguy
