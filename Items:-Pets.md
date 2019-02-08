@@ -24,6 +24,7 @@
 * Baby Crimera, crafted at a Demon Altar with Vertebrae x30
 * Baby Ichor Sticker, crafted at a Demon Altar with Vertebrae x30
 * Chunky and Meatball, crafted at a Demon Altar with Chunky's Eye x1 + Meatball's Eye x1
+* Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
 * Cursed Skull, crafted at a Demon Altar with Bone x10
 * Detached Hungry, crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
 * Docile Demon Eye, crafted at a Demon Altar with Black Lens x1 + Lens x1
