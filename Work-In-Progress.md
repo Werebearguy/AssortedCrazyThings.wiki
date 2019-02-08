@@ -11,13 +11,12 @@ Current Status: Adjusting for Release
 * Adjust contents for Armor to match final Armor implementation
 
 ## To-Do List: direwolf420
-* Make queen bee larva pet drop from queen bee
 
 ## To-Do List: Werebearguy
 * Create Wizard Hat and Witch Hat for Cute Slimes
 * Recipe for Pretty Mask
 
 ## Absolute Lowest Priority
-* Find out how to create a structure on world gen
+* Find out how to create a structure on world gen (do we need this still?)
 * Remove Unconscious Demon Eye pets and code in next update
 * Make Mummy Pet for the one guy (Taking a while to make a nice design)
