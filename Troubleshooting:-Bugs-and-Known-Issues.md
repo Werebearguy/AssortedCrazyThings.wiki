@@ -14,7 +14,7 @@
 
 ## Issues
 
-* Harvester Wings do not glow when you have the Slime Hander's Knapsack selected on your hotbar
+* Harvester Wings do not glow when you have any weapon that adds a backpack active, such as Heat Ray or Slime Handler's Knapsack
 
 * Loose Dungeon Soul does not upgrade when stored in chests prior to defeating Soul Harvester
 	* This is similar to how Etherian Mana does not disappear when in chests
