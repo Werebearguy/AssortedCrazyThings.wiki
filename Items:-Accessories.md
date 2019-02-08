@@ -33,7 +33,7 @@
 		* Remaining cooldown in minutes can be seen in the tooltip
 	* Source: Rare drop from Soul Harvester
 
-## Crafted by Player:
+## Crafted by Players
 
 * Bottled Dreams
 	* Allows the holder to double jump
