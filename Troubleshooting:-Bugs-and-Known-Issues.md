@@ -24,3 +24,7 @@
 
 * Slime Rain Item only works in Singleplayer
 	* Planned to be fixed in a future release
+
+* Soul Savior Robe shows in full when riding a mount
+	* We're men, so we don't understand the magic of skirts
+	* Planned to be fixed in a future release
