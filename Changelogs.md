@@ -1,5 +1,5 @@
 -------------
-FEB 08, 2019 (1.2.2.0 + 1.2.2.1)
+Feb 08, 2019 (1.2.2.0 + 1.2.2.1) (latest version)
 -------------
 We actually did a lot more than we planned for this update, as it was originally just going to be a small update. That clearly didn't happen! We may have missed some things on the changelog, but rest assured that nothing was broken (hopefully)!
 * FIXES
