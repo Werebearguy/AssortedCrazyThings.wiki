@@ -17,3 +17,14 @@ Current Status: Adjusting for Release
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
 * Make Mummy Pet for the one guy (Taking a while to make a nice design)
+
+
+## Premature Changelog
+* Fixes
+	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
+
+* Changes
+
+* Additions
+
+* Removals
