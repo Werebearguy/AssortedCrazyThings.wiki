@@ -20,11 +20,11 @@ Current Status: Adjusting for Release
 
 
 ## Premature Changelog
-* Fixes
+* FIXES
 	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
 
-* Changes
+* CHANGES
 
-* Additions
+* ADDITIONS
 
-* Removals
+* REMOVALS
