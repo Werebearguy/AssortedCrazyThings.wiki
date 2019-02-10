@@ -19,7 +19,8 @@
 	* Set Total: 44 defense, +30% minion damage, +4 minions
 	* Set Bonus: Reflects contact damage taken based on this formula:
 
-	`(Maximum amount of minions / 10) * current summon damage boost`
+	`Damage Reflected = Damage dealt by NPC * (Maximum amount of minions / 10) * current summon damage boost`
+	* (note: current summon damage boost is a percentage which starts at 100% if no boost is applied)
 
 ## Vanity
 
