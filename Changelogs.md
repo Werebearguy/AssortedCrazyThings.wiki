@@ -1,5 +1,5 @@
 -------------
-FEB 08, 2019
+FEB 08, 2019 (1.2.2.0 + 1.2.2.1)
 -------------
 We actually did a lot more than we planned for this update, as it was originally just going to be a small update. That clearly didn't happen! We may have missed some things on the changelog, but rest assured that nothing was broken (hopefully)!
 * FIXES
@@ -136,7 +136,7 @@ We actually did a lot more than we planned for this update, as it was originally
 	* Baby Ocram no longer has a crafting recipe
 
 -------------
-Jan 17, 2019
+Jan 17, 2019 (1.2.1.2)
 -------------
 * FIXES
 	* Removed a debug text line that pops up under certain conditions
@@ -146,7 +146,7 @@ Jan 17, 2019
 	* Empowerment Flask duration increased by 33%
 
 -------------
-Jan 16, 2019
+Jan 16, 2019 (1.2.1.1)
 -------------
 * FIXES
 	* Small fixes to Soul Harvester
@@ -156,7 +156,7 @@ Jan 16, 2019
 		* Soul Harvester shows up as a Miniboss
 
 -------------
-Jan 15, 2019
+Jan 15, 2019 (1.2.1)
 -------------
 Major Content Update #2
 Hours upon hours have gone into making this update between the two devs, and the results are in; this is a big update!
@@ -251,7 +251,7 @@ Hours upon hours have gone into making this update between the two devs, and the
 		* Toxikarp, a fish that spawns in Hardmode Corruption water that drops the weapon of the same name
 		
 -------------
-Dec 02, 2018
+Dec 02, 2018 (1.1.0)
 -------------
 * NEWS:
    * Teamed up with the dev of ItemMagnetPlus!
@@ -320,7 +320,7 @@ Dec 02, 2018
    * Fixed some typos
    
 -------------
-Nov 26, 2018
+Nov 26, 2018 (1.0.1.6 and previous)
 -------------
 * ADDITIONS:
 	* Bass, harmless critter, town water. Drops Bass.
@@ -345,6 +345,6 @@ Nov 26, 2018
 	* Sight of Retinazer. It's basically done, but I want it to release with Breath of Spasmatism.
 	
 -------------
-Nov 20, 2018
+Nov 20, 2018 (0.0.0.1)
 -------------
 Mod Released!
