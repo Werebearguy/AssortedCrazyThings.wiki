@@ -22,9 +22,11 @@
 * Pet vanity items are client-sided only
 	* Planned to be fixed in a future release
 
-* Slime Rain Item only works in Singleplayer
+* Slime Beacon only works in Singleplayer
 	* Planned to be fixed in a future release
 
 * Soul Savior Robe shows in full when riding a mount
 	* We're men, so we don't understand the magic of skirts
 	* Planned to be fixed in a future release
+
+* Everburning candles emit dust very often when using certain boomerangs or weapons that aren't a vanilla damage class (like Thorium's Bard class)
