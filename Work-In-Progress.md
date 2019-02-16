@@ -9,6 +9,8 @@ Current Status: Adjusting for Release
 * Remove Unconscious Demon Eye pets and code in next update
 
 ## To-Do List: direwolf420
+* Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
+* Soul Savior Armor set transforms the Everhallowed Lantern minions' appearance
 
 ## To-Do List: Werebearguy
 * Create Wizard Hat and Witch Hat for Cute Slimes
