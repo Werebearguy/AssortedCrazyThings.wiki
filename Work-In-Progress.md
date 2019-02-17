@@ -7,6 +7,7 @@ Current Status: Adjusting for Release
 * Rest before working on next update
 * Fix stuff as necessary
 * Remove Unconscious Demon Eye pets and code in next update
+* Update wiki with new content
 
 ## To-Do List: direwolf420
 * Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
