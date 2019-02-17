@@ -48,10 +48,11 @@ In previous versions, there were twelve Unconscious Demon Eye pets. Now, there i
 In the current version, the old items are still around for eleven of the Unconcious Demon Eye pets, but those will be removed in the next release to clean up code. Be sure to swap to the Docile Demon Eye when you can.
 
 * How to use:	
-	* Craft a Demon Eye Lens Case at a Workbench with Lens x11
+	* Craft a Demon Eye Contact Case at a Workbench with Lens x11
+![DemonEyeContactCase](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/DemonEyeContactCase.png)
 	* Summon your Docile Demon Eye pet
-	* Place the Demon Eye Lens Case in your hotbar
-	* Left click while the Demon Eye Lens Case is highlighted to cycle through the available appearances
+	* Place the Demon Eye Contact Case in your hotbar
+	* Left click while the Demon Eye Contact Case is highlighted to cycle through the available appearances
 		* The order in which the appearance cycles is as follows;
 			* Red Normal
 			* Green Normal
@@ -72,6 +73,7 @@ What is a prince (or princess) without their crown? The Lifelike Mechanical Frog
 
 * How to use:	
 	* Craft a Tiny Prince's Tiny Crown at any Anvil with Gold Bar x1
+![TinyFrogCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/TinyFrogCrown.png)
 	* Summon your Lifelike Mechanical Frog
 	* Place the Tiny Prince's Tiny Crown in your hotbar
 	* Left click while the Tiny Prince's Tiny Crown is highlighted to equip or remove a tiny golden crown
