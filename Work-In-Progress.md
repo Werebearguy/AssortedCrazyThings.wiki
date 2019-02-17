@@ -28,5 +28,10 @@ Current Status: Adjusting for Release
 * CHANGES
 
 * ADDITIONS
+	* Added Cute Knight Helmet, a helmet for your Cute Slimes
+	* Added Cute Wizard Hat, a hat for your Cute Slimes
 
 * REMOVALS
+
+* MISC
+	* Added images to the Wiki for most additions to the mod
