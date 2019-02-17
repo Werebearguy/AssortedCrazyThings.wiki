@@ -17,20 +17,28 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 
 * Available Items:
 	* Cute Bowtie, chest slot
+![PetAccessoryBowtie](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBowtie.png)
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Crown, head slot
+![PetAccessoryCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryCrown.png)
 		* Comes in Gold, Platinum
 	* Cute Hair Bow, head slot
+![PetAccessoryHairBow](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryHairBow.png)
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Head Slime, head slot
+![PetAccessorySlimeHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySlimeHead.png)
 		* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
 	* Cute Kitchen Knife, accessory slot
+![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
 		* Your Cute Slime can't hurt itself with this knife, don't worry
 	* Cute Mittens, accessory slot
+![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Santa Hat, head slot
+![PetAccessoryXmasHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryXmasHat.png)
 		* Comes in Red, Green
 	* Cute Staff, hand slot
+![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
 		* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
 		
 ## Docile Demon Eye Vanity
