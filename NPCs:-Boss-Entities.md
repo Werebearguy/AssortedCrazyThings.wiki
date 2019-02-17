@@ -8,7 +8,7 @@
 
 ## Soul Harvester
 
-![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
+![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
 * Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
 * Initially spawns as a small skeletal bird that cannot be harmed
 * In its presence, all enemy kills spawn Loose Dungeon Soul NPCs
