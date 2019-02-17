@@ -52,6 +52,7 @@
 * Juggerllusc, a massive sea snail that comes in various colors and can drop Flippers and Diving Helmets
 * Little Megalodon, a large Shark that acts as a deterrent for the ocean waters, and drops a pet upon defeat
 * Megalodon, a massive Shark that really doesn't like you in its water, and drops a pet upon defeat
+![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megalodon.png)
 * Megashark, a slightly stronger Shark variant
 * Ocean Slime, a bouyant slime that appears in salt water
 * Reaver Shark, a Shark variant that can drop the tool of the same name
