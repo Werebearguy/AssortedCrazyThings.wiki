@@ -1,7 +1,4 @@
 ## Caught With Bug Net
-
-![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
-
 * Bottled Black Slime, caught with a Bug Net whenever you see a black Cute Slime
 * Bottled Blue Slime, caught with a Bug Net whenever you see a blue Cute Slime
 * Bottled Christmas Slime, caught with a Bug Net whenever you see a Christmas Cute Slime
@@ -10,8 +7,14 @@
 * Bottled Rainbow Slime, caught with a Bug Net whenever you see a rainbow Cute Slime
 * Bottled Red Slime, caught with a Bug Net whenever you see a red Cute Slime
 * Bottled Yellow Slime, caught with a Bug Net whenever you see a yellow Cute Slime
+
+![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
+
 * Cute Gastropod, caught with a net in the Hallow
+![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteGastropod.png)
+
 * Young Harpy, caught with a net in the Sky
+![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungHarpy.png)
 
 ## Dropped By Enemies
 * Baby Ocram, rare drop from Spawn of Ocram
