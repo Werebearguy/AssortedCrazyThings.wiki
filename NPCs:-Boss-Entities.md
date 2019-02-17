@@ -1,6 +1,6 @@
 ## Foldfish
 
-![Foldfishhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/NPCs/FoldfishBoss/FoldfishBoss_Head_Boss.png)
+![Foldfishhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/FoldfishBoss_Head_Boss.png)
 * Joke boss that originated over a typo of goldfish
 * Summoned by using an Origami Manual, a drop from Animated Tome in the Dungeon
 * Similar mechanics to the King Slime encounter in Vanilla Terraria, but without helpful spawns
@@ -8,7 +8,7 @@
 
 ## Soul Harvester
 
-![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/NPCs/DungeonBird/Harvester_Head_Boss.png)
+![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
 * Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
 * Initially spawns as a small skeletal bird that cannot be harmed
 * In its presence, all enemy kills spawn Loose Dungeon Soul NPCs
