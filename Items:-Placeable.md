@@ -2,7 +2,6 @@
 * Slime Beacon
 
 ![SlimeBeacon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SlimeBeacon.png)
-
 	* Sold by Party Girl after King Slime has been defeated
 ![SlimeBeaconItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SlimeBeaconItem.png)
 	* When activated, the Slime Rain background will occur after a short delay
