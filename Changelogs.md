@@ -102,7 +102,7 @@ We actually did a lot more than we planned for this update, as it was originally
 	* Added Slime Beacon
 		* Placeable object that activates the Slime Rain background
 		* Sold by Party Girl after defeating King Slime
-	* Added Demon Eye Lens Case
+	* Added Demon Eye Contact Case
 		* Use to switch your Docile Demon Eye pet's appearance
 			* Cycles through twelve appearances
 			* Unconscious Demon Eye pets will be removed in the next build
