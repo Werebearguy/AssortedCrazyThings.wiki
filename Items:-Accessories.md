@@ -1,6 +1,7 @@
 ## Dropped By Enemies
 
 * Anomalous Wings
+![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
 	* In water; acts like Flippers, allows uninhibited movement through liquid
 	* Out of water; allows for slowfall
 	* Source: Rare drop from Giant Anomalocaris
