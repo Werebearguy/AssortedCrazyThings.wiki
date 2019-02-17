@@ -135,6 +135,7 @@
 * Eye-lloon
 
 ![Eyelloons](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/Eyelloons.png)
+
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Comes in four shapes and three colors each
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1
