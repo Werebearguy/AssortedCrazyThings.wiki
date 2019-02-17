@@ -128,24 +128,25 @@
 ## Vanity
 
 * Cobballoon
-![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
+![Cobballoon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/Cobballoon.png)
 	* A balloon made of rocks, don't ask how
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
 
 * Eye-lloon
-![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
+
+![Eyelloons](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/Eyelloons.png)
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Comes in four shapes and three colors each
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1
 	
 * Retinazer Eye-lloon
-![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
+![EyelloonRetinazer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EyelloonRetinazer.png)
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Eye-lloon that resembles Retinazer
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
 	
 * Spazmatism Eye-lloon
-![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
+![SpazmatismEyelloon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SpazmatismEyelloon.png)
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Eye-lloon that resembles Spazmatism
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
@@ -192,7 +193,7 @@
 ## Consolation
 * Items below are rewarded for failing to defeat a vanilla boss within a certain amount of attempts
 	* Green Thumb
-![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
+![GreenThumb](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GreenThumb.png)
 		* 15% reduced damage taken from Plantera
 		* Immunity to poison while Plantera is alive
 		* 'git gud'
