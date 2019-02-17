@@ -1,6 +1,7 @@
 ## Crafted by Players
 
 * Breath of Spazmatism
+![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
 	* 20 Ranged Damage
 	* 4% critical strike chance
 	* Insanely fast speed
@@ -11,6 +12,7 @@
 	* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 * Everglow Lantern
+![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
 	* 13x2 summon damage
 		* both summoned minions deal 13 damage
 	* Extremely weak knockback
@@ -22,6 +24,7 @@
 	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
 * Everhallowed Lantern
+![EverhallowedLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverhallowedLantern.png)
 	* 28 summon damage (default)
 	* Extremely weak knockback (default)
 	* Uses 10 mana
@@ -35,6 +38,7 @@
 	* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 
 * Pocket Sand
+![PocketSand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PocketSand.png)
 	* 1 throwing damage
 	* 4% critical strike chance
 	* Slow speed
@@ -45,6 +49,7 @@
 		* Creates ten per block
 
 * Sight of Retinazer
+![SightofRetinazer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SightofRetinazer.png)
 	* 40 ranged damage
 	* 4% critical strike chance
 	* Very fast speed
@@ -53,6 +58,7 @@
 	* Recipe: Crafted at any Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
 
 * Slime Handler's Knapsack
+![SlimeHandlerKnapsack](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SlimeHandlerKnapsack.png)
 	* 36 summon damage
 	* Weak knockback
 	* Uses 10 mana
@@ -61,6 +67,7 @@
 	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 
 * Tome of Shadowflame Skulls
+![TomeOfShadowflameSkulls](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TomeOfShadowflameSkulls.png)
 	* 50 magic damage
 	* 4% critical strike chance
 	* Slow speed
@@ -70,6 +77,7 @@
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 
 * True Legendary Wooden Sword
+![TrueLegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TrueLegendaryWoodenSword.png)
 	* 39 melee damage
 	* 4% critical strike chance
 	* Fast speed
@@ -83,6 +91,7 @@
 ## Dropped from Environment
 
 * Legendary Wooden Sword
+![LegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/LegendaryWoodenSword.png)
 	* 8 melee damage
 	* 4% critical strike chance
 	* Very fast speed
