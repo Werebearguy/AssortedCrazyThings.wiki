@@ -104,7 +104,7 @@
 ![BloodShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/BloodShark.png)
 * Giant Anomalocaris, a larger Anomalocaris that has a low chance of dropping unique wings, even before Hardmode
 
-![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/GiantAnomalocaris.png)
+![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantAnomalocaris.png)
 * Juggerllusc, a massive sea snail that comes in various colors and can drop Flippers and Diving Helmets
 
 ![Juggerllusc](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Juggerllusc.png)
