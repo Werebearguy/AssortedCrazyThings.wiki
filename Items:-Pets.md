@@ -1,4 +1,7 @@
 ## Caught With Bug Net
+
+![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
+
 * Bottled Black Slime, caught with a Bug Net whenever you see a black Cute Slime
 * Bottled Blue Slime, caught with a Bug Net whenever you see a blue Cute Slime
 * Bottled Christmas Slime, caught with a Bug Net whenever you see a Christmas Cute Slime
