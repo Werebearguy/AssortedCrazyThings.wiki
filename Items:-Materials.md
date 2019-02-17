@@ -1,14 +1,23 @@
 ## Caught With a Net
 
-* Loose Dungeon Soul, obtained by capturing with a net during the Soul Harvester encounter
+* Loose Dungeon Soul
+![CaughtDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/CaughtDungeonSoul.png)
+	* Obtained by capturing with a net during the Soul Harvester encounter
 
-* Freed Dungeon Soul, obtained by capturing with a net after defeating Soul Harvester
+* Freed Dungeon Soul
+![CaughtDungeonSoulFreed](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/CaughtDungeonSoulFreed.png)
 	* All instances of Loose Dungeon Soul will convert to Freed upon defeating Soul Harvester
 
-* Chunky's Eye, obtained by capturing Chunky's Eye with a net after defeating Chunky
+* Chunky's Eye
+![ChunkysEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/ChunkysEye.png)
+	* Obtained by capturing Chunky's Eye with a net after defeating Chunky
 
-* Meatball's Eye, obtained by capturing Meatball's Eye with a net after defeating Meatball
+* Meatball's Eye
+![MeatballsEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/MeatballsEye.png)
+	* Obtained by capturing Meatball's Eye with a net after defeating Meatball
 
 ## Dropped By Enemies
 
-* Desiccated Leather, obtained as a random drop from Soul Harvester
+* Desiccated Leather
+![DesiccatedLeather](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DesiccatedLeather.png)
+	* Obtained as a random drop from Soul Harvester
