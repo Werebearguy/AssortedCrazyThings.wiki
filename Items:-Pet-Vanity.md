@@ -45,6 +45,8 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 		
 ## Docile Demon Eye Vanity
 
+![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/DocileDemonEye.png)
+
 In previous versions, there were twelve Unconscious Demon Eye pets. Now, there is only one Docile Demon Eye pet. This pet, thanks to advancements in eye surgery technology, can cover itself with various costumes to look like one of twelve different Demon Eyes. The new appearance will persist through dismissing, logging out, and so on, but will show as the default red eye to others in Multiplayer.
 
 In the current version, the old items are still around for eleven of the Unconcious Demon Eye pets, but those will be removed in the next release to clean up code. Be sure to swap to the Docile Demon Eye when you can.
