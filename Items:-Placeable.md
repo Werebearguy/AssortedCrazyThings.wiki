@@ -1,5 +1,6 @@
 ## Vanity/Decoration
 * Slime Beacon
+
 ![SlimeBeacon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SlimeBeacon.png)
 
 	* Sold by Party Girl after King Slime has been defeated
