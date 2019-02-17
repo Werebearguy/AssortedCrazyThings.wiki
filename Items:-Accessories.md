@@ -45,17 +45,17 @@
 		* Includes summoned minions
 	* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Light x50
 
-* Everburning Candle
+* Everburning Cursed Candle
 	* Inflicts cursed fire damage on all attacks
 		* Includes summoned minions
 	* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Cursed Flame x50
 
-* Everburning Candle
+* Everburning Shadowflame Candle
 	* Inflicts shadowflame damage on all attacks
 		* Includes summoned minions
 	* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Night x50
 
-* Everburning Candle
+* Everfrozen Candle
 	* Inflicts frostburn damage on all attacks
 		* Includes summoned minions
 	* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Ice Block x50
@@ -160,7 +160,7 @@
 	* Increased mana regeneration amd jump height 
 		* Jump height is equal to Shiny Red Balloon
 	* Glows in the dark
-	* Recipe: Crafted at a Tinkerer's Workbench with Star in a Balloon + Wisp in a Balloon
+	* Recipe: Crafted at a Tinkerer's Workbench with Star in a Balloon x1 + Wisp in a Balloon x1
 
 ## Consolation
 * Items below are rewarded for failing to defeat a vanilla boss within a certain amount of attempts
