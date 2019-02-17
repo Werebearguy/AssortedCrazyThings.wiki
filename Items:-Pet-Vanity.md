@@ -73,6 +73,8 @@ In the current version, the old items are still around for eleven of the Unconci
 			
 ## Lifelike Mechanical Frog Vanity
 
+![PetVanityExample2](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/EXAMPLE2.png)
+
 What is a prince (or princess) without their crown? The Lifelike Mechanical Frog can wear a cute little crown on their head. The crown will persist through logging out and dismissing, and only you can see your own frog's wonderful little crown in Multiplayer.
 
 * How to use:	
