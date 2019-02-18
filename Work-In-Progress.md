@@ -4,11 +4,11 @@ This is basically where we will say what we're working on. Priority is "Get it a
 Current Status: Adjusting for Release
 
 ## To-Do List: Both
-* Rest before working on next update
 * Fix stuff as necessary
 * Remove Unconscious Demon Eye pets and code in next update
 * Update wiki with new content
 * Recipe for Healing Drone
+* Balance for Healing Drone
 
 ## To-Do List: direwolf420
 * Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
