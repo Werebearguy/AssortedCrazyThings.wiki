@@ -8,11 +8,11 @@ Current Status: Adjusting for Release
 * Fix stuff as necessary
 * Remove Unconscious Demon Eye pets and code in next update
 * Update wiki with new content
+* Recipe for Healing Drone
 
 ## To-Do List: direwolf420
 * Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
 * Soul Savior Armor set transforms the Everhallowed Lantern minions' appearance
-* Healing Drone
 * Make everything not multiplayer compatible actually compatible
     * Cute slime vanity
     * Docile demon eye and mechanical frog texture
