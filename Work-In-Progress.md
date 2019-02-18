@@ -35,6 +35,7 @@ Current Status: Adjusting for Release
 * ADDITIONS
 	* Added Cute Knight Helmet, a helmet for your Cute Slimes
 	* Added Cute Wizard Hat, a hat for your Cute Slimes
+	* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
 
 * REMOVALS
 
