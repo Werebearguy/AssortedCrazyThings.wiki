@@ -12,11 +12,9 @@ Current Status: Adjusting for Release
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update
 
 ## To-Do List: direwolf420
-* Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
-* Soul Savior Armor set transforms the Everhallowed Lantern minions' appearance
 * Make everything not multiplayer compatible actually compatible
     * Cute slime vanity
-    * Docile demon eye and mechanical frog texture
+    * Docile demon eye
     * Slime beacon
 * UI for texture selection on Docile demon eye
 
