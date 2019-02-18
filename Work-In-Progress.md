@@ -9,6 +9,7 @@ Current Status: Adjusting for Release
 * Update wiki with new content
 * Recipe for Healing Drone
 * Balance for Healing Drone
+* Update set bonus and desc of soul savior armor and everhallowed lantern before next update
 
 ## To-Do List: direwolf420
 * Soul Savior Armor set boosts Everhallowed Lantern minion's damage by 30%
