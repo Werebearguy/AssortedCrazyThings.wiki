@@ -1,7 +1,7 @@
 ## Update As We Work
-This is basically where we will say what we're working on. Priority is "Get it all done and stop adding too much stuff before release".
+This is basically where we will say what we're working on.
 
-Current Status: Adjusting for Release
+Current Status: Working on things
 
 ## To-Do List: Both
 * Fix stuff as necessary
