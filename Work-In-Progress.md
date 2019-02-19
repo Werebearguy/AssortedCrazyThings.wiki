@@ -10,6 +10,7 @@ Current Status: Working on things
 * Recipe for Healing Drone
 * Balance for Healing Drone
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update
+* Update description of Everhallowed Lantern with the new functionality and tooltip
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
@@ -31,6 +32,7 @@ Current Status: Working on things
 	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
 
 * CHANGES
+	* New UI when right clicking for the Everhallowed Lantern
 
 * ADDITIONS
 	* Added Cute Knight Helmet, a helmet for your Cute Slimes
