@@ -18,8 +18,7 @@
 
 * Sigil of Pain Suppression
 ![SigilOfPainSuppression](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfPainSuppression.png)
-	* Drastically increases your defensde when you are at critically low health
-		* Critical health is defined as 20 health or less (Verify?)
+	* Drastically increases your defensde when you are about to die
 		* Provides buff "Rapid Healing", drastically increasing life regeneration for 10 seconds
 		* Your defense is greatly improved for 10 seconds
 	* Has a ten minute cooldown
@@ -29,8 +28,7 @@
 
 * Sigil of Retreat
 ![SigilOfRetreat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfRetreat.png)
-	* Teleports you home when health is dangerously low
-		* Critical health is defined as 20 health or less (Verify?)
+	* Teleports you home when you are about to die
 		* Teleports you to your spawn location
 	* Has a ten minute cooldown
 		* Cooldown ticks down even when not worn or worn in the vanity slot
