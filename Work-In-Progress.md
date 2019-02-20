@@ -18,6 +18,7 @@ Current Status: Working on things
     * Docile demon eye
     * Slime beacon
 * UI for texture selection on Docile demon eye
+* Move GlobalProjectile code to ModPlayer for cute slime vanity
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
