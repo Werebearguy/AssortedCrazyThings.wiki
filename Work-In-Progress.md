@@ -9,16 +9,15 @@ Current Status: Working on things
 * Update wiki with new content
 * Recipe for Healing Drone
 * Balance for Healing Drone
-* Update set bonus and desc of soul savior armor and everhallowed lantern before next update
-* Update description of Everhallowed Lantern with the new functionality and tooltip
+* Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
+* Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
+* Remove any "not working in MP" mentions on the wiki
+* For the Personal Sun/Moon add in their description how to get the alt textures
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
-    * Cute slime vanity
-    * Docile demon eye
     * Slime beacon
 * UI for texture selection on Docile demon eye
-* Move GlobalProjectile code to ModPlayer for cute slime vanity
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
@@ -31,6 +30,8 @@ Current Status: Working on things
 ## Premature Changelog
 * FIXES
 	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
+	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
+	* Pet Vanity syncs in multiplayer now
 
 * CHANGES
 	* New UI when right clicking for the Everhallowed Lantern
@@ -39,6 +40,9 @@ Current Status: Working on things
 	* Added Cute Knight Helmet, a helmet for your Cute Slimes
 	* Added Cute Wizard Hat, a hat for your Cute Slimes
 	* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
+	* Added Personal Sun, a small sun that provides you with constant sunlight
+	* Added Personal Moon, a small moon that provides you with constant moonlight
+	* Added Personal Sun and Moon, a combination of both
 
 * REMOVALS
 
