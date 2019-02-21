@@ -71,7 +71,7 @@ Current Status: Working on things
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 
 * REMOVALS
-		* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
+	* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
 
 * MISC
 	* Added images to the Wiki for most additions to the mod
