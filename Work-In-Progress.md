@@ -14,6 +14,7 @@ Current Status: Working on things
 * Add prices for newly added items
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
+* Add item icons to pet wiki
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
@@ -53,22 +54,22 @@ Current Status: Working on things
 	* Pets
 		* Added Bottled Chunky, obtained by catching Chunky with a Bug Net
 		* Added Bottled Fairy Slime, obtained by catching a Fairy Slime with a Bug Net
-		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
 		* Added Bottled Horned Slime, obtained by catching a Horned Slime with a Bug Net
 		* Added Bottled Illuminant Slime, dropped rarely from a wild Illuminant Slime enemies
 		* Added Bottled Joyous Slime, obtained by catching a Joyous Slime with a Bug Net
 		* Added Bottled Meatball, obtained by catching Meatball with a Bug Net
 		* Added Bottled Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
-		* Added Personal Moon, a small moon that provides you with constant moonlight
+		* Added Bottled Moon, a small personal moon that provides you with constant moonlight
 			* Crafted at a Crystal Ball with Moon Stone x1 + Sextant x1
-		* Added Personal Sun, a small sun that provides you with constant sunlight
+		* Added Bottled Sun, a small personal sun that provides you with constant sunlight
 			* Crafted at a Crystal Ball with Sun Stone x1 + Hellstone x25
-		* Added Personal Sun and Moon, a combination of both
+		* Added Bottled Sun and Moon, a combination of both
 		* Added Bottled Prince Slime, dropped rarely from King Slime
 		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
 		* Added Bottled Sting Slime, obtained by catching a Sting Slime with a Bug Net
 			* Comes in Black and Orange
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
+		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
 
 * REMOVALS
 	* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
