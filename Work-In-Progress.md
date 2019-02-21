@@ -12,6 +12,7 @@ Current Status: Working on things
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
 * Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
 * Remove any "not working in MP" mentions on the wiki
+* Add recipes for Personal Sun/Moon
 * For the Personal Sun/Moon add in their description how to get the alt textures
 
 ## To-Do List: direwolf420
