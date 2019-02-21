@@ -8,14 +8,12 @@ Current Status: Working on things
 * Remove Unconscious Demon Eye pets and code in next update
 * Update wiki with new content
 * Recipe for Healing Drone
-* Balance for Healing Drone
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
 * Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
 * Remove any "not working in MP" mentions on the wiki
 * For the Personal Sun/Moon add in their description how to get the alt textures
 * Add prices for newly added items
 * Brainstorm ideas for more drones
-* Make modded slimes into pets
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 
 ## To-Do List: direwolf420
@@ -38,16 +36,35 @@ Current Status: Working on things
 	* Pet Vanity syncs in multiplayer now
 
 * CHANGES
+	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
+	* Flying Spider is now smaller and less horrifying
+		* It's still the stuff of nightmares though
 	* New UI when right clicking for the Everhallowed Lantern
 	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern
 
 * ADDITIONS
-	* Added Cute Knight Helmet, a helmet for your Cute Slimes
-	* Added Cute Wizard Hat, a hat for your Cute Slimes
-	* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
-	* Added Personal Sun, a small sun that provides you with constant sunlight
-	* Added Personal Moon, a small moon that provides you with constant moonlight
-	* Added Personal Sun and Moon, a combination of both
+	* Pet Vanity
+		* Added Cute Knight Helmet, a helmet for your Cute Slimes
+		* Added Cute Wizard Hat, a hat for your Cute Slimes
+	* Pets
+		* Added Chunky, obtained by catching Chunky with a Bug Net
+		* Added Fairy Slime, obtained by catching a Fairy Slime with a Bug Net
+		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
+		* Added Horned Slime, obtained by catching a Horned Slime with a Bug Net
+		* Added Illuminant Slime, dropped rarely from a wild Illuminant Slime enemies
+		* Added Joyous Slime, obtained by catching a Joyous Slime with a Bug Net
+		* Added Meatball, obtained by catching Meatball with a Bug Net
+		* Added Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
+		* Added Personal Moon, a small moon that provides you with constant moonlight
+			* Crafted at a Crystal Ball with Moon Stone x1 + Sextant x1
+		* Added Personal Sun, a small sun that provides you with constant sunlight
+			* Crafted at a Crystal Ball with Sun Stone x1 + Hellstone x25
+		* Added Personal Sun and Moon, a combination of both
+		* Added Prince Slime, dropped rarely from King Slime
+		* Added Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
+		* Added Sting Slime, obtained by catching a Sting Slime with a Bug Net
+			* Comes in Black and Orange
+		* Added Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 
 * REMOVALS
 
