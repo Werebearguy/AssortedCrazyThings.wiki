@@ -14,6 +14,7 @@ Current Status: Working on things
 * Remove any "not working in MP" mentions on the wiki
 * Add recipes for Personal Sun/Moon
 * For the Personal Sun/Moon add in their description how to get the alt textures
+* Add prices for newly added items
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
