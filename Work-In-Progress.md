@@ -44,6 +44,10 @@ Current Status: Working on things
 	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern
 
 * ADDITIONS
+	* Configuration File
+		* Added a config file found in your "ModLoader/Mod Configs/" folder
+			* You can disable or enable certain content here
+			* Read the Wiki entry for more information
 	* Pet Vanity
 		* Added Cute Knight Helmet, a helmet for your Cute Slimes
 		* Added Cute Wizard Hat, a hat for your Cute Slimes
