@@ -47,24 +47,24 @@ Current Status: Working on things
 		* Added Cute Knight Helmet, a helmet for your Cute Slimes
 		* Added Cute Wizard Hat, a hat for your Cute Slimes
 	* Pets
-		* Added Chunky, obtained by catching Chunky with a Bug Net
-		* Added Fairy Slime, obtained by catching a Fairy Slime with a Bug Net
+		* Added Bottled Chunky, obtained by catching Chunky with a Bug Net
+		* Added Bottled Fairy Slime, obtained by catching a Fairy Slime with a Bug Net
 		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
-		* Added Horned Slime, obtained by catching a Horned Slime with a Bug Net
-		* Added Illuminant Slime, dropped rarely from a wild Illuminant Slime enemies
-		* Added Joyous Slime, obtained by catching a Joyous Slime with a Bug Net
-		* Added Meatball, obtained by catching Meatball with a Bug Net
-		* Added Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
+		* Added Bottled Horned Slime, obtained by catching a Horned Slime with a Bug Net
+		* Added Bottled Illuminant Slime, dropped rarely from a wild Illuminant Slime enemies
+		* Added Bottled Joyous Slime, obtained by catching a Joyous Slime with a Bug Net
+		* Added Bottled Meatball, obtained by catching Meatball with a Bug Net
+		* Added Bottled Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
 		* Added Personal Moon, a small moon that provides you with constant moonlight
 			* Crafted at a Crystal Ball with Moon Stone x1 + Sextant x1
 		* Added Personal Sun, a small sun that provides you with constant sunlight
 			* Crafted at a Crystal Ball with Sun Stone x1 + Hellstone x25
 		* Added Personal Sun and Moon, a combination of both
-		* Added Prince Slime, dropped rarely from King Slime
-		* Added Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
-		* Added Sting Slime, obtained by catching a Sting Slime with a Bug Net
+		* Added Bottled Prince Slime, dropped rarely from King Slime
+		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
+		* Added Bottled Sting Slime, obtained by catching a Sting Slime with a Bug Net
 			* Comes in Black and Orange
-		* Added Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
+		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 
 * REMOVALS
 
