@@ -5,7 +5,6 @@ Current Status: Working on things
 
 ## To-Do List: Both
 * Fix stuff as necessary
-* Remove Unconscious Demon Eye pets and code in next update
 * Update wiki with new content
 * Recipe for Healing Drone
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
@@ -72,6 +71,7 @@ Current Status: Working on things
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 
 * REMOVALS
+		* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
 
 * MISC
 	* Added images to the Wiki for most additions to the mod
