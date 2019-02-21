@@ -20,7 +20,6 @@ Current Status: Working on things
 * Make everything not multiplayer compatible actually compatible
     * Slime beacon
 * UI for texture selection on Docile demon eye
-* Flip Pet Moon draw (it's backwards for some reason)
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
@@ -38,6 +37,7 @@ Current Status: Working on things
 
 * CHANGES
 	* New UI when right clicking for the Everhallowed Lantern
+	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern
 
 * ADDITIONS
 	* Added Cute Knight Helmet, a helmet for your Cute Slimes
