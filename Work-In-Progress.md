@@ -20,6 +20,7 @@ Current Status: Working on things
 * Make everything not multiplayer compatible actually compatible
     * Slime beacon
 * UI for texture selection on Docile demon eye
+* remove the (NOT YET IMPLEMENTED) thing on the config page before release
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
