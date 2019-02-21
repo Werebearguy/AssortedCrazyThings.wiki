@@ -15,6 +15,8 @@ Current Status: Working on things
 * For the Personal Sun/Moon add in their description how to get the alt textures
 * Add prices for newly added items
 * Brainstorm ideas for more drones
+* Make modded slimes into pets
+* Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
