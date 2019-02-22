@@ -24,9 +24,12 @@ Current Status: Working on things
     * Slime beacon
 * UI for texture selection on Docile demon eye
 * remove the (NOT YET IMPLEMENTED) thing on the config page before release
+* Make the Guide Voodoorang a proper boomerang
+* Make the Bowmerang a proper boomerang
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
+* Make Bowmerang sprite
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
