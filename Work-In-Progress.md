@@ -77,6 +77,9 @@ Current Status: Working on things
 			* Comes in Black and Orange
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health (expert mode only)
+	* Weapons
+		* Added Guide Voodoorang, a boomerang version of the Guide Voodoo Doll
+			* If thrown into lava as a weapon, it will spawn Wall of Flesh if the Guide is alive
 
 * REMOVALS
 	* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
