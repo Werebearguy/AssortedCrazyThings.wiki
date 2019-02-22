@@ -15,6 +15,9 @@ Current Status: Working on things
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 * Add item icons to pet wiki
+* Cute Knight Helmet adjustment on certain Cute Slimes
+	* The bottom line of the helmet is supposed to line up with their chins
+	* Only Blue and Red seem to have it correctly aligned
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
