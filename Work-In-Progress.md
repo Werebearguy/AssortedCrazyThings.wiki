@@ -67,9 +67,9 @@ Current Status: Working on things
 		* Added Bottled Meatball, obtained by catching Meatball with a Bug Net
 		* Added Bottled Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
 		* Added Bottled Moon, a small personal moon that provides you with constant moonlight
-			* Crafted at a Crystal Ball with Moon Stone x1 + Sextant x1
+			* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
 		* Added Bottled Sun, a small personal sun that provides you with constant sunlight
-			* Crafted at a Crystal Ball with Sun Stone x1 + Hellstone x25
+			* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
 		* Added Bottled Sun and Moon, a combination of both
 		* Added Bottled Prince Slime, dropped rarely from King Slime
 		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
