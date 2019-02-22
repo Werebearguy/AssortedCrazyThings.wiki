@@ -6,7 +6,7 @@ Current Status: Working on things
 ## To-Do List: Both
 * Fix stuff as necessary
 * Update wiki with new content
-* Recipe for Healing Drone
+* Recipe for Healing Drone, mention in the wiki that it's expert mode only
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
 * Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
 * Remove any "not working in MP" mentions on the wiki
@@ -75,7 +75,7 @@ Current Status: Working on things
 		* Added Bottled Sting Slime, obtained by catching a Sting Slime with a Bug Net
 			* Comes in Black and Orange
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
-		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health
+		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health (expert mode only)
 
 * REMOVALS
 	* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
