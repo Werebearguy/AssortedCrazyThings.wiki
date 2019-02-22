@@ -1,7 +1,5 @@
 ## Caught With Bug Net
 
-### ADD THE OTHER ONES FROM NEXT VERSION HERE; TEXTURES FOR THE ITEMS AND PETS ALREADY PROVIDED
-
 * Cute Black Slime, caught with a Bug Net whenever you see a black Cute Slime
 * Cute Blue Slime, caught with a Bug Net whenever you see a blue Cute Slime
 * Cute Christmas Slime, caught with a Bug Net whenever you see a Christmas Cute Slime
