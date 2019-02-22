@@ -188,7 +188,7 @@
 
 * Flying Spider, a nightmare you wish didn't exist
 
-![FlyingSpider](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FlyingSpider.png)
+![FlyingSpider](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FlyngSpider.png)
 
 ## Marble Caves
 
