@@ -41,6 +41,7 @@ Current Status: Working on things
 	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
 	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
 	* Pet Vanity syncs in multiplayer now
+	* Empowering Flask buff now applies to already summoned minions
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
