@@ -32,6 +32,7 @@ Current Status: Working on things
 * Find out how to create a structure on world gen (do we need this still?)
 * Make Mummy Pet for the one guy (Taking a while to make a nice design)
 
+***
 
 ## Premature Changelog
 * FIXES
@@ -76,6 +77,7 @@ Current Status: Working on things
 		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health (expert mode only)
 	* Weapons
 		* Added Guide Voodoorang, a boomerang version of the Guide Voodoo Doll
+			* Can be used just like the regular Guide Voodoo Doll, but instead of disappearing, it will go back into your inventory
 			* If thrown into lava as a weapon, it will spawn Wall of Flesh if the Guide is alive
 
 * REMOVALS
