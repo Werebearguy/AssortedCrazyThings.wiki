@@ -14,7 +14,6 @@ Current Status: Working on things
 * Add prices for newly added items
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
-* Add item icons to pet wiki
 * Cute Knight Helmet adjustment on certain Cute Slimes
 	* The bottom line of the helmet is supposed to line up with their chins
 	* Only Blue and Red seem to have it correctly aligned
@@ -24,8 +23,6 @@ Current Status: Working on things
     * Slime beacon
 * UI for texture selection on Docile demon eye
 * remove the (NOT YET IMPLEMENTED) thing on the config page before release
-* Make the Guide Voodoorang a proper boomerang
-* Make the Bowmerang a proper boomerang
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
