@@ -23,6 +23,7 @@ Current Status: Working on things
     * Slime beacon
 * UI for texture selection on Docile demon eye
 * remove the (NOT YET IMPLEMENTED) thing on the config page before release
+* smoother transition animation of healing drone
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
