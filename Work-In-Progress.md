@@ -14,9 +14,6 @@ Current Status: Working on things
 * Add prices for newly added items
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
-* Cute Knight Helmet adjustment on certain Cute Slimes
-	* The bottom line of the helmet is supposed to line up with their chins
-	* Only Blue and Red seem to have it correctly aligned
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
@@ -36,10 +33,12 @@ Current Status: Working on things
 
 ## Premature Changelog
 * FIXES
-	* Sigil of Emergency now spawns a helper soul when damaged by a hostile projectile
+	* Sigil of Emergency spawns a helper soul when damaged by a hostile projectile
 	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
-	* Pet Vanity syncs in multiplayer now
-	* Empowering Flask buff now applies to already summoned minions
+	* Everhallowed Lantern works as expected when used in pre-HM
+	* Pet Vanity syncs in multiplayer
+	* Pet Vanity aligns properly in the rare cases it didn't
+	* Empowering Flask buff applies to already summoned minions
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
