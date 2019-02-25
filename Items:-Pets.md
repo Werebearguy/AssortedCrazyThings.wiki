@@ -70,6 +70,7 @@
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 * Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
     * Summoned via Companion Soul (Pet slot) ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
+* Alt recipe when `"PetsOnly": true`: Crafted at a Crystal Ball with Water Candle x5, Bone x20
 
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 * Cursed Skull, crafted at a Demon Altar with Bone x10
@@ -112,6 +113,7 @@
 ## Light Pets
 * Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
     * Summoned via Companion Soul (Light Pet slot) ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
+* Alt recipe when `"PetsOnly": true`: Crafted at a Crystal Ball with Water Candle x5, Bone x20
 
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
