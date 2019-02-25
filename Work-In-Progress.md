@@ -34,7 +34,7 @@ Current Status: Working on things
 
 ## Premature Changelog
 * FIXES
-	* Sigil of Emergency spawns a helper soul when damaged by a hostile projectile
+	* Sigil of Emergency also spawns a helper soul when damaged by a hostile projectile
 	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
 	* Everhallowed Lantern works as expected when used in pre-HM
 	* Pet Vanity syncs in multiplayer
@@ -70,7 +70,7 @@ Current Status: Working on things
 			* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
 		* Added Bottled Sun and Moon, a combination of both
 		* Added Bottled Prince Slime, dropped rarely from King Slime
-		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime enemies
+		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime
 		* Added Bottled Sting Slime, obtained by catching a Sting Slime with a Bug Net
 			* Comes in Black and Orange
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
