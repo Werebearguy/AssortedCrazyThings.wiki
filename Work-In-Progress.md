@@ -47,6 +47,7 @@ Current Status: Working on things
 		* It's still the stuff of nightmares though
 	* New UI when right clicking for the Everhallowed Lantern
 	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern
+	* Reduced health of Stone Soldier by 50%
 
 * ADDITIONS
 	* Configuration File
