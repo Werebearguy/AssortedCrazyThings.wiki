@@ -24,7 +24,6 @@ Current Status: Working on things
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
-* Make Bowmerang sprite
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
@@ -40,6 +39,7 @@ Current Status: Working on things
 	* Pet Vanity syncs in multiplayer
 	* Pet Vanity aligns properly in the rare cases it didn't
 	* Empowering Flask buff applies to already summoned minions
+	* Increase jump height of Harvester's first stage
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
