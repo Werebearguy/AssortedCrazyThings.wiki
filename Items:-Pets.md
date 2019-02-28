@@ -8,12 +8,14 @@
 * Cute Rainbow Slime, caught with a Bug Net whenever you see a rainbow Cute Slime
 * Cute Red Slime, caught with a Bug Net whenever you see a red Cute Slime
 * Cute Yellow Slime, caught with a Bug Net whenever you see a yellow Cute Slime
+    * Disabled by setting `'CuteSlimes':` to `false`
     * Summoned via Bottled Cute `Color` Slime
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
 
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 * Cute Gastropod, caught with a net in the Hallow
+    * Disabled by setting `'CuteSlimes':` to `false`
     * Summoned via Mysterious Pod ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteGastropod.png)
 
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteGastropod.png)
@@ -70,7 +72,6 @@
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 * Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
     * Summoned via Companion Soul (Pet slot) ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
-* Alt recipe when `"PetsOnly": true`: Crafted at a Crystal Ball with Water Candle x5, Bone x20
 
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 * Cursed Skull, crafted at a Demon Altar with Bone x10
@@ -113,7 +114,6 @@
 ## Light Pets
 * Companion Soul, crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
     * Summoned via Companion Soul (Light Pet slot) ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
-* Alt recipe when `"PetsOnly": true`: Crafted at a Crystal Ball with Water Candle x5, Bone x20
 
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
