@@ -21,9 +21,11 @@ Current Status: Working on things
 * UI for texture selection on Docile demon eye
 * remove the (NOT YET IMPLEMENTED) thing on the config page before release
 * Better water candle
+* Edit Cursed Skull pet to only have three frames, rather than four
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
+* Remove fourth frame of Cursed Skull pet projectile
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
@@ -40,6 +42,7 @@ Current Status: Working on things
 	* Pet Vanity aligns properly in the rare cases it didn't
 	* Empowering Flask buff applies to already summoned minions
 	* Increase jump height of Harvester's first stage
+	* Adjusted many things behind the scenes to make stuff work better
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
@@ -56,6 +59,7 @@ Current Status: Working on things
 			* Read the Wiki entry for more information
 	* Pet Vanity
 		* Added Cute Knight Helmet, a helmet for your Cute Slimes
+		* 
 		* Added Cute Wizard Hat, a hat for your Cute Slimes
 	* Pets
 		* Added Bottled Chunky, obtained by catching Chunky with a Bug Net
@@ -76,6 +80,7 @@ Current Status: Working on things
 			* Comes in Black and Orange
 		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
 		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health (expert mode only)
+		* Added Mini Fishron, a cute version of Duke Fishron that drops at a low rate from Duke Fishron
 	* Weapons
 		* Added Guide Voodoorang, a boomerang version of the Guide Voodoo Doll
 			* Can be used just like the regular Guide Voodoo Doll, but instead of disappearing, it will go back into your inventory
