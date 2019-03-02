@@ -59,7 +59,8 @@ Current Status: Working on things
 			* Read the Wiki entry for more information
 	* Pet Vanity
 		* Added Cute Knight Helmet, a helmet for your Cute Slimes
-		* 
+		* Added Cute Knight Shield, a shield for your Cute Slimes
+		* Added Cute Knight Sword, a sword for your Cute Slimes
 		* Added Cute Wizard Hat, a hat for your Cute Slimes
 	* Pets
 		* Added Bottled Chunky, obtained by catching Chunky with a Bug Net
