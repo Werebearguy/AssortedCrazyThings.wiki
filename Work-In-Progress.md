@@ -12,24 +12,25 @@ Current Status: Working on things
 * Remove any "not working in MP" mentions on the wiki
 * For the Personal Sun/Moon add in their description how to get the alt textures
 * Add prices for newly added items
-* Brainstorm ideas for more drones
-* Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 
 ## To-Do List: direwolf420
 * Make everything not multiplayer compatible actually compatible
     * Slime beacon
-* UI for texture selection on Docile demon eye
+* UI for pet appearance
+    * add reversed recipes
+* UI for pet accessories
+    * add reversed recipes, refactor system
 * remove the (NOT YET IMPLEMENTED) thing on the config page before release
 * Better water candle
-* Edit Cursed Skull pet to only have three frames, rather than four
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
-* Remove fourth frame of Cursed Skull pet projectile
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
 * Make Mummy Pet for the one guy (Taking a while to make a nice design)
+* Brainstorm ideas for more drones
+* Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 
 ***
 
