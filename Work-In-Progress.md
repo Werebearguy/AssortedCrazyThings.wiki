@@ -39,15 +39,20 @@ Current Status: Working on things
 	* Sigil of Emergency also spawns a helper soul when damaged by a hostile projectile
 	* Everhallowed Lantern selection doesn't despawn the last spawned minion anymore
 	* Everhallowed Lantern works as expected when used in pre-HM
-	* Pet Vanity syncs in multiplayer
-	* Pet Vanity aligns properly in the rare cases it didn't
-	* Empowering Flask buff applies to already summoned minions
+	* Pet Vanity now properly syncs in multiplayer
+	* Pet Vanity now properly aligns in the rare cases it didn't
+	* Empowering Flask buff now applies to already summoned minions
 	* Increase jump height of Harvester's first stage
 	* Adjusted many things behind the scenes to make stuff work better
 	* Strange Slime now spawns in one of four variations as intended
 
 * CHANGES
 	* All pet vanity items have been rolled into one new item; Costume Suitcase
+		* Right Click and hold with your mouse to see the available appearances for the following pets;
+			* Docile Demon Eye
+			* Inert Skull
+			* Soggy Fish Cake (Not yet implemented)
+			* Wyverntail
 		* Pet Vanity items are being phased out in favor of this one-for-all item
 		* All Pet Vanity items' recipes have been removed as a result
 		* Any Pet Vanity item that you may have can be crafted into a Costume Suitcase
@@ -67,9 +72,9 @@ Current Status: Working on things
 		* Added Costume Suitcase, an item that lets you pick vanity changes for any eligible pet from this mod
 			* Recipe TBD
 			* Can also be crafted using one of the previous pet vanity items
-		* Added Appearances to several pets
-			* Inert Skull can now look like a Dragon Skull from Old-gen console
-			* Wyverntail can now look like Mythical Wyvern, Arch Wyvern, and the old Arch Wyvern
+		* Added new appearances to several pets, found when using the Costume Suitcase
+			* Inert Skull
+			* Wyverntail
 		* Added new costumes for Cute Slimes
 			* Cute Knight Helmet
 			* Cute Knight Shield
