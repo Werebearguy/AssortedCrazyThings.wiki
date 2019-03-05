@@ -266,8 +266,7 @@ See the `NPCs: Common Entities` wiki page to learn where to find the required en
 
 * Pigronata
 	* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
-    * Summoned via Pigronata 
-	* Appearance can be changed with Costume Suitcase
+	* Summoned via Pigronata 
 	
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
