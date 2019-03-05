@@ -69,6 +69,6 @@ There are some pets that have various appearance differences, such as the Docile
 	* Craft the Costume Suitcase at TBD with TBD ![VanitySelector](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/VanitySelector.png)
 	* Bring out your eligible pet ( See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) to know which are eligible)
 	* Place the Costume Suitcase on your hotbar
-	* Hold Right Click, and mouse over the skin you wish to use for your pet
-	* Let go of the Right Mouse Button while hovering over or close to the appearance you want to apply it
+	* Hold Left Click (Pet) or Right click (Light Pet), and mouse over the skin you wish to use for your pet
+	* Let go of the Mouse Button while hovering over or close to the appearance you want to apply it
 	* The skin you select is saved with your character, so you do not need to reapply it every time you load your save
