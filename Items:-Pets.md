@@ -307,6 +307,15 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
+* Healing Drone
+	* Crafted at any Hardmode Anvil with Drone Partsx1, Wire Bulb x1, Life Crystal x1, Wire x5, Cog x5
+	* Heals the player for 0.75 HP/s when their health falls below 50%
+    * Item: Healing Drone
+
+![HealingDroneItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HealingDroneItem.png)
+
+![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
+
 ## Expert Mode Only
 * Brain of Confusion
 	* Crafted at a Demon Altar with Brain of Confusion x1
