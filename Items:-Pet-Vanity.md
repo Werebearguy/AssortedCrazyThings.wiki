@@ -33,6 +33,15 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Kitchen Knife, accessory slot
 ![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
 		* Your Cute Slime can't hurt itself with this knife, don't worry
+	* Cute Knight Helmet, head slot
+![PetAccessoryMetalHelmet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMetalHelmet.png)
+		* It's not very effective
+	* Cute Knight Shield, accessory slot
+![PetAccessoryToyShield](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyShield.png)
+		* Doubles as a dinner plate
+	* Cute Knight Sword, hand slot
+![PetAccessoryToySword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySword.png)
+		* Don't worry, it's a stuffed toy
 	* Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
@@ -42,44 +51,24 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Staff, hand slot
 ![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
 		* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
+	* Cute Wizard Hat, head slot
+![PetAccessoryWizardHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryWizardHat.png)
+		* +0 Magic, +10 Cute
 		
-## Docile Demon Eye Vanity
+## Alternate Sprites
 
-![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/DocileDemonEye.png)
+![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DocileDemonEye.png)
 
-In previous versions, there were twelve Unconscious Demon Eye pets. Now, there is only one Docile Demon Eye pet. This pet, thanks to advancements in eye surgery technology, can cover itself with various costumes to look like one of twelve different Demon Eyes. The new appearance will persist through dismissing, logging out, and so on, but will show as the default red eye to others in Multiplayer.
+![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CursedSkull.png) 
 
-In the current version, the old items are still around for eleven of the Unconcious Demon Eye pets, but those will be removed in the next release to clean up code. Be sure to swap to the Docile Demon Eye when you can.
+![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-* How to use:	
-	* Craft a Demon Eye Contact Case at a Workbench with Lens x11
-![DemonEyeContactCase](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/DemonEyeContactCase.png)
-	* Summon your Docile Demon Eye pet
-	* Place the Demon Eye Contact Case in your hotbar
-	* Left click while the Demon Eye Contact Case is highlighted to cycle through the available appearances
-		* The order in which the appearance cycles is as follows;
-			* Red Normal
-			* Green Normal
-			* Purple Normal
-			* Red Toothy
-			* Green Toothy
-			* Purple Toothy
-			* Red Mechanical
-			* Green Mechanical
-			* Purple Mechanical
-			* Red Laser
-			* Green Laser
-			* Purple Laser
-			
-## Lifelike Mechanical Frog Vanity
+There are some pets that have various appearance differences, such as the Docile Demon Eye and Young Wyvern. These pets, which are labeled on the Pets wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion while not adding extra items here and there for one or two different appearances. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
-![PetVanityExample2](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/EXAMPLE2.png)
-
-What is a prince (or princess) without their crown? The Lifelike Mechanical Frog can wear a cute little crown on their head. The crown will persist through logging out and dismissing, and only you can see your own frog's wonderful little crown in Multiplayer.
-
-* How to use:	
-	* Craft a Tiny Prince's Tiny Crown at any Anvil with Gold Bar x1
-![TinyFrogCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/TinyFrogCrown.png)
-	* Summon your Lifelike Mechanical Frog
-	* Place the Tiny Prince's Tiny Crown in your hotbar
-	* Left click while the Tiny Prince's Tiny Crown is highlighted to equip or remove a tiny golden crown
+* How to use:
+	* Craft the Costume Suitcase at TBD with TBD ![VanitySelector](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/VanitySelector.png)
+	* Bring out your eligible pet ( See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) to know which are eligible)
+	* Place the Costume Suitcase on your hotbar
+	* Hold Right Click, and mouse over the skin you wish to use for your pet
+	* Let go of the Right Mouse Button while hovering over or close to the appearance you want to apply it
+	* The skin you select is saved with your character, so you do not need to reapply it every time you load your save
