@@ -44,8 +44,13 @@ Current Status: Working on things
 	* Empowering Flask buff applies to already summoned minions
 	* Increase jump height of Harvester's first stage
 	* Adjusted many things behind the scenes to make stuff work better
+	* Strange Slime now spawns in one of four variations as intended
 
 * CHANGES
+	* All pet vanity items have been rolled into one new item; Costume Suitcase
+		* Pet Vanity items are being phased out in favor of this one-for-all item
+		* All Pet Vanity items' recipes have been removed as a result
+		* Any Pet Vanity item that you may have can be crafted into a Costume Suitcase
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
 	* Flying Spider is now smaller and less horrifying
 		* It's still the stuff of nightmares though
@@ -59,37 +64,52 @@ Current Status: Working on things
 			* You can disable or enable certain content here
 			* Read the Wiki entry for more information
 	* Pet Vanity
-		* Added Cute Knight Helmet, a helmet for your Cute Slimes
-		* Added Cute Knight Shield, a shield for your Cute Slimes
-		* Added Cute Knight Sword, a sword for your Cute Slimes
-		* Added Cute Wizard Hat, a hat for your Cute Slimes
+		* Added Costume Suitcase, an item that lets you pick vanity changes for any eligible pet from this mod
+			* Recipe TBD
+			* Can also be crafted using one of the previous pet vanity items
+		* Added Appearances to several pets
+			* Inert Skull can now look like a Dragon Skull from Old-gen console
+			* Wyverntail can now look like Mythical Wyvern, Arch Wyvern, and the old Arch Wyvern
+		* Added new costumes for Cute Slimes
+			* Cute Knight Helmet
+			* Cute Knight Shield
+			* Cute Knight Sword
+			* Cute Knight Wizard Hat
 	* Pets
-		* Added Bottled Chunky, obtained by catching Chunky with a Bug Net
-		* Added Bottled Fairy Slime, obtained by catching a Fairy Slime with a Bug Net
-		* Added Bottled Horned Slime, obtained by catching a Horned Slime with a Bug Net
-		* Added Bottled Illuminant Slime, dropped rarely from a wild Illuminant Slime enemies
-		* Added Bottled Joyous Slime, obtained by catching a Joyous Slime with a Bug Net
-		* Added Bottled Meatball, obtained by catching Meatball with a Bug Net
-		* Added Bottled Ocean Slime, obtained by catching an Ocean Slime with a Bug Net
-		* Added Bottled Moon, a small personal moon that provides you with constant moonlight
-			* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
-		* Added Bottled Sun, a small personal sun that provides you with constant sunlight
-			* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
-		* Added Bottled Sun and Moon, a combination of both
-		* Added Bottled Prince Slime, dropped rarely from King Slime
-		* Added Bottled Rainbow Slime, dropped rarely from a wild Rainbow Slime
-		* Added Bottled Sting Slime, obtained by catching a Sting Slime with a Bug Net
-			* Comes in Black and Orange
-		* Added Bottled Turtle Slime, obtained by catching a Turtle Slime with a Bug Net
-		* Added Healing Drone, a light pet that heals you by 0.75 HP/s when under 50% health (expert mode only)
-		* Added Mini Fishron, a cute version of Duke Fishron that drops at a low rate from Duke Fishron
+		* Several modded enemies can now be captured as pets
+			* Chunky
+			* Fairy Slime
+			* Horned Slime
+			* Joyous Slime
+			* Meatball
+			* Ocean Slime
+			* Sting Slime (both colors)
+			* Turtle Slime
+		* Several vanilla enemies can now drop new pets
+			* King Slime drops Bottled Prince Slime
+			* Duke Fishron drops Soggy Fish Cake
+			* Illuminant Slime (enemy) drops Bottled Illuminant Slime
+			* Rainbow Slime (enemy) drops Bottled Rainbow Slime
+		* Several new pets can now be crafted
+			* Bottled Moon, a miniature version of your world's current moon
+				* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
+			* Bottled Sun, a miniature version of your world's current sun
+				* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
+			* Bottled Sun and Moon, a combination of both the Bottled Moon and Bottled Sun
+				* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
+			* Healing Drone, a light pet which heals you for 0.75 HP/s when under 50% health
+				* Recipe TBD
 	* Weapons
 		* Added Guide Voodoorang, a boomerang version of the Guide Voodoo Doll
-			* Can be used just like the regular Guide Voodoo Doll, but instead of disappearing, it will go back into your inventory
-			* If thrown into lava as a weapon, it will spawn Wall of Flesh if the Guide is alive
+			* Crafted at a Demon Altar with Guide Voodoo Doll x1
+			* Functions as a normal boomerang
+			* When thrown as a weapon into lava, it spawns the Wall of Flesh if eligible, and returns to your inventory
 
 * REMOVALS
-	* Removed Unconscious Demon Eye pets, leaving Docile Demon Eye as the only Demon Eye pet
+	* Removed all instances of Unconscious Demon Eye pets and items
+	* Removed crafting recipes for the following items;
+		* Demon Eye Contact Case
+		* Tiny Prince's Tiny Crown
 
 * MISC
 	* Added images to the Wiki for most additions to the mod
