@@ -25,7 +25,7 @@
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungHarpy.png)
 ## Dropped By Enemies
 * Baby Ocram, rare drop from Spawn of Ocram
-    * Summoned via Mysterious Pod ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcram.png)
+    * Summoned via Baby Ocram ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcram.png)
 
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 * Goblet, rare drop from Goblin Invasions
