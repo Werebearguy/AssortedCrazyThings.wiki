@@ -48,12 +48,14 @@ Current Status: Working on things
 
 * CHANGES
 	* All (non-slime) Pet Vanity items have been rolled into one new item; Costume Suitcase
-		* Left Click and hold with your mouse to see the available appearances for the following pets:
+		* Click and hold with your mouse to see the available appearances for the following pets:
 			* Docile Demon Eye
 			* Lifelike Mechanical Frog
 			* Inert Skull (Not yet implemented) (**REMOVE THESE WHEN RELEASED**)
 			* Soggy Fish Cake (Not yet implemented)
 			* Wyverntail (Not yet implemented)
+			* Bottled Moon (Not yet implemented)
+		* Left click to change vanity pet appearance, right click to change light pet appearance
 		* Demon Eye Contact Case and Tiny Prince's Tiny Crown are being phased out in favor of this one-for-all item
 		* Their recipes have been removed as a result
 		* Any Pet Vanity item that you may have can be crafted into a Costume Suitcase
