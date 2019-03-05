@@ -9,9 +9,8 @@ Current Status: Working on things
 * Recipe for Healing Drone, mention in the wiki that it's expert mode only
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
 * Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
-* Remove any "not working in MP" mentions on the wiki
+* Remove any "not working in MP" mentions on the wiki (except Slime Beacon)
 * Add prices for newly added items
-
 * Go through all items and update their tooltips/stats/everything on the wiki
 * remove the (NOT YET IMPLEMENTED) stuff on the wiki when it comes up anywhere
 
