@@ -20,7 +20,7 @@ Current Status: Working on things
     * add reversed recipes, refactor system
 
 ## To-Do List: Werebearguy
-* Recipe for Pretty Mask
+* more pet sprites
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
@@ -96,6 +96,7 @@ Current Status: Working on things
 		* Several vanilla enemies can now drop new pets
 			* King Slime drops Bottled Prince Slime
 			* Duke Fishron drops Soggy Fish Cake
+			* Wall of Flesh drops Wall Fragment
 			* Illuminant Slime (enemy) drops Bottled Illuminant Slime
 			* Rainbow Slime (enemy) drops Bottled Rainbow Slime
 		* Several new pets can now be crafted
@@ -112,6 +113,9 @@ Current Status: Working on things
 			* Crafted at a Demon Altar with Guide Voodoo Doll x1
 			* Functions as a normal boomerang
 			* When thrown as a weapon into lava, it spawns the Wall of Flesh if eligible, and returns to your inventory
+	* Vanity Armor
+		* Added Pretty Mask
+			* 'Goes well with a red scarf, red gloves, red boots, and your birthday suit'
 
 * REMOVALS
 	* Removed all instances of Unconscious Demon Eye pets and items
