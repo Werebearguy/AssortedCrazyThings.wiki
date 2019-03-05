@@ -47,21 +47,23 @@ Current Status: Working on things
 	* Strange Slime now spawns in one of four variations as intended
 
 * CHANGES
-	* All pet vanity items have been rolled into one new item; Costume Suitcase
-		* Right Click and hold with your mouse to see the available appearances for the following pets;
+	* All (non-slime) Pet Vanity items have been rolled into one new item; Costume Suitcase
+		* Left Click and hold with your mouse to see the available appearances for the following pets:
 			* Docile Demon Eye
-			* Inert Skull
+			* Lifelike Mechanical Frog
+			* Inert Skull (Not yet implemented) (**REMOVE THESE WHEN RELEASED**)
 			* Soggy Fish Cake (Not yet implemented)
-			* Wyverntail
-		* Pet Vanity items are being phased out in favor of this one-for-all item
-		* All Pet Vanity items' recipes have been removed as a result
+			* Wyverntail (Not yet implemented)
+		* Demon Eye Contact Case and Tiny Prince's Tiny Crown are being phased out in favor of this one-for-all item
+		* Their recipes have been removed as a result
 		* Any Pet Vanity item that you may have can be crafted into a Costume Suitcase
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
 	* Flying Spider is now smaller and less horrifying
 		* It's still the stuff of nightmares though
-	* New UI when right clicking for the Everhallowed Lantern
-	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern
-	* Reduced health of Stone Soldier by 50%
+	* New UI for selecting minions with the Everhallowed Lantern
+	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern (30% damage increase)
+	* Soul of Sight minion summoned by the Everhallowed Lantern now has increased invincibility frame length by 40%, but causes the 'Cursed Inferno' twice as often
+	* Reduced health of Stone Soldier by 50% and spawn rate by 20%
 
 * ADDITIONS
 	* Configuration File
@@ -69,7 +71,7 @@ Current Status: Working on things
 			* You can disable or enable certain content here
 			* Read the Wiki entry for more information
 	* Pet Vanity
-		* Added Costume Suitcase, an item that lets you pick vanity changes for any eligible pet from this mod
+		* Added Costume Suitcase, an item that lets you pick appearances for any eligible pet from this mod
 			* Recipe TBD
 			* Can also be crafted using one of the previous pet vanity items
 		* Added new appearances to several pets, found when using the Costume Suitcase
@@ -112,7 +114,7 @@ Current Status: Working on things
 
 * REMOVALS
 	* Removed all instances of Unconscious Demon Eye pets and items
-	* Removed crafting recipes for the following items;
+	* Removed crafting recipes for the following items:
 		* Demon Eye Contact Case
 		* Tiny Prince's Tiny Crown
 
