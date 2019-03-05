@@ -10,18 +10,14 @@ Current Status: Working on things
 * Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
 * Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
 * Remove any "not working in MP" mentions on the wiki
-* For the Personal Sun/Moon add in their description how to get the alt textures
 * Add prices for newly added items
 
+* Go through all items and update their tooltips/stats/everything on the wiki
+* remove the (NOT YET IMPLEMENTED) stuff on the wiki when it comes up anywhere
+
 ## To-Do List: direwolf420
-* Make everything not multiplayer compatible actually compatible
-    * Slime beacon
-* UI for pet appearance
-    * add reversed recipes
 * UI for pet accessories
     * add reversed recipes, refactor system
-* remove the (NOT YET IMPLEMENTED) thing on the config page before release
-* Better water candle
 
 ## To-Do List: Werebearguy
 * Recipe for Pretty Mask
@@ -31,6 +27,9 @@ Current Status: Working on things
 * Make Mummy Pet for the one guy (Taking a while to make a nice design)
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
+* Make everything not multiplayer compatible actually compatible
+    * Slime beacon
+* Better water candle
 
 ***
 
