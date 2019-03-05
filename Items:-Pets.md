@@ -274,8 +274,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Tortured Soul
 	* Crafted at a Demon Altar with Classy Cane x1
-    * Summoned via Tortured Soul 
-	* Appearance can be changed with Costume Suitcase
+    * Summoned via Tortured Soul
 
 ![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoul.png)
 
