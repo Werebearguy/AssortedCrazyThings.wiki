@@ -1,5 +1,5 @@
 ## Caught With Bug Net
-See the `NPCs: Common Entities` wiki page to learn where to find the required enemies
+See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities) wiki page to learn where to find the required enemies
 
 * Chunky
     * Summoned via Bottled Chunky
