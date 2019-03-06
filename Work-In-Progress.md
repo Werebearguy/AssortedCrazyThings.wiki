@@ -7,11 +7,9 @@ Current Status: Finalizing Release Candidate
 * Fix stuff as necessary
 * Update wiki with all changes coming in next release
 * Remove any "not working in MP" mentions on the wiki (except Slime Beacon)
-* Go through all items and update their tooltips/stats/everything on the wiki
+* Go through all items and update their tooltips/stats/sell value/everything on the wiki
 
 ## To-Do List: direwolf420
-* UI for pet accessories
-    * add reversed recipes, refactor system
 
 ## To-Do List: Werebearguy
 * more pet sprites
@@ -23,6 +21,8 @@ Current Status: Finalizing Release Candidate
 * Make everything not multiplayer compatible actually compatible
     * Slime beacon
 * Better water candle
+* UI for pet accessories
+    * add reversed recipes, refactor system
 
 ***
 
