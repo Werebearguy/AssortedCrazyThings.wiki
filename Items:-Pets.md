@@ -214,7 +214,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 
 * Companion Soul
-	* Crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
+	* Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
     * Summoned via Companion Soul (Pet slot)
 	
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
@@ -299,7 +299,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ## Light Pets
 * Companion Soul
-	* Crafted at a Crystal Ball with Freed Dungeon Soul x1, Desiccated Leather x1, Bone x2
+	* Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
     * Summoned via Companion Soul (Light Pet slot) 
 
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
@@ -307,7 +307,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
 * Healing Drone
-	* Crafted at any Hardmode Anvil with Drone Parts x1, Wire Bulb x1, Life Crystal x1, Wire x5, Cog x5
+	* Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
 	* Heals the player for 0.75 HP/s when their health falls below 50%
     *  Summoned via Healing Drone
 
