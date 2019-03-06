@@ -36,6 +36,7 @@
 		* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 		* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
 	* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+	* Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
 
 * Pocket Sand
 ![PocketSand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PocketSand.png)
