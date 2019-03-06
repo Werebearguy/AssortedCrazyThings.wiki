@@ -111,6 +111,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Lil Wraps
 	* Rare drop from any Mummy enemy
     * Summoned via Gilded Coffin
+	* Appearance can be changed with Costume Suitcase
 	
 ![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
 
@@ -333,6 +334,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 	* Provides a modest amount of light
 	* Appearance matches your current world's background moon, including moon phases
     *  Summoned via Bottled Moon
+	* Appearance can be changed with Costume Suitcase
 
 ![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
 
@@ -354,6 +356,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 	* Both the Sun and Moon light pets are visible at the same time
 	* Both the Sun and Moon change appearance according to your world's current sun and moon
 	* Summoned via Bottled Sun and Moon
+	* Appearance (Moon only) can be changed with Costume Suitcase
 
 ![SunMoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunMoonPetItem.png)
 
