@@ -5,14 +5,9 @@ Current Status: Working on things
 
 ## To-Do List: Both
 * Fix stuff as necessary
-* Update wiki with new content
-* Recipe for Healing Drone, mention in the wiki that it's expert mode only
-* Update set bonus and desc of soul savior armor and everhallowed lantern before next update on the wiki
-* Update description of Everhallowed Lantern with the new functionality and tooltip on the wiki
+* Update wiki with all changes coming in next release
 * Remove any "not working in MP" mentions on the wiki (except Slime Beacon)
-* Add prices for newly added items
 * Go through all items and update their tooltips/stats/everything on the wiki
-* remove the (NOT YET IMPLEMENTED) stuff on the wiki when it comes up anywhere
 
 ## To-Do List: direwolf420
 * UI for pet accessories
@@ -20,11 +15,9 @@ Current Status: Working on things
 
 ## To-Do List: Werebearguy
 * more pet sprites
-* add remaining alt sprites on the wiki on the `Items: Pets` page, add an "Appearance can be changed with Costume Suitcase" lin in addition to the "summoned via..." line
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
-* Make Mummy Pet for the one guy (Taking a while to make a nice design)
 * Brainstorm ideas for more drones
 * Slime Handler Knapsack Upgrade, item, recipe, texture, minion textures (same as previous ones?, new ones) + modded NPC ones (i.e. chunky)
 * Make everything not multiplayer compatible actually compatible
