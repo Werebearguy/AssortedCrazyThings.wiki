@@ -29,7 +29,7 @@
 	* Extremely weak knockback (default)
 	* Uses 10 mana
 	* Summons a Soul to fight for you
-	* Right click to cycle through available forms
+	* Right click to select from available forms
 	* Fight mechanical bosses to unlock new minions
 		* Freed : Default, as strong as two of Everglow Lantern's minions
 		* Might : Post-Destroyer, highest damage and knockback
