@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Working on things
+Current Status: Finalizing Release Candidate
 
 ## To-Do List: Both
 * Fix stuff as necessary
