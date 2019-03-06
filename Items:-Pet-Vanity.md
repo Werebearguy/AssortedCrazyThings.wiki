@@ -2,7 +2,7 @@
 
 ![PetVanityExample](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/EXAMPLE.png)
 
-Cute Slimes can wear accessories and hats, just like you. These worn items will persist through most forms of dismissing, including logging out and changing pets. In Multiplayer, the accessories will only show up for the player that owns the Cute Slime.
+Cute Slimes can wear accessories and hats, just like you. These worn items will persist through most forms of dismissing, including logging out and changing pets.
 
 * How to use:
 	* Craft any of the below Cute Vanity items at a Loom using 15 Silk per item
