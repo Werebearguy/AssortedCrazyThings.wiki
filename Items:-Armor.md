@@ -22,6 +22,7 @@
 
 	`Damage reflected = damage dealt by NPC * (maximum amount of minions / 10) * current summon damage boost`
 	* (note: current summon damage boost is a percentage, 100% if no boost is applied)
+	* Additional Bonus: Minions summoned by the Everhallowed Lantern become "empowered" and gain 30% more damage
 
 ## Vanity
 
