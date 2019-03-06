@@ -315,6 +315,37 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
 
+* Personal Moon
+	* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
+	* Provides a modest amount of light
+	* Appearance matches your current world's background moon, including moon phases
+    *  Summoned via Bottled Moon
+
+![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
+
+![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
+	
+* Personal Sun
+	* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
+	* Provides a hefty amount of light
+	* Appearance changes during a Solar Eclipse, or if you wear Sunglasses
+	* Summoned via Bottled Sun
+	
+![SunPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunPetItem.png)
+
+![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png)
+	
+* Personal Sun and Moon
+	* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
+	* Provides some light behind you and a hefty amount of light in front of you
+	* Both the Sun and Moon light pets are visible at the same time
+	* Both the Sun and Moon change appearance according to your world's current sun and moon
+	* Summoned via Bottled Sun and Moon
+
+![SunMoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunMoonPetItem.png)
+
+![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png) ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
+
 ## Expert Mode Only
 * Brain of Confusion
 	* Crafted at a Demon Altar with Brain of Confusion x1
