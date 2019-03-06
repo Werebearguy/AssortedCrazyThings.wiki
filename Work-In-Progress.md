@@ -20,6 +20,7 @@ Current Status: Working on things
 
 ## To-Do List: Werebearguy
 * more pet sprites
+* add remaining alt sprites on the wiki on the `Items: Pets` page, add an "Appearance can be changed with Costume Suitcase" lin in addition to the "summoned via..." line
 
 ## Absolute Lowest Priority
 * Find out how to create a structure on world gen (do we need this still?)
