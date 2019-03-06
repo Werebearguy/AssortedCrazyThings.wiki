@@ -77,6 +77,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Young Harpy
     * Summoned via Clump of Down Feathers
+	* Appearance can be changed with Costume Suitcase
 	
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpy.png)
 
@@ -106,6 +107,14 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![IlluminantSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/IlluminantSlimeItem.png)
 
 ![IlluminantSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/IlluminantSlime.png)
+
+* Lil Wraps
+	* Rare drop from any Mummy enemy
+    * Summoned via Gilded Coffin
+	
+![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
+
+![LilWraps](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LilWraps.png)
 
 * Mini Fishron
 	* Rare drop from Duke Fishron
@@ -151,6 +160,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Queen Larva
 	* Rare drop from Queen Bee 
     * Summoned via Queen Larva
+	* Appearance can be changed with Costume Suitcase
 
 ![QueenLarvaItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/QueenLarvaItem.png)
 
@@ -176,6 +186,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Abeemination
 	* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
     * Summoned via Abeemination
+	* Appearance can be changed with Costume Suitcase
 	
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
 
@@ -267,6 +278,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Pigronata
 	* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 	* Summoned via Pigronata 
+	* Appearance can be changed with Costume Suitcase
 	
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
@@ -283,6 +295,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Vampire Bat
 	* Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
     * Summoned via Fixed Bat Wing 
+	* Appearance can be changed with Costume Suitcase
 	
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBat.png)
 
