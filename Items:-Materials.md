@@ -21,3 +21,7 @@
 * Desiccated Leather
 ![DesiccatedLeather](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DesiccatedLeather.png)
 	* Obtained as a random drop from Soul Harvester
+
+* Drone Parts
+![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
+	* Obtained from a Destroyer Treasure Bag in expert mode
