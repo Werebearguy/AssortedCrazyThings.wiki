@@ -28,6 +28,7 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 	* Adjusted many things behind the scenes to make stuff work better
 	* Strange Slime now spawns in one of four variations as intended
 	* Improved Dungeon Soul spawning during the Harvester boss fight, as well as the conversion from inert to awakened when killed
+	* Fixed unexpected PvP bug with candle accessories; will not apply debuffs on enemy players
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
@@ -44,8 +45,6 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 	* Increased jump height of Harvester's first stage
 	* Soul of Sight minion summoned by the Everhallowed Lantern now has increased invincibility frame length by 40%, but causes the 'Cursed Inferno' twice as often
 	* Stone Soldier health reduced by 50% and spawn rate reduced by 20%
-	* Ever*** Candle items do not deal damage to other players in Multiplayer
-		* This caused all kinds of bugs, so we just removed it for now
 
 * ADDITIONS
 	* Configuration File
