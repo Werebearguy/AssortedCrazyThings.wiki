@@ -27,8 +27,8 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 	* Empowering Flask buff now applies to already summoned minions
 	* Increase jump height of Harvester's first stage
 	* Adjusted many things behind the scenes to make stuff work better
-	* Strange Slime now spawns in one of four variations as intended* FIXES
-    * Improved Dungeon Soul spawning during the Harvester boss fight, as well as the conversion from inert to awakened when killed
+	* Strange Slime now spawns in one of four variations as intended
+	* Improved Dungeon Soul spawning during the Harvester boss fight, as well as the conversion from inert to awakened when killed
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
