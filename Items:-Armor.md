@@ -43,3 +43,4 @@
 	* Crafted at a Loom with Silk x50 + Red Husk x1
 	* "Goes well with a red scarf, red gloves, red boots, and your birthday suit"
 
+***
