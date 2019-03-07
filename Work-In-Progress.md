@@ -13,6 +13,7 @@ Current Status: Finalizing Release Candidate
 
 ## To-Do List: Werebearguy
 * Final lap, see above
+* Make a screenshot of the UI for the Vanity selector in the Pet Vanity wiki page
 
 ## Premature Changelog Additions
 * FIXES
