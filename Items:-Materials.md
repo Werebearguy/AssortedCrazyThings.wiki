@@ -28,7 +28,7 @@
 
 * Desiccated Leather
 ![DesiccatedLeather](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DesiccatedLeather.png)
-	* Obtained as a random drop from Soul Harvester
+	* Obtained as a drop from Soul Harvester
 
 ***
 
