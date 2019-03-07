@@ -13,3 +13,7 @@ Current Status: Finalizing Release Candidate
 
 ## To-Do List: Werebearguy
 * Final lap, see above
+
+## Premature Changelog Additions
+* FIXES
+    * Improved Dungeon Soul spawning during the Harvester boss fight, aswell as the conversion from inert to awakened when killed
