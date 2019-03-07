@@ -453,8 +453,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Personal Moon
     * Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
     * Provides a modest amount of light
-    * Appearance matches your current world's background moon, including moon phases
-    * Can not be dyed
+    * Appearance matches your current world's moon phases
+    * Cannot be dyed
     * Summoned via Bottled Moon
     * Appearance can be changed with Costume Suitcase
 
@@ -469,7 +469,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
     * Provides a hefty amount of light
     * Appearance changes during a Solar Eclipse, or if you wear Sunglasses
-    * Can not be dyed
+    * Cannot be dyed
     * Summoned via Bottled Sun
     
 ![SunPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunPetItem.png)
@@ -484,7 +484,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Provides some light behind you and a hefty amount of light in front of you
     * Both the Sun and Moon light pets are visible at the same time
     * Both the Sun and Moon change appearance according to your world's current sun and moon
-    * Can not be dyed
+    * Cannot be dyed
     * Summoned via Bottled Sun and Moon
     * Appearance (Moon only) can be changed with Costume Suitcase
 
