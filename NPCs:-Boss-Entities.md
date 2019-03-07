@@ -1,12 +1,24 @@
 ## Foldfish
 
 ![Foldfishhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/FoldfishBoss_Head_Boss.png)
+
+* Summoned via Origami Manual
+![Origami Manual](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/OrigamiManual.png)
+	* "This book can be folded a thousand times..."
+		* Summons the Foldfish
+	* Source: Rare drop from Animated Tome
+
 * Joke boss that originated over a typo of goldfish
 * Summoned by using an Origami Manual, a drop from Animated Tome in the Dungeon
 * Similar mechanics to the King Slime encounter in Vanilla Terraria, but without helpful spawns
 * Foldfish can drop a vanity hat and a pet
 
 ## Soul Harvester
+
+* Summoned via Idol of Decay
+![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
+	* Summons Soul Harvester's first form in the dungeon
+	* Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
 
 ![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
 * Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
@@ -22,3 +34,5 @@
 * Soul Harvester can drop a vanity mask, three accessories, and a unique type of leather
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * To fight the Soul Harvester again, you can craft an Idol of Decay and use it in the Dungeon
+
+*** 
