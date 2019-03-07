@@ -22,4 +22,4 @@ You can view a text listing of all of the content in the mod on the right, organ
 ## Note For Viewers
 Right now, the wiki is being updated and changed to reflect information on the next update, scheduled for sometime in early March. You may see information that is not available in your version of the mod. Please be patient as the mod will update once we finish polishing the update.
 
-![Image](https://i.imgur.com/T4hw2rd.png)
+![Image](https://i.imgur.com/SITFj40.png)
