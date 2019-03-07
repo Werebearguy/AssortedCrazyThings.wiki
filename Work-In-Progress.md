@@ -16,7 +16,7 @@ Current Status: Finalizing Release Candidate
 * Make a screenshot of the UI for the Vanity selector in the Pet Vanity wiki page
 
 -------------
-Mar 08, 2019 (1.2.5.0) (latest version)
+Mar 08, 2019 (1.2.3.0) (latest version)
 -------------
 * FIXES
 	* Sigil of Emergency also spawns a helper soul when damaged by a hostile projectile
