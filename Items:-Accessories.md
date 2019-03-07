@@ -41,6 +41,8 @@
 		* Remaining cooldown in minutes can be seen in the tooltip
 	* Source: Rare drop from Soul Harvester
 
+***
+
 ## Crafted by Players
 
 * Bottled Dreams
@@ -155,6 +157,8 @@
 		* Jump height is equal to Shiny Red Balloon
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Wisp in a Bottle x1
 
+***
+
 ## Vanity
 
 * Cobballoon
@@ -185,6 +189,8 @@
 	* A Demon Eye balloon, for your Demon Eye needs!
 		* Eye-lloon that resembles Spazmatism
 	* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
+
+***
 	
 ## Combined Accessories
 
@@ -233,6 +239,8 @@
 	* Glows in the dark
 	* Recipe: Crafted at a Tinkerer's Workbench with Star in a Balloon x1 + Wisp in a Balloon x1
 
+***
+
 ## Consolation
 The following items are rewarded for failing to defeat a vanilla boss within a certain amount of attempts
 * Green Thumb ![GreenThumb](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GreenThumb.png)
@@ -240,3 +248,5 @@ The following items are rewarded for failing to defeat a vanilla boss within a c
 	* Grants immunity to poison while Plantera is alive
 	* Awarded after losing to Plantera 5 times in a row
 	* 'git gud'
+
+***
