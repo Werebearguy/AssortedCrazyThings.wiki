@@ -18,3 +18,5 @@
 		* Note: Counts as Fallen Star for ammo, such as with Star Cannon
 	* Recipe: Crafted at a Crystal Ball with Fallen Star x3996
 		* This recipe requires a lot of inventory space, as Fallen Stars only stack to 99
+
+***
