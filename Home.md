@@ -19,4 +19,7 @@ You can view a text listing of all of the content in the mod on the right, organ
 * Mod Homepage on Terraria Community Forums:
 	* https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/
 
+## Note For Viewers
+Right now, the wiki is being updated and changed to reflect information on the next update, scheduled for sometime in early March. You may see information that is not available in your version of the mod. Please be patient as the mod will update once we finish polishing the update.
+
 ![Image](https://i.imgur.com/T4hw2rd.png)
