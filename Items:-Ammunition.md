@@ -8,6 +8,8 @@
 	* Very weak knockback
 	* "It seriously never ends!"
 	* Recipe: Crafted at a Crystal Ball with Rocket I x3996
+
+***
 	
 * Star Forge
 ![StarForge](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Ammunition/StarForge.png)
