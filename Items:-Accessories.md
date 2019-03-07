@@ -2,8 +2,8 @@
 
 * Anomalous Wings
 ![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
-	* In water; acts like Flippers, allows uninhibited movement through liquid
-	* Out of water; allows for slowfall
+	* In water: Acts like Flippers, allows uninhibited movement through liquid
+	* Out of water: Allows for slowfall
 	* Source: Rare drop from Giant Anomalocaris
 
 ***
@@ -22,8 +22,8 @@
 
 * Sigil of Pain Suppression
 ![SigilOfPainSuppression](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfPainSuppression.png)
-	* Drastically increases your defensde when you are about to die
-		* Provides buff "Rapid Healing", drastically increasing life regeneration for 10 seconds
+	* Drastically increases your defense when you are about to die
+		* Provides "Rapid Healing" buff, drastically increasing life regeneration for 10 seconds
 		* Your defense is greatly improved for 10 seconds
 	* Has a ten minute cooldown
 		* Cooldown ticks down even when not worn or worn in the vanity slot
@@ -48,7 +48,7 @@
 * Bottled Dreams
 ![BottledDreams](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/BottledDreams.png)
 	* Allows the holder to double jump
-		* Note; does not stack with the Blessed Apple mount's double jump
+		* Note: Does not stack with the Blessed Apple Mount's double jump
 	* Recipe: Crafted at a Tinkerer's Workbench with Bottle x1 + Pixie Dust x10
 
 ***
@@ -96,7 +96,7 @@
 ![HarvesterWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/HarvesterWings.png)
 	* Allows flight and slowfall
 	* Increases your max number of minions
-		* One extra minion
+		* +1 Minion Slot
 	* 5% increased summon damage
 	* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + Freed Dungeon Soul x10 + Desiccated Leather x2
 
@@ -104,10 +104,10 @@
 	
 * Loot Magnet
 ![LootMagnet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/LootMagnet.png)
-	* Increased Coin Pickup Range
-	* Increased Heart and Mana Pickup Range
-	* Hitting Enemies Will Sometimes Drop Extra Coins
-	* Shops Have Lowered Prices
+	* Increased coin pickup range
+	* Increased heart and mana pickup range
+	* Hitting enemies will sometimes drop extra coins
+	* Shops have lowered prices
 	* Recipe: Crafted at a Tinkerer's Workbench with Greedy Ring x1 + Celestial Magnet x1 + Heartreach Potion x1
 
 ***
@@ -206,7 +206,7 @@
 * Everburning Candelabra
 ![EverburningCandelabra](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCandelabra.png)
 	* Inflicts various forms of fire damage on all attacks
-		* Inflicts the following debuffs; On Fire, Cursed Inferno, Shadowflame, and Frostburn
+		* Inflicts the following debuffs: On Fire, Cursed Inferno, Shadowflame, and Frostburn
 	* Recipe: Crafted at a Tinkerer's Workbench with Everburning Candle + Everburning Cursed Candle + Everburning Shadow Candle + Everfrozen Candle
 
 ***
@@ -242,11 +242,10 @@
 ***
 
 ## Consolation
-The following items are rewarded for failing to defeat a vanilla boss within a certain amount of attempts
+The following items are rewarded for failing to defeat a vanilla boss within 5 attempts
 * Green Thumb ![GreenThumb](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GreenThumb.png)
 	* Reduces damage taken from Plantera by 15%
 	* Grants immunity to poison while Plantera is alive
-	* Awarded after losing to Plantera 5 times in a row
 	* 'git gud'
 
 ***
