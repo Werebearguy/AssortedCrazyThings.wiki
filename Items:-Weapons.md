@@ -103,6 +103,8 @@
 		* Fires an arcing projectile when swung
 		* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
 
+***
+
 ## Dropped from Environment
 
 * Legendary Wooden Sword
@@ -115,4 +117,6 @@
 	* Notes:
 		* creates sparkles when swung
 		* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
+
+***
 	
