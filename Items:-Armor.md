@@ -40,7 +40,7 @@
 
 * Pretty Mask 
 ![PrettyMask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Armor/PrettyMask.png)
-	* Crafted at a Loom with Silk x50 + Feather x1 + Gold (coin) x1
+	* Crafted at a Loom with Silk x50 + Feather x1
 	* "Goes well with a red scarf, red gloves, red boots, and your birthday suit"
 
 ***
