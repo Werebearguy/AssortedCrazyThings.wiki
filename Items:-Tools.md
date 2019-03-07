@@ -7,6 +7,8 @@
 	* Slightly slower than the Bug Net to compensate for the greater reach
 	* Recipe: Crafted at any Anvil with Bug Net x1 + Wire x10 + Iron Bar or Lead Bar x10
 
+***
+
 * Golden Extendo-Net
 ![ExtendoNetGolden](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Tools/ExtendoNetGolden.png)
 	* Catches those REALLY hard to reach critters
