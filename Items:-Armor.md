@@ -30,9 +30,13 @@
 ![OrigamiHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Armor/OrigamiHat.png)
 	* Drop from Foldfish
 
+***
+
 * Soul Harvester Mask
 ![SoulHarvesterMask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Armor/SoulHarvesterMask.png)
 	* Rare drop from Soul Harvester
+
+***
 
 * Pretty Mask 
 ![PrettyMask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Armor/PrettyMask.png)
