@@ -25,7 +25,6 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 	* Pet Vanity now properly syncs in multiplayer
 	* Pet Vanity now properly aligns in the rare cases it didn't
 	* Empowering Flask buff now applies to already summoned minions
-	* Increase jump height of Harvester's first stage
 	* Adjusted many things behind the scenes to make stuff work better
 	* Strange Slime now spawns in one of four variations as intended
 	* Improved Dungeon Soul spawning during the Harvester boss fight, as well as the conversion from inert to awakened when killed
@@ -41,6 +40,7 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 		* Previous items associated with the above pets are no longer craftable
 		* You may craft those that you still have into the new Costume Suitcase
 	* Soul Savior Armor set bonus now also empowers minions summoned by the Everhallowed Lantern (30% damage increase)
+	* Increased jump height of Harvester's first stage
 	* Soul of Sight minion summoned by the Everhallowed Lantern now has increased invincibility frame length by 40%, but causes the 'Cursed Inferno' twice as often
 	* Stone Soldier health reduced by 50% and spawn rate reduced by 20%
 
