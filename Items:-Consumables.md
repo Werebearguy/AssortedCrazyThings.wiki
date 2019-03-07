@@ -9,3 +9,5 @@
 	* (Summon damage only increases marginally)
 	* 2 Minute Duration
 	* Recipe: Crafted via Alchemy with Bottled Water x1 + Freed Dungeon Soul x3 + Bone x10
+
+***
