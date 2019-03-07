@@ -11,6 +11,8 @@
 		* hidden; has a chance to not consume ammo
 	* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
+***
+
 * Everglow Lantern
 ![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
 	* 13x2 summon damage
@@ -22,6 +24,8 @@
 		* Buff icon for the minions is red, but is not a debuff
 	* Each Dungeon Soul occupies only half a minion slot
 	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
+
+***
 
 * Everhallowed Lantern
 ![EverhallowedLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverhallowedLantern.png)
@@ -38,6 +42,8 @@
 	* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 	* Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
 
+***
+
 * Pocket Sand
 ![PocketSand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PocketSand.png)
 	* 1 throwing damage
@@ -49,6 +55,8 @@
 	* Recipe: Crafted anywhere with Sand Block x1
 		* Creates ten per block
 
+***
+
 * Sight of Retinazer
 ![SightofRetinazer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SightofRetinazer.png)
 	* 40 ranged damage
@@ -57,6 +65,8 @@
 	* Very weak knockback
 	* Note: Does not use ammo of any kind
 	* Recipe: Crafted at any Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
+
+***
 
 * Slime Handler's Knapsack
 ![SlimeHandlerKnapsack](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SlimeHandlerKnapsack.png)
@@ -67,6 +77,8 @@
 		* 17 possible slimes with both spiked and non-spiked variants
 	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
 
+***
+
 * Tome of Shadowflame Skulls
 ![TomeOfShadowflameSkulls](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TomeOfShadowflameSkulls.png)
 	* 50 magic damage
@@ -76,6 +88,8 @@
 	* Uses 6 mana
 	* Inflicts Shadowflame on enemies
 	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
+
+***
 
 * True Legendary Wooden Sword
 ![TrueLegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TrueLegendaryWoodenSword.png)
