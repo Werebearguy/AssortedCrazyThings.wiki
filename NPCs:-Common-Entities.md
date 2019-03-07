@@ -1,66 +1,90 @@
 ## Surface, Any Biome
 
-* Cute Slime, an assortment of colorful and friendly slime girls that can be caught with a Bug Net and used as a pet
+* Cute Slime 
+	* Passive humanoid Slimes of various colors
+	* Size differs between colors
+	* Christmas variant (Between red and yellow) spawns only during Christmas
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
 
 ***
 
-* Demon Eye, various additional skins for the Demon Eye enemies
+* Demon Eye
+	* Various additional skins for the Demon Eye enemies
 
 ![DemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEye.png)
 
 ***
 
-* Fractured Eye, a variant of Demon Eye that begins appearing after Eye of Cthulhu has been defeated
+* Fractured Eye
+	* A variant of Demon Eye that begins appearing after Eye of Cthulhu has been defeated
 
 ![DemonEyeFractured](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeFractured.png)
 
 ***
 
-* Giant Grasshopper, a bouncing giant insect that drops itself upon defeat, and comes in a rare golden variant
+* Giant Grasshopper
+	* A bouncing giant insect
+	* Drops Grasshopper
+	* Has a rare golden variant that drops a Golden Grasshopper
 
 ![GiantGrasshopper](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantGrasshopper.png) ![GiantGrasshopperGold](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantGrasshopperGold.png)
 
 ***
 
-* Joyous Slime, the happiest little fellow you'll ever see and a slime that won't attack you
+* Joyous Slime
+	* Passive purple slime with the purest smile
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![JoyousSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/JoyousSlime.png)
 
 ***
 
-* Mechanical Eye, mechanical Demon Eyes that begin appearing after The Twins have been defeated
+* Mechanical Eye
+	* Mechanical Demon Eyes that begin appearing after The Twins have been defeated
 
 ![DemonEyeMechanical](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeMechanical.png)
 
 ***
 
-* Mechanical Laser Eye, mechanical Demon Eyes that shoot lasers and begin appearing after the Twins have been defeated
+* Mechanical Laser Eye
+	* Mechanical Demon Eyes that shoot lasers and begin appearing after the Twins have been defeated
 
 ![DemonEyeLaser](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeLaser.png)
 
 ***
 
-* Spawn of Ocram, a post-Golem enemy that has a vicious attack and can drop a pet
+* Spawn of Ocram
+	* Post-Golem enemy that has a vicious attack
+	* Drops Emerald upon defeat
+	* Has a chance to drop a pet
 
 ![SpawnOfOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SpawnOfOcram.png)
 
 ***
 
-* Strange Slime, slimes carrying Strange Plants on their head
+* Strange Slime
+	* Slimes carrying Strange Plants on their head
+	* Drops a matching Strange Plant upon defeat
 
 ![StrangeSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StrangeSlime.png)
 
 ***
 
-* Walking Tombstone, a nocturnal Crab that uses a variety of tombstones as natural camouflage
+* Walking Tombstone
+	* Nocturnal Crab that uses a variety of tombstones as natural camouflage
+	* Drops a Tombstone that matches the one it was wearing
+	* Does not harm the player
 
 ![WalkingTombstone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingTombstone.png)
 
 ***
 
-* Wandering Eye, various additional skins for the Wandering Eye enemies
+* Wandering Eye
+	* Various additional skins for the Wandering Eye enemies
 
 ![DemonEyeWandering](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeWandering.png)
 
@@ -69,27 +93,40 @@
 
 ## Town
 
-* Bass, a non-fishing source of Bass for cooking
+* Bass
+	* Friendly fish that flees when you enter water in its proximity
+	* Drops Bass
+	* Does not harm the player
 
 ![Bass](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Bass.png)
 
 ***
 
-* Bloated Bait Thief, a fat fish that drops Worms and rarely Golden Worms
+* Bloated Bait Thief
+	* A fat and friendly fish that flees when you enter water in its proximity
+	* Drops multiple Worms, rarely drops Golden Worm
+	* Does not harm the player
 
 ![BloatedBaitThief](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/BloatedBaitThief.png)
 
 ***
 
-* Slimefish, a blob that can be caught for the quest item of the same name or killed for a Gel
-
+* Slimefish
+	* An aquatic Slime 
+	* Can be captured with a Bug Net
+	* Drops Gel
+	* Does not harm the player
+	
 ![Slimefish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Slimefish.png)
 
 ***
 
 ## Desert
 
-* Sting Slime, a scorpion-themed slime that comes in two colors and drops a stinger on defeat
+* Sting Slime
+	* A scorpion-themed slime that comes in two colors
+	* Can be captured with a Bug Net
+	* Drops Stinger
 
 ![StingSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StingSlime.png)
 
@@ -97,19 +134,29 @@
 
 ## Corruption
 
-* Chunky, a slime with eyes that always drops a Rotten Chunk
+* Chunky
+	* A strange slime with eyes
+	* Can be captured with a Bug Net
+	* Drops Rotten Chunk
+	* Low chance to spawn Chunky's Eye on defeat
 
 ![Chunky](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Chunky.png)
 
 ***
 
-* Chunky's Eye, a Demon Eye that spawns rarely when defeating Chunky that can be caught with a Bug Net
+* Chunky's Eye
+	* A Demon Eye that spawns rarely when defeating Chunky
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![ChunkysEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ChunkysEye.png)
 
 ***
 
-* Toxikarp, a Hardmode fish that drops the weapon of the same name
+* Toxikarp
+	* A Hardmode Corruption fish
+	* Drops Toxikarp
+	* Does not harm the player
 
 ![Toxikarp](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Toxikarp.png)
 
@@ -117,19 +164,29 @@
 
 ## Crimson
 
-* Bladetongue, a Hardmode fish that drops the weapon of the same name
+* Bladetongue
+	* A Hardmode Crimson fish 
+	* Drops Bladetongue
+	* Does not harm the player
 
 ![Bladetongue](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Bladetongue.png)
 
 ***
 
-* Meatball, a slime with a big eye that always drops a Vertebrae
-
+* Meatball
+	* A strange slime with a big eye
+	* Can be captured with a Bug Net
+	* Drops Vertebra
+	* Low chance to spawn Meatball's Eye on defeat
+	
 ![Meatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Meatball.png)
 
 ***
 
-* Meatball's Eye, a Demon Eye that spawns rarely when defeating Meatball that can be caught with a Bug Net
+* Meatball's Eye
+	* A Demon Eye that spawns rarely when defeating Meatball
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![MeatballsEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/MeatballsEye.png)
 
@@ -137,13 +194,18 @@
 
 ## Jungle
 
-* Turtle Slime, a Jungle Slime with a turtle shell on its head
+* Turtle Slime
+	* A Jungle Slime with a turtle shell on its head
+	* Can be captured with a Bug Net
+	* Does NOT drop Turtle Shell
 
 ![TurtleSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/TurtleSlime.png)
 
 ***
 
-* Zombie Florist, a Zombie wearing Flower Boots that rarely spawns underground at night
+* Zombie Florist
+	* A Zombie wearing Flower Boots that rarely spawns underground at night
+	* Can drop Flower Boots
 
 ![ZombieFlorist](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ZombieFlorist.png)
 
@@ -151,13 +213,18 @@
 
 ## Dungeon
 
-* Animated Spell Tome, a flying tome that drops a Spell Tome on defeat
+* Animated Spell Tome
+	* A flying, sparkling tome
+	* Drops Spell Tome
+	* Rarely drops Origami Manual
 
 ![AnimatedSpellTome](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/AnimatedSpellTome.png)
 
 ***
 
-* Animated Tome, a flying tome that drops a Book on defeat
+* Animated Tome
+	* A flying tome
+	* Drops Book
 
 ![AnimatedTome](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/AnimatedTome.png)
 
@@ -165,97 +232,128 @@
 
 ## Ocean
 
-* Anomalocaris, an ancient predator that drops a Shrimp on defeat
+* Anomalocaris
+	* An ancient predator
+	* Drops Shrimp
 
 ![Anomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Anomalocaris.png)
 
 ***
 
-* Blood Shark, a Blood Moon enemy that can drop Shark Tooth Necklace
+* Blood Shark
+	* A Shark that only spawns during a Blood Moon
+	* Can drop Shark Tooth Necklace
 
 ![BloodShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/BloodShark.png)
 
 ***
 
-* Giant Anomalocaris, a larger Anomalocaris that has a low chance of dropping unique wings, even before Hardmode
+* Giant Anomalocaris
+	* A larger Anomalocaris 
+	* Rarely drops Anomalous Wings
 
 ![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantAnomalocaris.png)
 
 ***
 
-* Juggerllusc, a massive sea snail that comes in various colors and can drop Flippers and Diving Helmets
+* Juggerllusc
+	* A massive sea snail that comes in various colors
+	* Can drop Flippers and Diving Helmet
 
 ![Juggerllusc](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Juggerllusc.png)
 
 ***
 
-* Little Megalodon, a large Shark that acts as a deterrent for the ocean waters, and drops a pet upon defeat
+* Little Megalodon
+	* A large Shark that acts as a deterrent for the ocean waters
+	* Drops a pet upon defeat
+	* Deals high damage, swim with caution
 
 ![LittleMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/LittleMegalodon.png)
 
 ***
 
-* Megalodon, a massive Shark that really doesn't like you in its water, and drops a pet upon defeat
+* Megalodon
+	* A massive Shark that really doesn't like you in its water
+	* Drops a pet upon defeat
+	* Deals incredibly high damage, swim with extreme caution
 
 ![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megalodon.png)
 
 ***
 
-* Megashark, a slightly stronger Shark variant
+* Megashark
+	* A slightly stronger Shark variant
 
 ![Megashark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megashark.png)
 
 ***
 
-* Ocean Slime, a bouyant slime that appears in salt water
+* Ocean Slime
+	* A bouyant slime that appears in salt water
+	* Can be captured with a Bug Net
 
 ![OceanSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/OceanSlime.png)
 
 ***
 
-* Reaver Shark, a Shark variant that can drop the tool of the same name
+* Reaver Shark
+	* A Shark variant that resembles the tool of the same name
+	* Can drop Reaver Shark
 
 ![ReaverShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ReaverShark.png)
 
 ***
 
-* Reaver Shark Pup, a smaller version of the aforementioned enemy
+* Reaver Shark Pup
+	* A smaller version of the aforementioned enemy
+	* Can drop Reaver Shark
 
 ![ReaverSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ReaverSharkPup.png)
 
 ***
 
-* Sawtooth Shark, a Shark variant that can drop the tool of the same name
+* Sawtooth Shark
+	* A Shark variant that resembles the tool of the same name
+	* Can drop Sawtooth Shark
 
 ![SawtoothShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SawtoothShark.png)
 
 ***
 
-* Sawtooth Shark Pup, a smaller version of the aforementioned enemy
+* Sawtooth Shark Pup,
+	* A smaller version of the aforementioned enemy
+	* Can drop Sawtooth Shark
 
 ![SawtoothSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SawtoothSharkPup.png)
 
 ***
 
-* Shark Head, a Zombie that believes it is a Shark
+* Shark Head
+	* A Zombie that believes it is a Shark
 
 ![SharkHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SharkHead.png)
 
 ***
 
-* Sharkron Pup, a small Sharkron that begins spawning after Duke Fishron has been defeated
+* Sharkron Pup
+	* A small Sharkron that begins spawning after Duke Fishron has been defeated
 
 ![SharkronPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SharkronPup.png)
 
 ***
 
-* Whale Shark, a Shark variant that can drop a Wooden Crate
+* Whale Shark
+	* A large fish that isn't as passive as the real life version
+	* Can drop Wooden Crate
 
 ![WhaleShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WhaleShark.png)
 
 ***
 
-* Whale Shark Pup, a smaller version of the aforementioned enemy
+* Whale Shark Pup
+	* A smaller version of the aforementioned enemy
+	* Can drop Wooden Crate
 
 ![WhaleSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WhaleSharkPup.png)
 
@@ -263,13 +361,20 @@
 
 ## Sky
 
-* Cloudfish, a passive fish that can be caught with a Bug Net for the quest item, or killed for an assortment of Cloud Blocks
+* Cloudfish
+	* Friendly fish that flees when you enter water in its proximity
+	* Can be killed for a random assortment of Cloud Blocks
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![Cloudfish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Cloudfish.png)
 
 ***
 
-* Young Harpy, a passive Harpy that can be caught with a Bug Net and used as a pet
+* Young Harpy
+	* A friendly Harpy that wants to fly with you
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/YoungHarpy.png)
 
@@ -277,25 +382,33 @@
 
 ## Underground, Cavern
 
-* Deep Salamander, a Hardmode Salamander with a fast rate of spit-firing
+* Deep Salamander
+	* Hardmode Salamander with a fast rate of spit-firing
 
 ![DeepSalamander](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DeepSalamander.png)
 
 ***
 
-* Stone Soldier, animated staues with gemstone eyes of increasing rarity as they are found deeper in the world
+* Stone Soldier
+	* Animated staues with gemstone eyes
+	* The further you descend, the more valuable are the gemstones
 
 ![StoneSoldier](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StoneSoldier.png)
 
 ***
 
-* Walking Chest, a Crab that uses a Chest as natural camouflage
+* Walking Chest
+	* Cavern-dwelling crabs that use a Chest as natural camouflage
+	* Drops Chest
+	* Does not harm the player
 
 ![WalkingChest](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingChest.png)
 
 ## Underworld
 
-* Horned Slime, a pink slime that has a very obvious horn and lack of lava resistance
+* Horned Slime
+	* A pink slime that lacks lava resistance
+	* Can be captured with a Bug Net
 
 ![HornedSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/HornedSlime.png)
 
@@ -303,19 +416,27 @@
 
 ## Hallow
 
-* Crystal Serpent, a Hardmode fish that drops the weapon of the same name
+* Crystal Serpent
+	* A Hardmode Hallow fish
+	* Drops Crystal Serpent
+	* Does not harm the player
 
 ![CrystalSerpent](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CrystalSerpent.png)
 
 ***
 
-* Cute Gastropod, a rare friendly NPC that you can capture with a Bug Net as a pet
+* Cute Gastropod
+	* A friendly NPC that tries to follow you
+	* Can be captured with a Bug Net
+	* Does not harm the player
 
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteGastropod.png)
 
 ***
 
-* Fairy Slime, a cute white slime that bounces in the Hallow
+* Fairy Slime
+	* A cute white slime that bounces in the Hallow
+	* Can be captured with a Bug Net
 
 ![FairySlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FairySlime.png)
 
@@ -323,7 +444,8 @@
 
 ## Spider Nest
 
-* Flying Spider, a nightmare you wish didn't exist (NOTE: Sprite shown is the update coming soon)
+* Flying Spider
+	* The stuff of nightmares
 
 ![FlyingSpider](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FlyingSpider.png)
 
@@ -331,6 +453,8 @@
 
 ## Marble Caves
 
-* Unfortunate Delver, a statue(?) that moans when hit
+* Unfortunate Delver
+	* Motionless statue that moans when hit
+	* Does not harm the player
 
 ![UnfortunateDelver](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/UnfortunateDelver.png)
