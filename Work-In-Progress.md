@@ -31,6 +31,7 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 
 * CHANGES
 	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
+	* Cute Slime enemies and Cute Slime pets look 1:1 when next to one another now
 	* Flying Spider is now smaller and less horrifying
 		* It's still the stuff of nightmares though
 	* Everhallowed Lantern has a new UI for picking which soul you wish to summon
@@ -43,6 +44,8 @@ Mar 08, 2019 (1.2.5.0) (latest version)
 	* Increased jump height of Harvester's first stage
 	* Soul of Sight minion summoned by the Everhallowed Lantern now has increased invincibility frame length by 40%, but causes the 'Cursed Inferno' twice as often
 	* Stone Soldier health reduced by 50% and spawn rate reduced by 20%
+	* Ever*** Candle items do not deal damage to other players in Multiplayer
+		* This caused all kinds of bugs, so we just removed it for now
 
 * ADDITIONS
 	* Configuration File
