@@ -22,6 +22,8 @@
 ![MeatballsEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/MeatballsEye.png)
 	* Obtained by capturing Meatball's Eye with a net after defeating Meatball
 
+***
+
 ## Dropped By Enemies
 
 * Desiccated Leather
@@ -33,3 +35,5 @@
 * Drone Parts
 ![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
 	* Obtained from a Destroyer Treasure Bag in expert mode
+
+***
