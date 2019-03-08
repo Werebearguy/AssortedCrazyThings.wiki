@@ -68,11 +68,12 @@ Mar 07, 2019 (1.2.3.0) (latest version)
 			* Sting Slime (both colors)
 			* Turtle Slime
 		* Several vanilla enemies can now drop new pets
-			* King Slime drops Bottled Prince Slime
+			* Any Mummy can drop Gilded Coffin
 			* Duke Fishron drops Soggy Fish Cake
-			* Wall of Flesh drops Wall Fragment
+			* King Slime drops Bottled Prince Slime
 			* Illuminant Slime drops Bottled Illuminant Slime
 			* Rainbow Slime drops Bottled Rainbow Slime
+			* Wall of Flesh drops Wall Fragment
 		* Several new pets can now be crafted
 			* Bottled Moon, a miniature version of your world's current moon
 				* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
