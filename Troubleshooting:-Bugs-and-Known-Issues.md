@@ -1,6 +1,8 @@
 ## Bugs
 * Soul Harvester's first two stages rarely stand still or behave oddly
 	* Fix: break any blocks or platforms under it to make it fall
+* After updating the mod, cute slime pets' vanity show other pieces that they didn't have before
+	* Fix: hold right click with any pet vanity to reset the costume
 
 ## Compatibility
 * Soul Harvester's health might display wrong when using "Leveled Mod"
