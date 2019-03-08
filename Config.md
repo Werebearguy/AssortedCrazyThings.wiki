@@ -1,4 +1,4 @@
-## Config (NOT YET IMPLEMENTED)
+## Config
 The config is located at `Documents\My Games\Terraria\ModLoader\Mod Configs\AssortedCrazyThings.json`
 and offers the following customization options:
 
