@@ -1,9 +1,6 @@
 ## Bugs
 * Soul Harvester's first two stages rarely stand still or behave oddly
 	* Fix: break any blocks or platforms under it to make it fall
-* Loose Dungeon Souls don't convert properly when in your inventory in Multiplayer
-* Slime Handler's Knapsack minions may appear invisible in Multiplayer
-	* Fixes itself when someone joins or leaves the server
 
 ## Compatibility
 * Soul Harvester's health might display wrong when using "Leveled Mod"
