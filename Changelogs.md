@@ -36,7 +36,7 @@ Mar 07, 2019 (1.2.3.0) (latest version)
 			* Read the Wiki entry for more information
 	* Pet Vanity
 		* Added Costume Suitcase, an item that lets you pick appearances for any eligible pet from this mod
-			* Recipe TBD
+			* Crafted at any Anvil with Iron Bar x10 + Silk x50
 			* Can also be crafted using one of the previous pet vanity items
 		* Added new appearances to several pets, found when using the Costume Suitcase
 			* Abeemination
