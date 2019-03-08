@@ -65,6 +65,8 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 
 There are some pets that have various appearance differences, such as the Docile Demon Eye and Young Wyvern. These pets, which are labeled on the Pets wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion while not adding extra items here and there for one or two different appearances. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
+Major credit goes out to the developers of the mod "Ammobox+" for providing assistance to direwolf420 in creating the selector code.
+
 * How to use:
 	* Craft the Costume Suitcase at any Anvil with Silk x50 + Iron Bar x10 ![VanitySelector](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/VanitySelector.png)
 	* Bring out your eligible pet ( See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) to know which are eligible)
@@ -72,3 +74,6 @@ There are some pets that have various appearance differences, such as the Docile
 	* Hold Left Click (Pet) or Right click (Light Pet), and mouse over the skin you wish to use for your pet
 	* Let go of the Mouse Button while hovering over or close to the appearance you want to apply it
 	* The skin you select is saved with your character, so you do not need to reapply it every time you load your save
+
+
+![CostumeSuitcaseDemo](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/CostumeSuitcaseDemo.png)
