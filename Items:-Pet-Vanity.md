@@ -42,6 +42,12 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Knight Sword, hand slot
 ![PetAccessoryToySword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySword.png)
 		* Don't worry, it's a stuffed toy
+	* Cute Paladin's Mace, hand slot
+![PetAccessoryToyMace](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyMace.png)
+		* Don't worry, it's a stuffed toy
+	* Cute Spartan Spear, hand slot
+![PetAccessoryToySpear](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySpear.png)
+		* Don't worry, it's a stuffed toy
 	* Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
 		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
