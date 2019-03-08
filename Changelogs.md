@@ -1,5 +1,5 @@
 -------------
-Mar 07, 2019 (1.2.3.0) (latest version)
+Mar 08, 2019 (1.2.3.0) (latest version)
 -------------
 * FIXES
 	* Sigil of Emergency also spawns a helper soul when damaged by a hostile projectile
@@ -14,7 +14,7 @@ Mar 07, 2019 (1.2.3.0) (latest version)
 	* Fixed unexpected PvP bug with candle accessories; will not apply debuffs on enemy players
 
 * CHANGES
-	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime" now
+	* Bottled Cute Slimes are now named "Bottled Cute (color) Slime"
 	* Cute Slime enemies and Cute Slime pets look 1:1 when next to one another now
 	* Flying Spider is now smaller and less horrifying
 		* It's still the stuff of nightmares though
@@ -91,7 +91,7 @@ Mar 07, 2019 (1.2.3.0) (latest version)
 				* The item stays in your inventory, but the projectile disappears rather than returning to you
 	* Vanity Armor
 		* Added Pretty Mask
-			* Crafted at a Loom with Silk x50 + Red Husk x1
+			* Crafted at a Loom with Silk x50 + Feather x1
 			* 'Goes well with a red scarf, red gloves, red boots, and your birthday suit'
 
 * REMOVALS
