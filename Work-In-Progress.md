@@ -9,6 +9,7 @@ Current Status: 1.2.3 Released!
 * Start working on next update
 
 ## To-Do List: direwolf420
+* Change Toxikarp so it only spawns in Hardmode
 * Fix coding issues if any are found after 1.2.3 release
 
 ## To-Do List: Werebearguy
