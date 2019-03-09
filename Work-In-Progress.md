@@ -9,8 +9,23 @@ Current Status: 1.2.3 Released!
 * Start working on next update
 
 ## To-Do List: direwolf420
-* Change Toxikarp so it only spawns in Hardmode
 * Fix coding issues if any are found after 1.2.3 release
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
+
+## Premature Changelog
+* FIXES
+    * Toxikarp now properly spawns only in hardmode
+    * Added Dungeon Soul to the Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
+
+* CHANGES
+
+* ADDITIONS
+	* Pet Vanity
+	* Pets
+	* Weapons
+
+* REMOVALS
+
+* MISC
