@@ -11,6 +11,9 @@ Current Status: 1.2.3 Released!
 ## To-Do List: direwolf420
 * Fix coding issues if any are found after 1.2.3 release
 * Split up knapsack slimes into spiked and non-spiked for later
+* Refactor projectile names so they all fit the same convention
+* Adjust Radar UI for transparency, zoom etc
+* Make Xmas and Dungeon Slime use "Addition" in predraw
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
@@ -30,3 +33,6 @@ Current Status: 1.2.3 Released!
 * REMOVALS
 
 * MISC
+	* Harvester
+		* The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
+		* Hovering over the Dungeon Souls and the Soul Harvester shows additional information
