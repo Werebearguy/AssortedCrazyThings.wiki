@@ -10,6 +10,7 @@ Current Status: 1.2.3 Released!
 
 ## To-Do List: direwolf420
 * Fix coding issues if any are found after 1.2.3 release
+* Split up knapsack slimes into spiked and non-spiked for later
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
