@@ -13,6 +13,11 @@ Current Status: 1.2.3 Released!
 * Split up knapsack slimes into spiked and non-spiked for later
 * Refactor projectile names so they all fit the same convention
 * Adjust Radar UI for transparency, zoom etc
+* Corrupt: Corruption hardmode, or Blood Moon hardmode in Crimson worlds, hostile
+* Crimson: Crimson hardmode, or Blood Moon hardmode in Corruption worlds, hostile
+* Dungeon: Dungeon after Skeletron, hostile
+* Ice: Tundra, non-hostile
+* Toxic: Surface hardmode, hostile
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
