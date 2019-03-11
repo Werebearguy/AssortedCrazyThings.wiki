@@ -13,20 +13,12 @@ Current Status: 1.2.3 Released!
 * Split up knapsack slimes into spiked and non-spiked for later
 * Refactor projectile names so they all fit the same convention
 * Adjust Radar UI for transparency, zoom etc
-* Corrupt: Corruption hardmode, or Blood Moon hardmode in Crimson worlds, hostile
-* Crimson: Crimson hardmode, or Blood Moon hardmode in Corruption worlds, hostile
-* Dungeon: Dungeon after Skeletron, hostile
-* Ice: Tundra, non-hostile
-* Toxic: Surface hardmode, hostile
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
-* Create sprites for new Cute Slimes; Ice, Sand, Jungle, Mother, Lava, Toxic Sludge, Illuminant
+* Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
-* Make a CuteSlimeDungeon and CuteSlimeDungeonAddition texture in NPCs/
-* Make a new Draw_ Texture for the breastplate on Xmas slime:
-![Image](https://steamuserimages-a.akamaihd.net/ugc/992387199678304084/9E129FABF5151B2F7FD7CBE866FEDC3F91B96CF8/)
 
 ## Premature Changelog
 * FIXES
