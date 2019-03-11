@@ -31,8 +31,8 @@ Current Status: 1.2.3 Released!
 * ADDITIONS
 	* Pet Vanity
 		* New Cute Slime vanity items have been added
-			* Cute Metal Breastplate
-			* Swallowed Key
+			* Cute Toy Breastplate
+			* Cute Swallowed Key
 	* Pets
 		* Cute Slime roster has been increased
 			* Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
