@@ -43,9 +43,11 @@ Current Status: 1.2.3 Released!
 			* Swallowed Key
 	* Pets
 		* Cute Slime roster has been increased
-			* Corrupt = Hostile, spawns in Corruption or during a Blood Moon in Crimson worlds
-			* Crimson = Hostile, spawns in Crimson or during a Blood Moon in Corruption worlds
+			* Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
+			* Crimson = Hostile, spawns in hardmode Crimson or during a Blood Moon in Corruption worlds
 			* Dungeon = Hostile, spawns in the Dungeon
+			* Ice = Friendly, spawns in the Tundra
+			* Toxic = Hostile, spawns on the Surface in hardmode
 		* Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
 			* Captured Ocean Slime can change between these four appearances with a Costume Suitcase
 
