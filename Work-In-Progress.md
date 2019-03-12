@@ -24,7 +24,8 @@ Current Status: 1.2.3 Released!
 ## Premature Changelog
 * FIXES
     * Toxikarp now properly spawns only in hardmode
-    * Added Dungeon Soul to the Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
+    * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
+    * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
 
 * CHANGES
 	* Cute Slimes' sprites have been rounded out a bit, and given a better animation
@@ -47,6 +48,7 @@ Current Status: 1.2.3 Released!
 * REMOVALS
 
 * MISC
-	* Harvester
-		* The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
-		* Hovering over the Dungeon Souls and the Soul Harvester shows additional information
+    * Harvester
+        * Added Dungeon Soul to the Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
+        * The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
+        * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
