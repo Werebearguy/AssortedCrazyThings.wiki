@@ -3,6 +3,8 @@
 	* Fix: break any blocks or platforms under it to make it fall
 * After updating the mod, cute slime pets' vanity show other pieces that they didn't have before
 	* Fix: hold right click with any pet vanity to reset the costume
+* Minions summoned by the Slime Handler Knapsack don't benefit from any damage or knockback boosts
+	* Will be fixed next update
 
 ## Compatibility
 * Soul Harvester's health might display wrong when using "Leveled Mod"
@@ -15,3 +17,4 @@
 * Soul Savior Robe shows in full when riding a mount
 * Ever*** Candle accessories emit large amounts of dust with modded damage types
 	* Examples include Bard (Thorium) and Rogue (Calamity)
+	* Will be fixed next update
