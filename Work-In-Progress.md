@@ -13,6 +13,7 @@ Current Status: 1.2.3 Released!
 * Split up knapsack slimes into spiked and non-spiked for later
 * Refactor projectile names so they all fit the same convention
 * Adjust Radar UI for transparency, zoom etc
+* Fix Costume Suitcase right click without a pet; it spams a block of red text
 
 ## To-Do List: Werebearguy
 * Fix sprite issues if any are found after 1.2.3 release
