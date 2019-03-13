@@ -8,9 +8,9 @@
 * Can drop a vanity hat and a pet
 * Summoned via Origami Manual
 ![Origami Manual](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/OrigamiManual.png)
-	* "This book can be folded a thousand times..."
-		* Summons the Foldfish
-	* Source: Rare drop from Animated Tome
+    * "This book can be folded a thousand times..."
+        * Summons the Foldfish
+        * Source: Rare drop from Animated Tome
 
 ## Soul Harvester
 
@@ -30,6 +30,13 @@
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * Summoned via Idol of Decay
 ![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
-	* Summons Soul Harvester's first form in the dungeon
-	* Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
+    * Summons Soul Harvester's first form in the dungeon
+    * Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
+
+* Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
+    * Slimes
+    * Harvester and Souls themselves
+    * NPCs that are immune to all debuffs
+    * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
+
 *** 
