@@ -28,15 +28,14 @@
 * Defeating the Soul Harvester transforms all Loose Dungeon Souls into Freed Dungeon Souls
 * Soul Harvester can drop a vanity mask, three accessories, and a unique type of leather
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
-* Summoned via Idol of Decay
-![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
-    * Summons Soul Harvester's first form in the dungeon
-    * Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
-
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Slimes
     * Harvester and Souls themselves
     * NPCs that are immune to all debuffs
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
+* Summoned via Idol of Decay
+![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
+    * Summons Soul Harvester's first form in the dungeon
+    * Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
 
 *** 
