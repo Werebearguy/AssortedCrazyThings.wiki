@@ -17,6 +17,7 @@
 ![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
 
 * Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
+    * Chance to spawn: 33% each night until defeated, after atleast one player has 300 HP
 * Initially spawns as a small skeletal bird that cannot be harmed
 * In its presence, all enemy kills spawn Loose Dungeon Soul NPCs
 * The unassuming skeletal bird will walk and jump towards these souls, and eat any it can grab
@@ -29,9 +30,9 @@
 * Soul Harvester can drop a vanity mask, three accessories, and a unique type of leather
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
-    * Slimes
     * Harvester and Souls themselves
     * NPCs that are immune to all debuffs
+    * Boss "minions" (eg. Servant of Cthulhu, Creeper, includes slimes spawned from King Slime)
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
 * Summoned via Idol of Decay
 ![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
