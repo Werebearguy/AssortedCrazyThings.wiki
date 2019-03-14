@@ -26,9 +26,11 @@ Current Status: 1.2.3 Released!
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
+    * Improvements to pet and minion hitboxes
 
 * CHANGES
 	* Cute Slimes' sprites have been rounded out a bit, and given a better animation
+	* Reworked Slime Handler Knapsack (See ADDITIONS) (Slime Handler Knapsack damage reduced by 30%, but added a better unlockable minion)
 
 * ADDITIONS
 	* Pet Vanity
