@@ -1,22 +1,17 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: 1.2.3 Released!
+Current Status: Cooking up something good
 
 ## To-Do List: Both
-* Fix post-release issues for version 1.2.3
-* Take a short break
-* Start working on next update
+* Contemplate existence
 
 ## To-Do List: direwolf420
-* Fix coding issues if any are found after 1.2.3 release
-* Split up knapsack slimes into spiked and non-spiked for later
-* Refactor projectile names so they all fit the same convention
-* Adjust Radar UI for transparency, zoom etc
-* Fix Costume Suitcase right click without a pet; it spams a block of red text
+* Rework pet vanity system (again)
+* Rework the way cute slimes are registered
+* Increase hitbox of spikes
 
 ## To-Do List: Werebearguy
-* Fix sprite issues if any are found after 1.2.3 release
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
@@ -30,7 +25,8 @@ Current Status: 1.2.3 Released!
 
 * CHANGES
 	* Cute Slimes' sprites have been rounded out a bit, and given a better animation
-	* Reworked Slime Handler Knapsack (See ADDITIONS) (Slime Handler Knapsack damage reduced by 30%, but added a better unlockable minion)
+	* Reworked Slime Handler Knapsack (See ADDITIONS)
+		* Damage reduced by 30%, but added new unlockable type that does more damage
 
 * ADDITIONS
 	* Pet Vanity
@@ -46,6 +42,11 @@ Current Status: 1.2.3 Released!
 			* Toxic = Hostile, spawns on the Surface in hardmode
 		* Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
 			* Captured Ocean Slime can change between these four appearances with a Costume Suitcase
+	* Weapons
+		* Slime Handler Knapsack got an upgrade
+			* Similar to Everhallowed Lantern, it gives you the option to summon two types of minions:
+Regular and Spiked Slimes
+			* Spiked Slimes are unlocked after you beat Plantera; They do more damage and shoot spikes that do additional damage, which makes them especially useful versus invasions
 
 * REMOVALS
 
