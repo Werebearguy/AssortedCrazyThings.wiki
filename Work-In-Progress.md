@@ -31,7 +31,7 @@ Current Status: Cooking up something good
 * ADDITIONS
 	* Pet Vanity
 		* New Cute Slime vanity items have been added
-			* Cute Toy Breastplate
+			* Cute Knight's Breastplate
 			* Cute Swallowed Key
 	* Pets
 		* Cute Slime roster has been increased
@@ -42,6 +42,10 @@ Current Status: Cooking up something good
 			* Toxic = Hostile, spawns on the Surface in hardmode
 		* Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
 			* Captured Ocean Slime can change between these four appearances with a Costume Suitcase
+	* Consumables
+		* Added Enhanced Hunter Potion
+			* Does everything the regular Hunter Potion does, but better
+			* Shows enemies outside of your (fully zoomed out) screen via an indicator, its color changes depending on if you have direct line of sight to it or not
 	* Weapons
 		* Slime Handler Knapsack got an upgrade
 			* Similar to Everhallowed Lantern, it gives you the option to summon two types of minions:
