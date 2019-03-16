@@ -8,6 +8,7 @@ Current Status: Cooking up something good
 
 ## To-Do List: direwolf420
 * Rework pet vanity system (again)
+* Water candle recipe change
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
