@@ -8,13 +8,12 @@ Current Status: Cooking up something good
 
 ## To-Do List: direwolf420
 * Rework pet vanity system (again)
-* Rework the way cute slimes are registered
-* Increase hitbox of spikes
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
+* Add Slime Pack Minion Sprites for modded slimes (I don't know if you wanna do spiked ones aswell)
 
 ## Premature Changelog
 * FIXES
