@@ -234,7 +234,7 @@
 	
 * Star Wisp Balloon
 ![StarWispBalloon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/StarWispBalloon.png)
-	* Increased mana regeneration amd jump height 
+	* Increased mana regeneration and jump height 
 		* Jump height is equal to Shiny Red Balloon
 	* Glows in the dark
 	* Recipe: Crafted at a Tinkerer's Workbench with Star in a Balloon x1 + Wisp in a Balloon x1
