@@ -10,6 +10,7 @@ Current Status: Cooking up something good
 * Rework pet vanity system (again)
 * Water candle recipe change
 * Remove docile demon eye selector, and the prince crown before release
+* Fix megalodon pets facing right when idle
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
