@@ -54,7 +54,7 @@ Current Status: Cooking up something good
         * Slime Handler Knapsack got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon two types of minions:
 Regular and Spiked Slimes
-            * Spiked Slimes are unlocked after you beat Plantera; They do more damage and shoot spikes that do additional damage, which makes them especially useful versus invasions
+            * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
 
 * REMOVALS
 
