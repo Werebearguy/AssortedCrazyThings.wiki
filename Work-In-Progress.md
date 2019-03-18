@@ -9,14 +9,14 @@ Current Status: Cooking up something good
 ## To-Do List: direwolf420
 * Rework pet vanity system (again)
 * Water candle recipe change
-* Remove docile demon eye selector, and the prince crown before release
+* Remove docile demon eye selector and the prince crown before release
 * Fix megalodon pets facing right when idle
+* Add slime pack minion variant with ACT slimes
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
-* Add Slime Pack Minion Sprites for modded slimes (I don't know if you wanna do spiked ones aswell)
 
 ## Premature Changelog
 * FIXES
@@ -24,6 +24,8 @@ Current Status: Cooking up something good
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
     * Improvements to pet and minion hitboxes
+    * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
+    * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
     * Added gore to enemies that didn't have any
 
 * CHANGES
