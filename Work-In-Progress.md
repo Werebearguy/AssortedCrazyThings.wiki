@@ -18,6 +18,7 @@ Current Status: Cooking up something good
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
+* Adjust _Draw sprites for PetAccessorySlimeHead so they fit the new things (spritesheet and the offsetY)
 
 ## Premature Changelog
 * FIXES
