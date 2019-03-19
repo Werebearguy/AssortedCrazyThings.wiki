@@ -12,6 +12,7 @@ Current Status: Cooking up something good
 * Remove docile demon eye selector and the prince crown before release
 * Fix megalodon pets facing right when idle
 * Add slime pack minion variant with ACT slimes
+* Plague of Toads
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
