@@ -9,7 +9,6 @@ Current Status: Cooking up something good
 
 ## To-Do List: direwolf420
 * Water candle recipe change
-* Plague of Toads
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
