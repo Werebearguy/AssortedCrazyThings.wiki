@@ -5,20 +5,16 @@ Current Status: Cooking up something good
 
 ## To-Do List: Both
 * Contemplate existence
+* Add new and changed content to wiki
 
 ## To-Do List: direwolf420
-* Rework pet vanity system (again)
 * Water candle recipe change
-* Remove docile demon eye selector and the prince crown before release
-* Fix megalodon pets facing right when idle
-* Add slime pack minion variant with ACT slimes
 * Plague of Toads
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
-* Adjust _Draw sprites for PetAccessorySlimeHead so they fit the new things (spritesheet and the offsetY)
 
 ## Premature Changelog
 * FIXES
@@ -32,8 +28,9 @@ Current Status: Cooking up something good
 
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
+    * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity) for more information)
     * Reworked Slime Handler Knapsack (See ADDITIONS)
-        * Damage reduced by 30%, but added new unlockable type that does more damage
+        * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
     * Resprited Megalodon-related enemies and pets, including gores
         * This was long overdue
 
@@ -57,11 +54,15 @@ Current Status: Cooking up something good
             * Shows enemies outside of your (fully zoomed out) screen via an indicator, its color changes depending on if you have direct line of sight to it or not
     * Weapons
         * Slime Handler Knapsack got an upgrade
-            * Similar to Everhallowed Lantern, it gives you the option to summon two types of minions:
-Regular and Spiked Slimes
+            * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
+Regular, Assorted, and Spiked Slimes
+            * Assorted Slimes are an assortment of this mods' slimes, including Joyous Slime, Meatball and new ones
             * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
 
 * REMOVALS
+    * Removed these two items in favor of the Costume Suitcase that was added last update
+        * Demon Eye Contact Case
+        * Tiny Prince's Tiny Crown
 
 * MISC
     * Harvester
