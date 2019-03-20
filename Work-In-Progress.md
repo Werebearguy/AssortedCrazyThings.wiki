@@ -63,6 +63,8 @@ Regular, Assorted, and Spiked Slimes
     * Removed these two items in favor of the Costume Suitcase that was added last update
         * Demon Eye Contact Case
         * Tiny Prince's Tiny Crown
+    * Removed recipes for Pet Vanity items that only vary in color
+        * Migration recipes to the new system are available
 
 * MISC
     * Harvester
