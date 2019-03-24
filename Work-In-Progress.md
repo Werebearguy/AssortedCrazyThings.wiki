@@ -6,6 +6,7 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
+* Recipe change for companion dungeon soul item (pet and light pet) in wiki
 
 ## To-Do List: direwolf420
 * Water candle recipe change
@@ -30,6 +31,8 @@ Current Status: Cooking up something good
     * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity) for more information)
     * Reworked Slime Handler Knapsack (See ADDITIONS)
         * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
+    * Reworked Companion Soul recipe
+        * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet variant
     * Resprited Megalodon-related enemies and pets, including gores
         * This was long overdue
 
