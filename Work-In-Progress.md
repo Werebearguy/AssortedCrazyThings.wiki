@@ -29,12 +29,12 @@ Current Status: Cooking up something good
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
     * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity) for more information)
+    * Resprited Megalodon-related enemies and pets
     * Reworked Slime Handler Knapsack (See ADDITIONS)
         * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
+    * Increased damage of Breath of Spazmatism from 20 to 27
     * Reworked Companion Soul recipe
         * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet variant
-    * Resprited Megalodon-related enemies and pets, including gores
-        * This was long overdue
 
 * ADDITIONS
     * Pet Vanity
@@ -53,7 +53,7 @@ Current Status: Cooking up something good
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
-            * Shows enemies outside of your (fully zoomed out) screen via an indicator, its color changes depending on if you have direct line of sight to it or not
+            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct line of sight to it or not
     * Weapons
         * Slime Handler Knapsack got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
