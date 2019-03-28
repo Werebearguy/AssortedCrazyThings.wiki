@@ -22,6 +22,7 @@ Current Status: Cooking up something good
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
     * Improvements to pet and minion hitboxes
+    * Bipolar Buff now works properly (it was using the calming potion effect instead of the peace candle effect before)
     * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
     * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
     * Added gore to enemies that didn't have any
