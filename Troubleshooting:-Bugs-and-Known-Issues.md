@@ -10,7 +10,6 @@
 * Soul Harvester's health might display wrong when using "Leveled Mod"
 
 ## Issues
-* Harvester Wings do not glow when a hotbar item provides a backpack (ex. Heat Ray)
 * Loose Dungeon Soul stored in chests prior to defeating a Soul Harvester do not upgrade
 	* This is similar to how Etherian Mana does not disappear when in chests
 * Slime Beacon currently only works in Singleplayer
