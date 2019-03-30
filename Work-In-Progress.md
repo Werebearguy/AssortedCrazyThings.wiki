@@ -6,15 +6,17 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
-* Recipe change for companion dungeon soul item (pet and light pet) in wiki
 
 ## To-Do List: direwolf420
-* Water candle recipe change
+* Water candle recipe change (the dungeon soul one) (low priority)
+* Write up code for all Boss pets
+* After all cute slimes are added, regulate their spawn conditions
 
 ## To-Do List: Werebearguy
-* Create sprites for new Cute Slimes; Sand, Jungle, Mother, Lava, Illuminant
+* Create sprites for new Cute Slimes: Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
+* Create sprites for more metal variations for pet accessories
 
 ## Premature Changelog
 * FIXES
@@ -42,6 +44,7 @@ Current Status: Cooking up something good
         * New Cute Slime vanity items have been added
             * Cute Knight's Breastplate
             * Cute Swallowed Key
+            * The following got new colors to choose from: Cute Hair Bow, Cute Bow, Cute Mittens
     * Pets
         * Cute Slime roster has been increased
             * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
@@ -49,6 +52,7 @@ Current Status: Cooking up something good
             * Dungeon = Hostile, spawns in the Dungeon
             * Ice = Friendly, spawns in the Tundra
             * Toxic = Hostile, spawns on the Surface in hardmode
+            * Princess = Doesn't appear in the world, has to be crafted
         * Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
     * Consumables
