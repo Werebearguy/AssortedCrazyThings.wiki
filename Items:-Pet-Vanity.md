@@ -30,7 +30,7 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Head Slime, head slot
 ![PetAccessorySlimeHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySlimeHead.png)
 		* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
-	* Cute Kitchen Knife, accessory slot
+	* Cute Kitchen Knife, hand slot
 ![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
 		* Your Cute Slime can't hurt itself with this knife, don't worry
 	* Cute Knight's Helmet, head slot
