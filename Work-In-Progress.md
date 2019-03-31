@@ -7,6 +7,7 @@ Current Status: Cooking up something good
 * Contemplate existence
 * Add new and changed content to wiki
 * Recipe for drumstick elemental
+* Test gitgud items disappearing in MP, remove debug messages
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
