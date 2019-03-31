@@ -51,7 +51,7 @@ Current Status: Cooking up something good
         * New Cute Slime vanity items have been added
             * Cute Knight's Breastplate
             * Cute Swallowed Key
-            * The following got new colors to choose from: Cute Hair Bow, Cute Bow, Cute Mittens
+            * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear, 
     * Pets
         * Cute Slime roster has been increased
             * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
