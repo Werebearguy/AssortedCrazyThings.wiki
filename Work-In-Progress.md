@@ -39,7 +39,9 @@ Current Status: Cooking up something good
         * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
     * Increased damage of Breath of Spazmatism from 20 to 27
     * Reworked Companion Soul recipe
-        * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet variant
+        * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet 
+variant
+    * Brain of Confusion pet is now dropped from Brain of Cthulhu, removed recipe
 
 * ADDITIONS
     * Accessories
@@ -65,6 +67,10 @@ Current Status: Cooking up something good
             * Princess = Doesn't appear in the world, has to be crafted
         * Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
+        * Several vanilla enemies can now drop new pets
+            * All the boss pets go here
+        * Several new pets can now be crafted 
+            * Drumstick Elemental
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
