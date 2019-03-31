@@ -33,13 +33,13 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 	* Cute Kitchen Knife, accessory slot
 ![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
 		* Your Cute Slime can't hurt itself with this knife, don't worry
-	* Cute Knight Helmet, head slot
+	* Cute Knight's Helmet, head slot
 ![PetAccessoryMetalHelmet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMetalHelmet.png)
 		* It's not very effective
-	* Cute Knight Shield, accessory slot
+	* Cute Knight's Shield, accessory slot
 ![PetAccessoryToyShield](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyShield.png)
 		* Doubles as a dinner plate
-	* Cute Knight Sword, hand slot
+	* Cute Knight's Sword, hand slot
 ![PetAccessoryToySword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySword.png)
 		* Don't worry, it's a stuffed toy
 	* Cute Paladin's Mace, hand slot
