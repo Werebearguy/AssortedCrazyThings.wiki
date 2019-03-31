@@ -48,6 +48,7 @@ Current Status: Cooking up something good
             * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
             * (See [Items: Accessories](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation) for more information)
     * Pet Vanity
+        * Added Knitting Set, a crafting component for all Cute Slime vanity items, craftable with 15 Silk at a Loom
         * New Cute Slime vanity items have been added
             * Cute Knight's Breastplate
             * Cute Swallowed Key
