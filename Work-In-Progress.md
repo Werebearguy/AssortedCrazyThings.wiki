@@ -40,6 +40,13 @@ Current Status: Cooking up something good
         * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet variant
 
 * ADDITIONS
+    * Accessories
+        * Added consolation prizes
+            * Awarded after losing to a vanilla boss 5 times in a row
+            * 15% reduced damage taken from the boss
+            * Immunity to its debuffs while the boss is alive
+            * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
+            * (See [Items: Accessories](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation) for more information)
     * Pet Vanity
         * New Cute Slime vanity items have been added
             * Cute Knight's Breastplate
