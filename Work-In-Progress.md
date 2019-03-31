@@ -12,6 +12,8 @@ Current Status: Cooking up something good
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
 * After all cute slimes are added, regulate their spawn conditions
+* Debug gitgud in multiplayer
+* Fix Foldfish and Megalodon hitboxes
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
