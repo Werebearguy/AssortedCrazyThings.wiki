@@ -19,6 +19,7 @@ Current Status: Cooking up something good
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
 * Create sprites and recipe for cute slime potion
+* Create a red cross for the middle icon sprite on the slime pet accessory color picker ui, when you unequip it
 
 ## Premature Changelog
 * FIXES
