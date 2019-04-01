@@ -6,6 +6,7 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
+* Recipe for Crazy Bundle of Assorted Balloons
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
