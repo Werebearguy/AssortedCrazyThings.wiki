@@ -6,20 +6,18 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
-* Test gitgud items disappearing in MP, remove debug messages
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
 * After all cute slimes are added, regulate their spawn conditions
-* Debug gitgud in multiplayer
-* Fix Foldfish and Megalodon hitboxes
+* clean up gitgud code
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
-* Create sprites for more metal variations for pet accessories
+* Create sprites and recipe for cute slime potion
 
 ## Premature Changelog
 * FIXES
