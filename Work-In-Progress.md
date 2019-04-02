@@ -12,12 +12,12 @@ Current Status: Cooking up something good
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
 * Add remaining gitgud item names to the list
+* Thinkg of proper aquisition method for pet goldfish
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
 * Create sprites for all Boss pets
-* Create sprites and recipe for cute slime potion
 
 ## Premature Changelog
 * FIXES
