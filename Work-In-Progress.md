@@ -52,7 +52,7 @@ variant
             * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
             * (See [Items: Accessories](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation) for more information)
     * Pet Vanity
-        * Added Knitting Set, a crafting component for all Cute Slime vanity items, craftable with 15 Silk at a Loom
+        * Added Knitting Set, a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
         * New Cute Slime vanity items have been added
             * Cute Knight's Breastplate
             * Cute Swallowed Key
@@ -62,25 +62,36 @@ variant
             * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
             * Crimson = Hostile, spawns in hardmode Crimson or during a Blood Moon in Corruption worlds
             * Dungeon = Hostile, spawns in the Dungeon, can drop Cute Swallowed Key
+            * Jungle = Hostile, spawns in the Jungle
             * Ice = Friendly, spawns in the Tundra
-            * Toxic = Hostile, spawns on the Surface in hardmode
+            * Sand = Hostile, spawns in the Desert
+            * Toxic = Hostile, spawns underground in hardmode
             * Princess = Doesn't appear in the world, has to be crafted
         * Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
+        * Several vanilla critters can now be captured as pets 
+            * Walking Goldfish (during rain)
         * Several vanilla enemies can now drop new pets
             * All the boss pets go here
+            * Antlion
         * Several new pets can now be crafted 
             * Drumstick Elemental
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
-            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct line of sight to it or not
+            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct 
+        * Added Jellied Ale
+            * Increases the spawn rate of Cute Slimes
+            * (See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) for more information)
     * Weapons
         * Slime Handler Knapsack got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
 Regular, Assorted, and Spiked Slimes
             * Assorted Slimes are an assortment of this mods' slimes, including Joyous Slime, Meatball and new ones
             * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
+        * Added Plague of Toads
+            * Similar to Crimson Staff or Nimbus Rod
+            * Much weaker but can be obtained early
 
 * REMOVALS
     * Removed these two items in favor of the Costume Suitcase that was added last update
