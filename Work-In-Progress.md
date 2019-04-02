@@ -11,15 +11,13 @@ Current Status: Cooking up something good
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
-* After all cute slimes are added, regulate their spawn conditions
-* clean up gitgud code
+* Add remaining gitgud item names to the list
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
 * Create sprites for all Boss "git gud" items
-* Create sprites for all Boss pets, similar to Queen Larva and Wall Fragment
+* Create sprites for all Boss pets
 * Create sprites and recipe for cute slime potion
-* Create a red cross for the middle icon sprite on the slime pet accessory color picker ui, when you unequip it
 
 ## Premature Changelog
 * FIXES
@@ -31,6 +29,7 @@ Current Status: Cooking up something good
     * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
     * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
     * Added gore to enemies that didn't have any
+    * Harvester Wings now match the color of the Soul Savior armor set
 
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
