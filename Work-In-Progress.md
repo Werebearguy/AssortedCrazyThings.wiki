@@ -61,7 +61,7 @@ variant
         * Cute Slime roster has been increased
             * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
             * Crimson = Hostile, spawns in hardmode Crimson or during a Blood Moon in Corruption worlds
-            * Dungeon = Hostile, spawns in the Dungeon
+            * Dungeon = Hostile, spawns in the Dungeon, can drop Cute Swallowed Key
             * Ice = Friendly, spawns in the Tundra
             * Toxic = Hostile, spawns on the Surface in hardmode
             * Princess = Doesn't appear in the world, has to be crafted
