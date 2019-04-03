@@ -12,7 +12,6 @@ Current Status: Cooking up something good
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
 * Add remaining gitgud item names to the list
-* Thinkg of proper aquisition method for pet goldfish
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
@@ -69,13 +68,12 @@ variant
             * Princess = Doesn't appear in the world, has to be crafted
         * Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
-        * Several vanilla critters can now be captured as pets 
-            * Walking Goldfish (during rain)
         * Several vanilla enemies can now drop new pets
             * All the boss pets go here
-            * Antlion
+            * Pet Antlion
         * Several new pets can now be crafted 
             * Drumstick Elemental
+            * Pet Goldfish
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
@@ -101,7 +99,8 @@ Regular, Assorted, and Spiked Slimes
         * Migration recipes to the new system are available
 
 * MISC
-    * Harvester
-        * Added Dungeon Soul to the Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
+    * Soul Harvester
+        * Added Dungeon Soul to the Soul Harvester loot table for RecipeBrowser (it will still only spawn the NPC version upon death)
         * The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
+        * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
