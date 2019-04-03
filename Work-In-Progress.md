@@ -11,7 +11,8 @@ Current Status: Cooking up something good
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Write up code for all Boss pets
-* Add remaining gitgud item names to the list
+* Add remaining gitgud item names to the registration list
+* After all cute slimes are added, add them to the buff tooltip list
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
@@ -58,6 +59,7 @@ variant
             * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
     * Pets
         * Cute Slime roster has been increased
+            * (maybe include their spawn conditions in the pet/npc page instead)
             * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
             * Crimson = Hostile, spawns in hardmode Crimson or during a Blood Moon in Corruption worlds
             * Dungeon = Hostile, spawns in the Dungeon, can drop Cute Swallowed Key
