@@ -37,7 +37,9 @@ Current Status: Cooking up something good
     * Resprited Megalodon-related enemies and pets
     * Reworked Slime Handler Knapsack (See ADDITIONS)
         * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
+        * Recipe much cheaper now
     * Increased damage of Breath of Spazmatism from 20 to 27
+    * Decreased damage of Everglow Lantern by 1x2
     * Reworked Companion Soul recipe
         * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet 
 variant
