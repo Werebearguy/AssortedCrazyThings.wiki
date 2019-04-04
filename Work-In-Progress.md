@@ -13,6 +13,7 @@ Current Status: Cooking up something good
 * Write up code for all Boss pets
 * Add remaining gitgud item names to the registration list
 * After all cute slimes are added, add them to the buff tooltip list
+* Tweak harvester wiki page with changes
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
@@ -40,6 +41,7 @@ Current Status: Cooking up something good
         * Recipe much cheaper now
     * Increased damage of Breath of Spazmatism from 20 to 27
     * Decreased damage of Everglow Lantern by 1x2
+    * Decreased first encounter chance of Soul Harvester from 33% to 20%
     * Reworked Companion Soul recipe
         * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet 
 variant
