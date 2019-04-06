@@ -14,6 +14,7 @@ Current Status: Cooking up something good
 * Add remaining gitgud item names to the registration list
 * After all cute slimes are added, add them to the buff tooltip list
 * Tweak harvester wiki page with changes
+* Fix all items that can have tooltips have the tooltips show before the prefix modifiers
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
