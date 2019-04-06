@@ -21,7 +21,6 @@
 	* Uses 10 mana
 	* Summons two freed Dungeon Souls at a time to fight for you
 		* Minions can pass through walls, but will not actively pass walls to attack enemies
-		* Buff icon for the minions is red, but is not a debuff
 	* Each Dungeon Soul occupies only half a minion slot
 	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
