@@ -24,7 +24,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Cute Gastropod
     * Cute Gastropod spawns can be disabled in the Config file by setting `'CuteSlimes':` to `false`
     * Summoned via Mysterious Pod
-
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteGastropod.png)
 
 ***
@@ -33,7 +32,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Fairy Slime
     * Summoned via Bottled Fairy Slime
-    
 ![FairySlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/FairySlimeItem.png)
 
 ***
@@ -42,7 +40,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Horned Slime
     * Summoned via Bottled Horned Slime
-    
 ![HornedSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HornedSlimeItem.png)
 
 ***
@@ -51,7 +48,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Joyous Slime
     * Summoned via Bottled Horned Slime
-    
 ![JoyousSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/JoyousSlimeItem.png)
 
 ***
@@ -60,7 +56,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Meatball
     * Summoned via Bottled Meatball
-    
 ![MeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MeatballItem.png)
 
 ***
@@ -69,7 +64,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Ocean Slime
     * Summoned via Bottled Ocean Slime
-    
 ![OceanSlimelItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OceanSlimeItem.png)
 
 ***
@@ -79,7 +73,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Sting Slime
     * Comes in two colors
     * Summoned via Bottled Sting Slime
-    
 ![StingSlimeBlackItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StingSlimeBlackItem.png)
 ![StingSlimeOrangeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StingSlimeOrangeItem.png)
 
@@ -89,7 +82,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Turtle Slime
     * Summoned via Bottled Turtle Slime
-    
 ![TurtleSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TurtleSlimeItem.png)
 
 ***
@@ -97,20 +89,18 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungHarpy.png)
 
 * Young Harpy
-    * Summoned via Clump of Down Feathers
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Clump of Down Feathers
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpy.png)
 
 ***
+## Dropped By Enemies
 
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
-## Dropped By Enemies
 * Baby Ocram
     * Rare drop from Spawn of Ocram
     * Summoned via Baby Ocram
-
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcram.png)
 
 ***
@@ -120,7 +110,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Goblet
     * Rare drop from Goblin Invasion enemies
     * Summoned via Goblet Battle Standard
-
 ![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GobletItem.png)
 
 ***
@@ -130,7 +119,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Illuminant Slime
     * Rare drop from Illuminant Slime
     * Summoned via Bottled Illuminant Slime
-    
 ![IlluminantSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/IlluminantSlimeItem.png)
 
 ***
@@ -139,9 +127,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Lil Wraps
     * Rare drop from any Mummy enemy
-    * Summoned via Gilded Coffin
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Gilded Coffin
 ![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
 
 ***
@@ -150,9 +137,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Mini Fishron
     * Rare drop from Duke Fishron
-    * Summoned via Soggy Fish Cake
     * Appearance can be changed with Costume Suitcase
-
+    * Summoned via Soggy Fish Cake
 ![PetFishronItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetFishronItem.png)
 
 ***
@@ -162,7 +148,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Mini Megalodon
     * Guaranteed drop from Little Megalodon
     * Summoned via Small Megalodon Tooth
-    
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodon.png)
 
 ***
@@ -172,7 +157,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Origami Crane
     * Rare drop from Foldfish
     * Summoned via Origami Crane
-
 ![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OrigamiCrane.png)
 
 ***
@@ -182,7 +166,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Prince Slime
     * Rare drop from King Slime
     * Summoned via Bottled Prince Slime
-    
 ![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
 
 ***
@@ -192,7 +175,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Rainbow Slime
     * Rare drop from Rainbow Slime
     * Summoned via Bottled Rainbow Slime
-    
 ![RainbowSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/RainbowSlimeItem.png)
 
 ***
@@ -201,9 +183,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Queen Larva
     * Rare drop from Queen Bee 
-    * Summoned via Queen Larva
     * Appearance can be changed with Costume Suitcase
-
+    * Summoned via Queen Larva
 ![QueenLarvaItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/QueenLarvaItem.png)
 
 ***
@@ -213,7 +194,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Small Megalodon
     * Guaranteed drop from Megalodon
     * Summoned via Large Megalodon Tooth
-    
 ![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SmallMegalodon.png)
 
 ***
@@ -222,9 +202,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Wall Fragments
     * Rare drop from Wall of Flesh
-    * Spawns three pets at once, shown below
+    * Spawns three pets at once
     * Summoned via Wall Fragment
-
 ![WallFragment](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WallFragment.png)
 
 ***
@@ -235,9 +214,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Abeemination
     * Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
-    * Summoned via Abeemination
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Abeemination
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
 
 ***
@@ -247,7 +225,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Alien Hornet
     * Crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
     * Summoned via Vortex Nectar
-    
 ![AlienHornet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AlienHornet.png)
 
 ***
@@ -257,7 +234,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Baby Crimera
     * Crafted at a Demon Altar with Vertebrae x30
     * Summoned via Juicy Vertebrae
-    
 ![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyCrimera.png)
 
 ***
@@ -267,7 +243,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Baby Ichor Sticker
     * Crafted at a Demon Altar with Vertebrae x30
     * Summoned via Sleeping Ichor Sticker
-    
 ![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyIchorSticker.png)
 
 ***
@@ -277,7 +252,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Chunky and Meatball
     * Crafted at a Demon Altar with Chunky's Eye x1 + Meatball's Eye x1
     * Summoned via Chunky and Meatball
-    
 ![ChunkyandMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatball.png)
 
 ***
@@ -287,7 +261,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Companion Soul
     * Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
     * Summoned via Companion Soul (Pet slot)
-    
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
@@ -296,9 +269,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Cursed Skull
     * Crafted at a Demon Altar with Bone x10
-    * Summoned via Inert Skull
     * Appearance can be changed with Costume Suitcase
-
+    * Summoned via Inert Skull
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkull.png)
 
 ***
@@ -308,7 +280,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Detached Hungry
     * Crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
     * Summoned via Unconscious Hungry
-    
 ![DetachedHungry](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DetachedHungry.png)
 
 ***
@@ -317,9 +288,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Docile Demon Eye
     * Crafted at a Demon Altar with Black Lens x1 + Lens x1
-    * Summoned via Docile Demon Eye
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Docile Demon Eye
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEye.png)
 
 ***
@@ -329,7 +299,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Enchanted Sword
     * Crafted at a Demon Altar with Enchanted Sword x1
     * Summoned via Enchanted Sword
-    
 ![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSword.png)
 
 ***
@@ -338,9 +307,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Lifelike Mechanical Frog
     * Crafted at any Anvil with Frog x1
-    * Summoned via Lifelike Mechanical Frog
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrog.png)
 
 ***
@@ -349,9 +317,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Pigronata
     * Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
-    * Summoned via Pigronata 
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
 ***
@@ -361,7 +328,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Tortured Soul
     * Crafted at a Demon Altar with Classy Cane x1
     * Summoned via Tortured Soul
-
 ![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoul.png)
 
 ***
@@ -370,9 +336,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Vampire Bat
     * Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
-    * Summoned via Fixed Bat Wing 
     * Appearance can be changed with Costume Suitcase
-    
+    * Summoned via Fixed Bat Wing 
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBat.png)
 
 ***
@@ -381,9 +346,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Wyverntail
     * Crafted at a Workbench with Wyverntail x1
-    * Summoned via Wyverntail 
     * Appearance can be changed with Costume Suitcase
-
+    * Summoned via Wyverntail 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvern.png)
 
 ***
@@ -395,7 +359,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Companion Soul
     * Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
     * Summoned via Companion Soul (Light Pet slot) 
-
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
@@ -405,8 +368,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Healing Drone
     * Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
     * Heals the player for 0.75 HP/s when their health falls below 50%
-    *  Summoned via Healing Drone
-
+    * Summoned via Healing Drone
 ![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
 
 ***
@@ -418,9 +380,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Provides a modest amount of light
     * Appearance matches your current world's moon phases
     * Cannot be dyed
-    * Summoned via Bottled Moon
     * Appearance can be changed with Costume Suitcase
-
+    * Summoned via Bottled Moon
 ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
 ***
@@ -433,7 +394,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Appearance changes during a Solar Eclipse, or if you wear Sunglasses
     * Cannot be dyed
     * Summoned via Bottled Sun
-    
 ![SunPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunPetItem.png)
 
 ***
@@ -446,9 +406,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Both the Sun and Moon light pets are visible at the same time
     * Both the Sun and Moon change appearance according to your world's current sun and moon
     * Cannot be dyed
-    * Summoned via Bottled Sun and Moon
     * Appearance (Moon only) can be changed with Costume Suitcase
-
+    * Summoned via Bottled Sun and Moon
 ![SunMoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunMoonPetItem.png)
 
 ***
@@ -460,7 +419,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Brain of Confusion
     * Crafted at a Demon Altar with Brain of Confusion x1
     * Summoned via Brain of Confusion 
-    
 ![BrainofConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusion.png)
 
 ***
@@ -470,5 +428,4 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Demon Heart
     * Crafted at a Demon Altar with Demon Heart x1
     * Summoned via Demon Heart 
-
 ![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeart.png)
