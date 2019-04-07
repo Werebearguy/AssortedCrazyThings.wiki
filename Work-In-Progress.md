@@ -85,7 +85,7 @@ variant
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
-            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct 
+            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct line of sight to them or not 
         * Added Jellied Ale
             * Increases the spawn rate of Cute Slimes
             * (See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) for more information)
