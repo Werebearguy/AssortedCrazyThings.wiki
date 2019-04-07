@@ -13,6 +13,7 @@ Current Status: Cooking up something good
 * Write up code for all Boss pets
 * Add remaining gitgud item names to the registration list
 * After all cute slimes are added, add them to the buff tooltip list
+* Cute slimes only on the surface (except toxic, corrupt and crimson)
 * Tweak harvester wiki page with changes
 
 ## To-Do List: Werebearguy
