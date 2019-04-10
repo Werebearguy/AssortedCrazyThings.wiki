@@ -26,7 +26,8 @@ Current Status: Cooking up something good
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
-    * Fixed the order of tooltips of items that can have modifiers
+    * Fixed pvp bug with empowerment flask
+    * Fixed the tooltip order of items that can have modifiers
     * Improvements to pet and minion hitboxes
     * Bipolar Buff now works properly (it was using the calming potion effect instead of the peace candle effect before)
     * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
