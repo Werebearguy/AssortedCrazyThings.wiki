@@ -10,11 +10,10 @@ Current Status: Cooking up something good
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
-* Write up code for all Boss pets
 * Add remaining gitgud item names to the registration list
 * After all cute slimes are added, add them to the buff tooltip list
-* Cute slimes only on the surface (except toxic, corrupt and crimson)
 * Tweak harvester wiki page with changes
+* Make plantera pet attack enemies
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
