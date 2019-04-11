@@ -6,14 +6,14 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
-* Recipe for Crazy Bundle of Assorted Balloons
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Add remaining gitgud item names to the registration list
 * After all cute slimes are added, add them to the buff tooltip list
 * Tweak harvester wiki page with changes
-* Make plantera pet attack enemies
+* Make plantera pet attack enemies, randomize tentacle distribution
+* Recipe for Crazy Bundle of Assorted Balloons
 
 ## To-Do List: Werebearguy
 * Create sprites for new Cute Slimes: Mother, Lava, Illuminant
