@@ -34,6 +34,7 @@ Current Status: Cooking up something good
     * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
     * Added gore to enemies that didn't have any
     * Harvester Wings now match the color of the Soul Savior armor set
+    * Pet Fishron now matches the appearance selected by its owner in Multiplayer
 
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
