@@ -6,6 +6,7 @@ Current Status: Cooking up something good
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
+* Eventually figure out how to make worm AI pets
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
@@ -16,9 +17,8 @@ Current Status: Cooking up something good
 * Recipe for Crazy Bundle of Assorted Balloons
 
 ## To-Do List: Werebearguy
-* Create sprites for new Cute Slimes: Mother, Lava, Illuminant
-* Create sprites for all Boss "git gud" items
-* Create sprites for all Boss pets
+* Create sprites for new Cute Slimes: Mother, Lava
+* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer, Skeletron Prime
 
 ## Premature Changelog
 * FIXES
