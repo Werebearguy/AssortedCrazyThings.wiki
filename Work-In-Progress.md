@@ -6,15 +6,12 @@ Current Status: Cleaning up, preparing wiki
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
+* Tweak harvester wiki page with changes
 * Eventually figure out how to make worm AI pets
 
 ## To-Do List: direwolf420
-* Water candle recipe change (the dungeon soul one) (low priority)
-* Tweak harvester wiki page with changes
 
 ## To-Do List: Werebearguy
-* Create sprites for new Cute Slimes: Mother, Lava
-* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer, Skeletron Prime
 
 ## Premature Changelog
 * FIXES
@@ -110,3 +107,12 @@ Regular, Assorted, and Spiked Slimes
         * The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
         * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
+
+### TODO for next update
+
+## To-Do List: direwolf420
+* Water candle recipe change (the dungeon soul one) (low priority)
+
+## To-Do List: Werebearguy
+* Create sprites for Cute Mother Slime
+* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
