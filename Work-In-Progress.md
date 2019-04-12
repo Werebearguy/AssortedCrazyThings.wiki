@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Cooking up something good
+Current Status: Cleaning up, preparing wiki
 
 ## To-Do List: Both
 * Contemplate existence
@@ -11,9 +11,7 @@ Current Status: Cooking up something good
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Add remaining gitgud item names to the registration list
-* After all cute slimes are added, add them to the buff tooltip list
 * Tweak harvester wiki page with changes
-* Make plantera pet attack enemies, randomize tentacle distribution
 * Recipe for Crazy Bundle of Assorted Balloons
 
 ## To-Do List: Werebearguy
@@ -31,6 +29,7 @@ Current Status: Cooking up something good
     * Bipolar Buff now works properly (it was using the calming potion effect instead of the peace candle effect before)
     * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
     * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
+    * Fixed Costume Suitcase bug when both left and right-clicking
     * Added gore to enemies that didn't have any
     * Harvester Wings now match the color of the Soul Savior armor set
     * Pet Fishron now matches the appearance selected by its owner in Multiplayer
