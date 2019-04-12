@@ -71,7 +71,7 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 
 There are some pets that have various appearance differences, such as the Docile Demon Eye and Young Wyvern. These pets, which are labeled on the Pets wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion while not adding extra items here and there for one or two different appearances. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
-Major credit goes out to the developers of the mod "Ammobox+" for providing assistance in creating the selector code.
+Major credit goes out to the developers of the [Ammobox+ mod](https://forums.terraria.org/index.php?threads/ammobox.72004/) for providing assistance in creating the selector code.
 
 * How to use:
 	* Craft the Costume Suitcase at any Anvil with Silk x50 + Iron Bar x10 ![VanitySelector](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/VanitySelector.png)
