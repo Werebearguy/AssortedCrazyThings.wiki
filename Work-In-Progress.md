@@ -18,11 +18,12 @@ Current Status: Cleaning up, preparing wiki
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
+    * Minions summoned by the Slime Handler Knapsack won't get stuck if summoned standing next to a wall
     * Fixed pvp bug with empowerment flask
     * Fixed the tooltip order of items that can have modifiers
     * Improvements to pet and minion hitboxes
     * Bipolar Buff now works properly (it was using the calming potion effect instead of the peace candle effect before)
-    * Massive Bundle of Balloons now gives the "Bee" buff from the Honey Balloon
+    * Massive Bundle of Balloons now gives the "summon bee when hit" buff from the Honey Balloon
     * Star in a Balloon and Star Wisp Balloon now don't stack with the "Star in a Bottle" buff
     * Fixed Costume Suitcase bug when both left and right-clicking
     * Added gore to enemies that didn't have any
@@ -100,6 +101,9 @@ Regular, Assorted, and Spiked Slimes
         * Tiny Prince's Tiny Crown
     * Removed recipes for Pet Vanity items that only vary in color
         * Migration recipes to the new system are available
+    * Removed legacy appearance cute slimes
+        * In favor of the newly added ones
+        * Summoning item can be crafted back into the regular cute slime appearance
 
 * MISC
     * Soul Harvester
