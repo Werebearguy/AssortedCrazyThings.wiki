@@ -1,5 +1,8 @@
 ## Welcome to the wiki for Assorted Crazy Things!
 
+** Wiki is currently undergoing changes for the upcoming update**
+** You may see content not yet available in the current version**
+
 ![Icon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/icon.png)
 
 As the namesake implies, this mod adds an assortment of things that spice up the game!
