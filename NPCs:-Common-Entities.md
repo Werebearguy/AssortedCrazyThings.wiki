@@ -1,16 +1,5 @@
 ## Surface, Any Biome
 
-![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
-
-* Cute Slime 
-	* Passive humanoid Slimes of various colors
-	* Size differs between colors
-	* Christmas variant (Between red and yellow) spawns only during Christmas
-	* Can be captured with a Bug Net
-	* Does not harm the player
-
-***
-
 ![DemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEye.png)
 
 * Demon Eye
@@ -458,3 +447,15 @@
 * Unfortunate Delver
 	* Motionless statue that moans when hit
 	* Does not harm the player
+
+## Cute Slimes
+
+![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
+
+* Passive humanoid Slimes of various colors
+* Size matches their vanilla slime counterparts
+* Can be captured with a Bug Net
+* Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
+* Spawn conditions:
+    * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
+        * stuff
