@@ -417,9 +417,10 @@
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteGastropod.png)
 
 * Cute Gastropod
-	* A friendly NPC that tries to follow you
-	* Can be captured with a Bug Net
-	* Does not harm the player
+    * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how it spawns
+    * A friendly NPC that tries to follow you
+    * Can be captured with a Bug Net
+    * Does not harm the player
 
 ***
 
@@ -456,6 +457,7 @@
 * Size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
+* See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
         * stuff
