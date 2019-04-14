@@ -42,6 +42,7 @@ Current Status: Cleaning up, preparing wiki
     * Increased damage of Breath of Spazmatism from 20 to 27
     * Decreased damage of Everglow Lantern by 1x2
     * Decreased first encounter chance of Soul Harvester from 33% to 20%
+    * Pocket Sand now craftable at a work bench instead of by hand
     * Reworked Companion Soul recipe
         * Now only the light pet version has a proper recipe, and allows conversion between the light pet and the pet 
 variant
