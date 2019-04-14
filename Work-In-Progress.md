@@ -10,6 +10,7 @@ Current Status: Cleaning up, preparing wiki
 * Eventually figure out how to make worm AI pets
 
 ## To-Do List: direwolf420
+* Add the teleport function for all babyEaterAI pets
 
 ## To-Do List: Werebearguy
 
