@@ -10,6 +10,8 @@ Current Status: Cleaning up, preparing wiki
 * Eventually figure out how to make worm AI pets
 
 ## To-Do List: direwolf420
+* manualDirectionChange for pets
+* twins tooltip on gitgud item
 
 ## To-Do List: Werebearguy
 
