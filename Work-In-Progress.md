@@ -10,7 +10,6 @@ Current Status: Cleaning up, preparing wiki
 * Eventually figure out how to make worm AI pets
 
 ## To-Do List: direwolf420
-* Add the teleport function for all babyEaterAI pets
 
 ## To-Do List: Werebearguy
 
@@ -18,6 +17,7 @@ Current Status: Cleaning up, preparing wiki
 * FIXES
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
+    * Pets added by this mod no longer lag behind when the player's position drastically changes
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
     * Minions summoned by the Slime Handler Knapsack won't get stuck if summoned standing next to a wall
     * Fixed pvp bug with empowerment flask
@@ -34,6 +34,7 @@ Current Status: Cleaning up, preparing wiki
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
     * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity) for more information)
+    * Cute Slimes are now disabled from spawning naturally per default. You can now get them to spawn (or increase their spawn rate) by using the Jellied Ale potion (See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information)
     * Resprited Megalodon-related enemies and pets
     * Reworked Slime Handler Knapsack (See ADDITIONS)
         * Damage reduced by 30%, but added new unlockable type that does more damage, and an alternative type
