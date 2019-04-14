@@ -12,7 +12,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * Cute Slime
-    * Cute Slime spawns can be disabled in the Config file by setting `'CuteSlimes':` to `false`
+    * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
     * Summoned via Bottled Cute `Color` Slime
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
@@ -373,7 +373,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
+![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
 * Personal Moon
     * Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
@@ -382,7 +382,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
     * Cannot be dyed
     * Appearance can be changed with Costume Suitcase
     * Summoned via Bottled Moon
-![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
+![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
 
 ***
 
