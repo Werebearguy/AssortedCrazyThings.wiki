@@ -3,124 +3,123 @@
 
 ## Crafted by Players
 
-* Breath of Spazmatism
+### Breath of Spazmatism
 ![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
-	* 27 Ranged Damage
-	* 4% critical strike chance
-	* Insanely fast speed
-	* Extremely weak knockback
-	* Fires a stream of cursed flames
-		* Uses gel as ammo
-		* has a 85% chance to not consume ammo
-	* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
+* 27 Ranged Damage
+* 4% critical strike chance
+* Insanely fast speed
+* Extremely weak knockback
+* Fires a stream of cursed flames
+	* Uses gel as ammo
+	* has a 85% chance to not consume ammo
+* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
 
-* Everglow Lantern
+### Everglow Lantern
 ![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
-	* 12x2 summon damage
-		* both summoned minions deal 13 damage
-	* Extremely weak knockback
-	* Uses 10 mana
-	* Summons two freed Dungeon Souls at a time to fight for you
-		* Minions can pass through walls, but will not actively pass walls to attack enemies
+* 12x2 summon damage
+	* both summoned minions deal 13 damage
+* Extremely weak knockback
+* Uses 10 mana
+* Summons two freed Dungeon Souls at a time to fight for you
+	* Minions can pass through walls, but will not actively pass walls to attack enemies
 	* Each Dungeon Soul occupies only half a minion slot
-	* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
+* Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
 ***
-
-* Everhallowed Lantern
+### Everhallowed Lantern
 ![EverhallowedLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverhallowedLantern.png)
-	* 28 summon damage
-	* Extremely weak knockback
-	* Uses 10 mana
-	* Summons a Soul to fight for you
-	* Right click to select from available forms
-	* Fight mechanical bosses to unlock new minions
-		* Freed : Default, as strong as two of Everglow Lantern's minions
-		* Might : Post-Destroyer, highest damage and knockback
-		* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
-		* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-	* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
-	* Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
+* 28 summon damage
+* Extremely weak knockback
+* Uses 10 mana
+* Summons a Soul to fight for you
+* Right click to select from available forms
+* Fight mechanical bosses to unlock new minions
+	* Freed : Default, as strong as two of Everglow Lantern's minions
+	* Might : Post-Destroyer, highest damage and knockback
+	* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
+	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
+* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
+* Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
 
 ***
 
-* Pocket Sand
+### Pocket Sand
 ![PocketSand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PocketSand.png)
-	* 1 throwing damage
-	* 4% critical strike chance
-	* Slow speed
-	* Very weak knockback
-	* Throw a clump of sand at an enemy to confuse it
-		* Note; this does not work on every enemy, as some are immune to the Confuse debuff
-	* Recipe: Crafted at a Workbench with Sand Block x1
-		* Creates ten per block
+* 1 throwing damage
+* 4% critical strike chance
+* Slow speed
+* Very weak knockback
+* Throw a clump of sand at an enemy to confuse it
+	* Note; this does not work on every enemy, as some are immune to the Confuse debuff
+* Recipe: Crafted at a Workbench with Sand Block x1
+	* Creates ten per block
 
 ***
 
-* Sight of Retinazer
+### Sight of Retinazer
 ![SightofRetinazer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SightofRetinazer.png)
-	* 40 ranged damage
-	* 4% critical strike chance
-	* Very fast speed
-	* Very weak knockback
-	* Note: Does not use ammo of any kind
-	* Recipe: Crafted at any Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
+* 40 ranged damage
+* 4% critical strike chance
+* Very fast speed
+* Very weak knockback
+* Note: Does not use ammo of any kind
+* Recipe: Crafted at any Hardmode Anvil with Laser Rifle x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
 
-* Slime Handler's Knapsack
+### Slime Handler's Knapsack
 ![SlimeHandlerKnapsack](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SlimeHandlerKnapsack.png)
-	* 26 summon damage
-	* Weak knockback
-	* Uses 10 mana
-	* Summons a friendly Slime from your Knapsack to fight for you
-        * Right click to select from available forms (16 Default/Spiked each, and 13 Assorted)
-            * Default/Assorted: Unlocked from the start 
-            * Spiked: Unlocked by defeating Plantera, +10 damage, shoot spikes that deal additional damage 
-	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x200 + Soul of Light x5 + Soul of Night x5
+* 26 summon damage
+* Weak knockback
+* Uses 10 mana
+* Summons a friendly Slime from your Knapsack to fight for you
+* Right click to select from available forms (16 Default/Spiked each, and 13 Assorted)
+        * Default/Assorted: Unlocked from the start
+        * Spiked: Unlocked by defeating Plantera, +10 damage, shoot spikes that deal additional damage 
+* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x200 + Soul of Light x5 + Soul of Night x5
 
 ***
 
-* Tome of Shadowflame Skulls
+### Tome of Shadowflame Skulls
 ![TomeOfShadowflameSkulls](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TomeOfShadowflameSkulls.png)
-	* 50 magic damage
-	* 4% critical strike chance
-	* Slow speed
-	* Weak knockback
-	* Uses 6 mana
-	* Inflicts Shadowflame on enemies
-	* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
+* 50 magic damage
+* 4% critical strike chance
+* Slow speed
+* Weak knockback
+* Uses 6 mana
+* Inflicts Shadowflame on enemies
+* Recipe: Crafted at a Crystal Ball with Book of Skulls x1 + Soul of Fright x10
 
 ***
 
-* True Legendary Wooden Sword
+### True Legendary Wooden Sword
 ![TrueLegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TrueLegendaryWoodenSword.png)
-	* 39 melee damage
-	* 4% critical strike chance
-	* Fast speed
-	* Weak knockback
-	* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
-	* Notes:
-		* Creates sparkles when swung
-		* Fires an arcing projectile when swung
-		* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
+* 39 melee damage
+* 4% critical strike chance
+* Fast speed
+* Weak knockback
+* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
+* Notes:
+	* Creates sparkles when swung
+	* Fires an arcing projectile when swung
+	* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
 
 ***
 
 ## Dropped from Environment
 
-* Legendary Wooden Sword
+### Legendary Wooden Sword
 ![LegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/LegendaryWoodenSword.png)
-	* 8 melee damage
-	* 4% critical strike chance
-	* Very fast speed
-	* Weak knockback
-	* Drop: 10% chance to be found when breaking a false sword shrine
-	* Notes:
-		* creates sparkles when swung
-		* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
+* 8 melee damage
+* 4% critical strike chance
+* Very fast speed
+* Weak knockback
+* Drop: 10% chance to be found when breaking a false sword shrine
+* Notes:
+	* creates sparkles when swung
+	* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
 
 ***
 	
