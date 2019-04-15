@@ -3,6 +3,7 @@
 ![PetVanityExample](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/EXAMPLE.png)
 
 Cute Slimes can wear accessories and hats, just like you. These worn items will persist through most forms of dismissing, including logging out and changing pets.
+Note: As of update v1.3, your previous costume is now reset when you first start the game. This is due to the new system we have in place for storing and selecting the accessories. Any old items still present from the old system can be crafted into their proper current version.
 
 * How to use:
 	* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
