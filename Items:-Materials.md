@@ -23,7 +23,6 @@
 * Obtained by capturing Meatball's Eye with a net after defeating Meatball
 
 ***
-
 ## Dropped By Enemies
 
 ### Desiccated Leather
@@ -36,4 +35,11 @@
 ![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
 * Obtained from a Destroyer Treasure Bag in expert mode
 
+***
+## Crafted By Players
+
+### Knitting Set
+![KnittingSet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/KnittingSet.png)
+* A set of tools used in crafting cute clothing and accessories
+* Crafted at a Loom with Silk x15
 ***
