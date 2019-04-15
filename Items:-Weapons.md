@@ -1,6 +1,7 @@
-## Crafted by Players
+### Important
+**--All minions in this mod don't interrupt incoming damage on enemies (unlike vanilla), allowing you to use piercing weapons and similar without sacrificing dps--**
 
-** --All minions in this mod don't interrupt incoming damage on enemies (unlike vanilla), allowing you to use piercing weapons and similar without sacrificing dps-- **
+## Crafted by Players
 
 * Breath of Spazmatism
 ![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
@@ -30,8 +31,8 @@
 
 * Everhallowed Lantern
 ![EverhallowedLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverhallowedLantern.png)
-	* 28 summon damage (default)
-	* Extremely weak knockback (default)
+	* 28 summon damage
+	* Extremely weak knockback
 	* Uses 10 mana
 	* Summons a Soul to fight for you
 	* Right click to select from available forms
