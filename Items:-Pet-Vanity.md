@@ -5,52 +5,64 @@
 Cute Slimes can wear accessories and hats, just like you. These worn items will persist through most forms of dismissing, including logging out and changing pets.
 
 * How to use:
-	* Craft any of the below Cute Vanity items at a Loom using 15 Silk per item
-	* Have Bottled Slime (any color) equipped in your pet slot
-	* Have pet visible (make sure the eye icon is lit up)
-	* Place any of the below Cute Vanity items into your hotbar
-	* Highlight the Cute Vanity item on your hotbar and left click to make that item appear on your Cute Slime pet
-	* Highlight the Cute Vanity item on your hotbar and left click to remove the item, or replace it with another
-	* Highlight any Cute Vanity item on your hotbar and hold right click to remove all items after a short delay
-	* Highlight any Cute Vanity item on your hotbar and hold right click to return the previous costume part(s)
+	* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
+	* Have a Bottled Cute Slime equipped in your pet slot and visible (make sure the eye icon is lit up)
 	* Cute Slimes have four available slots; Head, Chest, Hand, and Accessory
 		* Only one item per slot can be equipped
-	* Mouse over the Bottled Slime item in your pet slot to check what items are equipped in each slot
+	* Item has one of two left click functions:
+		* If the item has multiple colors to choose from, it will open a UI
+			* Mouse over the color you wish to use for the item
+			* Let go of the Left Mouse Button while hovering over or close to the color you want to apply
+			* If the item is already applied to the pet, hover over the center icon and let go to remove it
+		* If the item doesn't have multiple colors, left clicking will toggle the item on/off
+	* Hold right click to remove all items after a short delay
+	* Hold right click to return the previous costume part(s)
+	* Mouse over the Bottled Cute Slime item in your pet slot to check what items are equipped in each slot
 
 * Available Items:
 	* Cute Bowtie, chest slot
 ![PetAccessoryBowtie](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBowtie.png)
-		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Crown, head slot
 ![PetAccessoryCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryCrown.png)
 		* Comes in Gold, Platinum
 	* Cute Hair Bow, head slot
 ![PetAccessoryHairBow](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryHairBow.png)
-		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Head Slime, head slot
 ![PetAccessorySlimeHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySlimeHead.png)
 		* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
 	* Cute Kitchen Knife, hand slot
 ![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
 		* Your Cute Slime can't hurt itself with this knife, don't worry
+		* Comes in Iron and Gold variants
+	* Cute Knight's Breastplate, body slot
+![PetAccessoryToyBreastplate](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyBreastplate.png)
+		* It's not very effective
+		* Comes in Iron and Gold variants
 	* Cute Knight's Helmet, head slot
 ![PetAccessoryMetalHelmet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMetalHelmet.png)
 		* It's not very effective
+		* Comes in Iron and Gold variants
 	* Cute Knight's Shield, accessory slot
 ![PetAccessoryToyShield](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyShield.png)
 		* Doubles as a dinner plate
+		* Comes in Iron and Gold variants
 	* Cute Knight's Sword, hand slot
 ![PetAccessoryToySword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySword.png)
 		* Don't worry, it's a stuffed toy
+		* Comes in Iron and Gold variants
 	* Cute Paladin's Mace, hand slot
 ![PetAccessoryToyMace](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyMace.png)
 		* Don't worry, it's a stuffed toy
+		* Comes in Iron and Gold variants
 	* Cute Spartan's Spear, hand slot
 ![PetAccessoryToySpear](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySpear.png)
 		* Don't worry, it's a stuffed toy
+		* Comes in Iron and Gold variants
 	* Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
-		* Comes in Red, Orange, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 	* Cute Santa Hat, head slot
 ![PetAccessoryXmasHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryXmasHat.png)
 		* Comes in Red, Green
@@ -69,7 +81,7 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-There are some pets that have various appearance differences, such as the Docile Demon Eye and Young Wyvern. These pets, which are labeled on the Pets wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion while not adding extra items here and there for one or two different appearances. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
+There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
 Major credit goes out to the developers of the [Ammobox+ mod](https://forums.terraria.org/index.php?threads/ammobox.72004/) for providing assistance in creating the selector code.
 
