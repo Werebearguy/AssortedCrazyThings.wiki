@@ -460,4 +460,35 @@
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
-        * stuff
+        * During the day. Doesn't spawn in or around towns and near evil biomes
+        * friendly
+    * Corrupt:
+        * In Hardmode in the Surface Corruption. During blood moon, in the Surface Crimson
+        * hostile
+    * Crimson:
+        * In Hardmode in the Surface Crimson. During blood moon, in the Surface Corruption
+        * hostile
+    * Dungeon:
+        * In the Dungeon after Skeletron has been defeated. Doesn't spawn in or around towns and near evil biomes
+        * hostile
+    * Ice:
+        * During the day in the Surface Tundra. Doesn't spawn in or around towns
+        * friendly
+    * Illuminant:
+        * In Hardmode in the Underground Hallow
+        * hostile
+    * Jungle:
+        * During the day in the Surface Jungle. Doesn't spawn in or around towns
+        * hostile
+    * Lava:
+        * In the Underworld. Doesn't spawn in or around towns
+        * hostile
+    * Sand:
+        * In the Surface Desert. Doesn't spawn in or around towns
+        * hostile
+    * Toxic:
+        * In Hardmode in the Underground (between Surface and Caverns). Doesn't spawn in or around towns and near evil biomes
+        * hostile
+    * Christmas:
+        * During the holiday season, during the day. Doesn't spawn in or around towns and near evil biomes
+        * friendly
