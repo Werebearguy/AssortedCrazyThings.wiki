@@ -34,6 +34,7 @@
     * NPCs that are immune to all debuffs
     * Boss "minions" (eg. Servant of Cthulhu, Creeper, includes slimes spawned from King Slime)
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
+* Hovering over the Dungeon Souls and the Soul Harvester shows additional information
 * Summoned via Idol of Decay
 ![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
     * Summons Soul Harvester's first form in the dungeon
