@@ -6,12 +6,9 @@ Current Status: Cleaning up, preparing wiki
 ## To-Do List: Both
 * Contemplate existence
 * Add new and changed content to wiki
-* Tweak harvester wiki page with changes
-* Eventually figure out how to make worm AI pets
+* Tweak harvester, config, pet vanity, etc pages 
 
 ## To-Do List: direwolf420
-* manualDirectionChange for pets
-* twins tooltip on gitgud item
 
 ## To-Do List: Werebearguy
 
@@ -121,6 +118,7 @@ Regular, Assorted, and Spiked Slimes
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
+* Eventually figure out how to make worm AI pets
 
 ## To-Do List: Werebearguy
 * Create sprites for Cute Mother Slime
