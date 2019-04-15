@@ -86,7 +86,7 @@ variant
             * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct line of sight to them or not 
         * Added Jellied Ale
             * Increases the spawn rate of Cute Slimes
-            * (See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) for more information)
+            * (See [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes) for more information)
     * Weapons
         * Slime Handler Knapsack got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
