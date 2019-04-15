@@ -26,403 +26,404 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
+### Fairy Slime
 ![FairySlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/FairySlime.png)
 
-### Fairy Slime
-    * Summoned via Bottled Fairy Slime
+* Summoned via Bottled Fairy Slime
 ![FairySlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/FairySlimeItem.png)
 
 ***
 
+### Horned Slime
 ![HornedSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HornedSlime.png)
 
-### Horned Slime
-    * Summoned via Bottled Horned Slime
+* Summoned via Bottled Horned Slime
 ![HornedSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HornedSlimeItem.png)
 
 ***
 
+### Joyous Slime
 ![JoyousSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/JoyousSlime.png)
 
-### Joyous Slime
-    * Summoned via Bottled Horned Slime
+* Summoned via Bottled Horned Slime
 ![JoyousSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/JoyousSlimeItem.png)
 
 ***
 
+### Meatball
 ![Meatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Meatball.png)
 
-### Meatball
-    * Summoned via Bottled Meatball
+* Summoned via Bottled Meatball
 ![MeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MeatballItem.png)
 
 ***
 
+### Ocean Slime
 ![OceanSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/OceanSlime.png)
 
-### Ocean Slime
-    * Summoned via Bottled Ocean Slime
+* Summoned via Bottled Ocean Slime
 ![OceanSlimelItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OceanSlimeItem.png)
 
 ***
 
+### Sting Slime
 ![StingSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/StingSlime.png)
 
-### Sting Slime
-    * Comes in two colors
-    * Summoned via Bottled Sting Slime
+* Comes in two colors
+* Summoned via Bottled Sting Slime
 ![StingSlimeBlackItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StingSlimeBlackItem.png)
 ![StingSlimeOrangeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StingSlimeOrangeItem.png)
 
 ***
 
+### Turtle Slime
 ![TurtleSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TurtleSlime.png)
 
-### Turtle Slime
-    * Summoned via Bottled Turtle Slime
+* Summoned via Bottled Turtle Slime
 ![TurtleSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TurtleSlimeItem.png)
 
 ***
 
+### Young Harpy
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungHarpy.png)
 
-### Young Harpy
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Clump of Down Feathers
+* Appearance can be changed with Costume Suitcase
+* Summoned via Clump of Down Feathers
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpy.png)
 
 ***
 ## Dropped By Enemies
 
+### Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
-### Baby Ocram
-    * Rare drop from Spawn of Ocram
-    * Summoned via Baby Ocram
+* Rare drop from Spawn of Ocram
+* Summoned via Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcram.png)
 
 ***
 
+### Brain of Confusion
 ![BrainOfConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BrainOfConfusion.png)
 
-### Brain of Confusion
-    * Crafted at a Demon Altar with Brain of Confusion x1
-    * Summoned via Brain of Confusion 
+* Crafted at a Demon Altar with Brain of Confusion x1
+* Summoned via Brain of Confusion 
 ![BrainofConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusion.png)
 
 ***
 
+### Goblet
 ![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Goblet.png)
 
-### Goblet
-    * Rare drop from Goblin Invasion enemies
-    * Summoned via Goblet Battle Standard
+* Rare drop from Goblin Invasion enemies
+* Summoned via Goblet Battle Standard
 ![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GobletItem.png)
 
 ***
 
+### Illuminant Slime
 ![IlluminantSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/IlluminantSlime.png)
 
-### Illuminant Slime
-    * Rare drop from Illuminant Slime
-    * Summoned via Bottled Illuminant Slime
+* Rare drop from Illuminant Slime
+* Summoned via Bottled Illuminant Slime
 ![IlluminantSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/IlluminantSlimeItem.png)
 
 ***
 
+### Lil Wraps
 ![LilWraps](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LilWraps.png)
 
-### Lil Wraps
-    * Rare drop from any Mummy enemy
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Gilded Coffin
+* Rare drop from any Mummy enemy
+* Appearance can be changed with Costume Suitcase
+* Summoned via Gilded Coffin
 ![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
 
 ***
 
+### Mini Fishron
 ![MiniFishron](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniFishron.png)
 
-### Mini Fishron
-    * Rare drop from Duke Fishron
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Soggy Fish Cake
+* Rare drop from Duke Fishron
+* Appearance can be changed with Costume Suitcase
+* Summoned via Soggy Fish Cake
 ![PetFishronItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetFishronItem.png)
 
 ***
 
+### Mini Megalodon
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniMegalodon.png)
 
-### Mini Megalodon
-    * Guaranteed drop from Little Megalodon
-    * Summoned via Small Megalodon Tooth
+* Guaranteed drop from Little Megalodon
+* Summoned via Small Megalodon Tooth
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodon.png)
 
 ***
 
+### Origami Crane
 ![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/OrigamiCrane.png)
 
-### Origami Crane
-    * Rare drop from Foldfish
-    * Summoned via Origami Crane
+* Rare drop from Foldfish
+* Summoned via Origami Crane
 ![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OrigamiCrane.png)
 
 ***
 
+### Prince Slime
 ![PrinceSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PrinceSlime.png)
 
-### Prince Slime
-    * Rare drop from King Slime
-    * Summoned via Bottled Prince Slime
+* Rare drop from King Slime
+* Summoned via Bottled Prince Slime
 ![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
 
 ***
 
+### Rainbow Slime
 ![RainbowSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/RainbowSlime.png)
 
-### Rainbow Slime
-    * Rare drop from Rainbow Slime
-    * Summoned via Bottled Rainbow Slime
+* Rare drop from Rainbow Slime
+* Summoned via Bottled Rainbow Slime
 ![RainbowSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/RainbowSlimeItem.png)
 
 ***
 
+### Queen Larva
 ![QueenLarva](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/QueenLarva.png)
 
-### Queen Larva
-    * Rare drop from Queen Bee 
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Queen Larva
+* Rare drop from Queen Bee 
+* Appearance can be changed with Costume Suitcase
+* Summoned via Queen Larva
 ![QueenLarvaItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/QueenLarvaItem.png)
 
 ***
 
+### Small Megalodon
 ![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SmallMegalodon.png)
 
-### Small Megalodon
-    * Guaranteed drop from Megalodon
-    * Summoned via Large Megalodon Tooth
+* Guaranteed drop from Megalodon
+* Summoned via Large Megalodon Tooth
 ![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SmallMegalodon.png)
 
 ***
 
+### Wall Fragments
 ![WallFragment](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/WallFragment.png)
 
-### Wall Fragments
-    * Rare drop from Wall of Flesh
-    * Spawns three pets at once
-    * Summoned via Wall Fragment
+* Rare drop from Wall of Flesh
+* Spawns three pets at once
+* Summoned via Wall Fragment
 ![WallFragment](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WallFragment.png)
 
 ***
 
 ## Crafted By Players
 
+### Abeemination
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Abeemination.png)
 
-### Abeemination
-    * Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Abeemination
+* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Abeemination
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
 
 ***
 
+### Alien Hornet
 ![AlienHornet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/AlienHornet.png)
 
-### Alien Hornet
-    * Crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
-    * Summoned via Vortex Nectar
+* Crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
+* Summoned via Vortex Nectar
 ![AlienHornet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AlienHornet.png)
 
 ***
 
+### Baby Crimera
 ![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyCrimera.png)
 
-### Baby Crimera
-    * Crafted at a Demon Altar with Vertebrae x30
-    * Summoned via Juicy Vertebrae
+* Crafted at a Demon Altar with Vertebrae x30
+* Summoned via Juicy Vertebrae
 ![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyCrimera.png)
 
 ***
 
+### Baby Ichor Sticker
 ![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyIchorSticker.png)
 
-### Baby Ichor Sticker
-    * Crafted at a Demon Altar with Vertebrae x30
-    * Summoned via Sleeping Ichor Sticker
+* Crafted at a Demon Altar with Vertebrae x30
+* Summoned via Sleeping Ichor Sticker
 ![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyIchorSticker.png)
 
 ***
 
+### Chunky and Meatball
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 
-### Chunky and Meatball
-    * Crafted at a Demon Altar with Chunky's Eye x1 + Meatball's Eye x1
-    * Summoned via Chunky and Meatball
+* Crafted at a Demon Altar with Chunky's Eye x1 + Meatball's Eye x1
+* Summoned via Chunky and Meatball
 ![ChunkyandMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatball.png)
 
 ***
 
+### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
-### Companion Soul
-    * Crafted at a Crystal Ball with Companion Soul (Pet slot) x1
-    * Summoned via Companion Soul (Pet slot)
+* Crafted at a Crystal Ball with Companion Soul (Pet slot) x1
+* Summoned via Companion Soul (Pet slot)
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
 
+### Cursed Skull
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CursedSkull.png)
 
-### Cursed Skull
-    * Crafted at a Demon Altar with Bone x10
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Inert Skull
+* Crafted at a Demon Altar with Bone x10
+* Appearance can be changed with Costume Suitcase
+* Summoned via Inert Skull
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkull.png)
 
 ***
 
+### Detached Hungry
 ![DetachedHungry](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DetachedHungry.png)
 
-### Detached Hungry
-    * Crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
-    * Summoned via Unconscious Hungry
+* Crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
+* Summoned via Unconscious Hungry
 ![DetachedHungry](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DetachedHungry.png)
 
 ***
 
+### Docile Demon Eye
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DocileDemonEye.png)
 
-### Docile Demon Eye
-    * Crafted at a Demon Altar with Black Lens x1 + Lens x1
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Docile Demon Eye
+* Crafted at a Demon Altar with Black Lens x1 + Lens x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Docile Demon Eye
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEye.png)
 
 ***
 
+### Enchanted Sword
 ![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/EnchantedSword.png)
 
-### Enchanted Sword
-    * Crafted at a Demon Altar with Enchanted Sword x1
-    * Summoned via Enchanted Sword
+* Crafted at a Demon Altar with Enchanted Sword x1
+* Summoned via Enchanted Sword
 ![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSword.png)
 
 ***
 
+### Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LifelikeMechanicalFrog.png)
 
-### Lifelike Mechanical Frog
-    * Crafted at any Anvil with Frog x1
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Lifelike Mechanical Frog
+* Crafted at any Anvil with Frog x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrog.png)
 
 ***
 
+### Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Pigronata.png)
 
-### Pigronata
-    * Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Pigronata
+* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
 ***
 
+### Tortured Soul
 ![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TorturedSoul.png)
 
-### Tortured Soul
-    * Crafted at a Demon Altar with Classy Cane x1
-    * Summoned via Tortured Soul
+* Crafted at a Demon Altar with Classy Cane x1
+* Summoned via Tortured Soul
 ![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoul.png)
 
 ***
 
+### Vampire Bat
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/VampireBat.png)
 
-### Vampire Bat
-    * Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Fixed Bat Wing 
+* Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
+* Appearance can be changed with Costume Suitcase
+* Summoned via Fixed Bat Wing 
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBat.png)
 
 ***
 
+### Wyverntail
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-### Wyverntail
-    * Crafted at a Workbench with Wyverntail x1
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Wyverntail 
+* Crafted at a Workbench with Wyverntail x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Wyverntail 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvern.png)
 
 ***
 
 ## Light Pets
 
+### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
-### Companion Soul
-    * Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
-    * Summoned via Companion Soul (Light Pet slot) 
+* Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
+* Summoned via Companion Soul (Light Pet slot) 
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
 
+### Healing Drone
 ![HealingDroneItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HealingDroneItem.png)
 
-### Healing Drone
-    * Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
-    * Heals the player for 0.75 HP/s when their health falls below 50%
-    * Summoned via Healing Drone
+* Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
+* Heals the player for 0.75 HP/s when their health falls below 50%
+* Summoned via Healing Drone
 ![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
 
 ***
 
+### Personal Moon
 ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
-### Personal Moon
-    * Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
-    * Provides a modest amount of light
-    * Appearance matches your current world's moon phases
-    * Cannot be dyed
-    * Appearance can be changed with Costume Suitcase
-    * Summoned via Bottled Moon
+* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
+* Provides a modest amount of light
+* Appearance matches your current world's moon phases
+* Cannot be dyed
+* Appearance can be changed with Costume Suitcase
+* Summoned via Bottled Moon
 ![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
 
 ***
 
+### Personal Sun
 ![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png)
 
-### Personal Sun
-    * Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
-    * Provides a hefty amount of light
-    * Appearance changes during a Solar Eclipse, or if you wear Sunglasses
-    * Cannot be dyed
-    * Summoned via Bottled Sun
+* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
+* Provides a hefty amount of light
+* Appearance changes during a Solar Eclipse, or if you wear Sunglasses
+* Cannot be dyed
+* Summoned via Bottled Sun
 ![SunPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunPetItem.png)
 
 ***
 
+### Personal Sun and Moon
 ![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png) ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
-### Personal Sun and Moon
-    * Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
-    * Provides some light behind you and a hefty amount of light in front of you
-    * Both the Sun and Moon light pets are visible at the same time
-    * Both the Sun and Moon change appearance according to your world's current sun and moon
-    * Cannot be dyed
-    * Appearance (Moon only) can be changed with Costume Suitcase
-    * Summoned via Bottled Sun and Moon
+* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
+* Provides some light behind you and a hefty amount of light in front of you
+* Both the Sun and Moon light pets are visible at the same time
+* Both the Sun and Moon change appearance according to your world's current sun and moon
+* Cannot be dyed
+* Appearance (Moon only) can be changed with Costume Suitcase
+* Summoned via Bottled Sun and Moon
 ![SunMoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunMoonPetItem.png)
 
 ***
 
 ## Expert Mode Only
 
-![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DemonHeart.png)
 ### Demon Heart
-    * Crafted at a Demon Altar with Demon Heart x1
-    * Summoned via Demon Heart 
+![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DemonHeart.png)
+
+* Crafted at a Demon Altar with Demon Heart x1
+* Summoned via Demon Heart 
 ![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeart.png)
