@@ -77,7 +77,7 @@
 * Summons a friendly Slime from your Knapsack to fight for you
 * Right click to select from available forms (16 Default/Spiked each, and 13 Assorted)
 	* Default/Assorted: Unlocked from the start
-	* Spiked: Unlocked by defeating Plantera, +10 damage, shoot spikes that deal additional damage 
+	* Spiked: Unlocked by defeating Plantera, +10 damage, shoots spikes that deal additional damage 
 * Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x200 + Soul of Light x5 + Soul of Night x5
 
 ***
