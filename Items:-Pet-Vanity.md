@@ -62,6 +62,9 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 ![PetAccessoryToySpear](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySpear.png)
 		* Don't worry, it's a stuffed toy
 		* Comes in Iron and Gold variants
+	* Cute Swallowed Key, accessory slot
+![PetAccessorySwallowedKey](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySwallowedKey.png)
+		* ...
 	* Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
 		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
