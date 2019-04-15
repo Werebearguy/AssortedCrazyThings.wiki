@@ -1,21 +1,23 @@
 ## Crafted by Players
 
+** --All minions in this mod don't interrupt incoming damage on enemies (unlike vanilla), allowing you to use piercing weapons and similar without sacrificing dps-- **
+
 * Breath of Spazmatism
 ![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
-	* 20 Ranged Damage
+	* 27 Ranged Damage
 	* 4% critical strike chance
 	* Insanely fast speed
 	* Extremely weak knockback
 	* Fires a stream of cursed flames
 		* Uses gel as ammo
-		* hidden; has a chance to not consume ammo
+		* has a 85% chance to not consume ammo
 	* Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
 
 * Everglow Lantern
 ![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
-	* 13x2 summon damage
+	* 12x2 summon damage
 		* both summoned minions deal 13 damage
 	* Extremely weak knockback
 	* Uses 10 mana
@@ -51,7 +53,7 @@
 	* Very weak knockback
 	* Throw a clump of sand at an enemy to confuse it
 		* Note; this does not work on every enemy, as some are immune to the Confuse debuff
-	* Recipe: Crafted anywhere with Sand Block x1
+	* Recipe: Crafted at a Workbench with Sand Block x1
 		* Creates ten per block
 
 ***
@@ -69,12 +71,14 @@
 
 * Slime Handler's Knapsack
 ![SlimeHandlerKnapsack](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SlimeHandlerKnapsack.png)
-	* 36 summon damage
+	* 26 summon damage
 	* Weak knockback
 	* Uses 10 mana
 	* Summons a friendly Slime from your Knapsack to fight for you
-		* 17 possible slimes with both spiked and non-spiked variants
-	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x999 + Soul of Light x10 + Soul of Night x10
+        * Right click to select from available forms (16 Default/Spiked each, and 13 Assorted)
+            * Default/Assorted: Unlocked from the start 
+            * Spiked: Unlocked by defeating Plantera, +10 damage, shoot spikes that deal additional damage 
+	* Recipe: Crafted at any Hardmode Anvil with Slime Crown x1 + Gel x200 + Soul of Light x5 + Soul of Night x5
 
 ***
 
