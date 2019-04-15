@@ -103,9 +103,9 @@ Regular, Assorted, and Spiked Slimes
         * Tiny Prince's Tiny Crown
     * Removed recipes for Pet Vanity items that only vary in color
         * Migration recipes to the new system are available
-    * Removed legacy appearance cute slimes
+    * Removed legacy appearance Cute Slimes
         * In favor of the newly added ones
-        * Summoning item can be crafted back into the regular cute slime appearance
+        * Summoning item can be crafted back into the regular Cute Slime appearance
 
 * MISC
     * Soul Harvester
@@ -116,9 +116,13 @@ Regular, Assorted, and Spiked Slimes
 
 ### TODO for next update
 
+## Both
+
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Eventually figure out how to make worm AI pets
+* Remove redundant Pet Vanity files
+* Remove legacy appearance Cute Slime files
 
 ## To-Do List: Werebearguy
 * Create sprites for Cute Mother Slime
