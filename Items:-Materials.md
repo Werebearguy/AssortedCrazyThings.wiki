@@ -1,39 +1,39 @@
 ## Caught With a Net
 
-* Loose Dungeon Soul
+### Loose Dungeon Soul
 ![CaughtDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/CaughtDungeonSoul.png)
-	* Obtained by capturing with a net during the Soul Harvester encounter
+* Obtained by capturing with a net during the Soul Harvester encounter
 
 ***
 
-* Freed Dungeon Soul
+### Freed Dungeon Soul
 ![CaughtDungeonSoulFreed](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/CaughtDungeonSoulFreed.png)
-	* All instances of Loose Dungeon Soul will convert to Freed upon defeating Soul Harvester
+* All instances of Loose Dungeon Soul will convert to Freed upon defeating Soul Harvester
 
 ***
 
-* Chunky's Eye
+### Chunky's Eye
 ![ChunkysEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/ChunkysEye.png)
-	* Obtained by capturing Chunky's Eye with a net after defeating Chunky
+* Obtained by capturing Chunky's Eye with a net after defeating Chunky
 
 ***
 
-* Meatball's Eye
+### Meatball's Eye
 ![MeatballsEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/MeatballsEye.png)
-	* Obtained by capturing Meatball's Eye with a net after defeating Meatball
+* Obtained by capturing Meatball's Eye with a net after defeating Meatball
 
 ***
 
 ## Dropped By Enemies
 
-* Desiccated Leather
+### Desiccated Leather
 ![DesiccatedLeather](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DesiccatedLeather.png)
-	* Obtained as a drop from Soul Harvester
+* Obtained as a drop from Soul Harvester
 
 ***
 
-* Drone Parts
+### Drone Parts
 ![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
-	* Obtained from a Destroyer Treasure Bag in expert mode
+* Obtained from a Destroyer Treasure Bag in expert mode
 
 ***
