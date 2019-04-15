@@ -257,7 +257,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
 * Companion Soul
-    * Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
+    * Crafted at a Crystal Ball with Companion Soul (Pet slot) x1
     * Summoned via Companion Soul (Pet slot)
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
