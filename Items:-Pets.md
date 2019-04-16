@@ -13,7 +13,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * Summoned via Bottled Cute `Color` Slime
-* Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
+* Bottled Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
 
@@ -151,15 +151,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Prince Slime
-![PrinceSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PrinceSlime.png)
-
-* Rare drop from King Slime
-* Summoned via Bottled Prince Slime
-![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
-
-***
-
 ### Rainbow Slime
 ![RainbowSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/RainbowSlime.png)
 
@@ -216,6 +207,15 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Rare drop from Plantera
 * Summoned via Potted Plantera Seed
 ![PetPlanteraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetPlanteraItem.png)
+
+***
+
+### Prince Slime
+![PrinceSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PrinceSlime.png)
+
+* Rare drop from King Slime
+* Summoned via Bottled Prince Slime
+![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
 
 ***
 
@@ -471,7 +471,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
-* Crafted at a Crystal Ball with Freed Dungeon Soul x1 + Desiccated Leather x1 + Bone x2
+* Crafted at a Crystal Ball with [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x1 + Desiccated Leather x1 + Bone x2
 * Summoned via Companion Soul (Light Pet slot) 
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
