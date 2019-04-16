@@ -45,6 +45,18 @@
 
 ***
 
+### Plague of Toads
+![PlagueOfToads](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PlagueOfToads.png)
+* 8 magic damage
+* Fast speed
+* No knockback
+* Uses 20 mana
+* Launches a cloud towards the cursor to rain toads on your foes
+* Does not stack with the cloud from Crimson Rod (only one of either or can be active at the same time)
+* Recipe: Crafted at an Anvil with Frog x3 + Wand of Sparking x1
+
+***
+
 ### Pocket Sand
 ![PocketSand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PocketSand.png)
 * 1 throwing damage
