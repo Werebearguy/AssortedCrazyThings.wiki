@@ -205,7 +205,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![PetPlantera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetPlantera.png)
 
 * Rare drop from Plantera
-* Latches onto enemies in close proximity, dealing a bit of damage
+* Latches onto enemies in close proximity
 * Summoned via Potted Plantera Seed
 ![PetPlanteraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetPlanteraItem.png)
 
