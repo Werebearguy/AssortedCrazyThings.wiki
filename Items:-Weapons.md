@@ -48,6 +48,7 @@
 ### Plague of Toads
 ![PlagueOfToads](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/PlagueOfToads.png)
 * 8 magic damage
+* 4% critical strike chance
 * Fast speed
 * No knockback
 * Uses 20 mana
