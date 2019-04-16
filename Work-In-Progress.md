@@ -11,6 +11,8 @@ Current Status: Cleaning up, preparing wiki
 ## To-Do List: direwolf420
 
 ## To-Do List: Werebearguy
+* Add gold color variation to pet vanity thats missing
+* Add a "fully opened" version of the harvester wings for the wiki, [here](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#harvester-wings)
 
 ## Premature Changelog
 * FIXES
