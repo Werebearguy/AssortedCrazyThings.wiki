@@ -24,3 +24,13 @@
 * Recipe: Crafted via Alchemy with Hunter Potion x1 + Pixie Dust x1 + Freed Dungeon Soul x1
 
 ***
+### Jellied Ale
+![CuteSlimeSpawnEnableFlask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/CuteSlimeSpawnEnableFlask.png)
+
+* Depending on your Config setting in the following field: `CuteSlimesPotionOnly`
+    * `true`: Allows Cute Slimes to spawn
+    * `false`: Increases spawn chance of Cute Slimes by about 250%
+* 5 Minute Duration
+* Recipe: Crafted via [Keg](https://terraria.gamepedia.com/Keg) with Ale x1 + Gel x1
+
+***
