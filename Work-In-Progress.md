@@ -113,6 +113,7 @@ Regular, Assorted, and Spiked Slimes
         * The Soul Harvester's position will be shown at the edge of the screen if he is out of vision for easier locating
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
         * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
+    * Hovering over Chunky's/Meatball's Eye tells you to catch it with a net
 
 ### TODO for next update
 
