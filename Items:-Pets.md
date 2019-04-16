@@ -132,7 +132,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Mini Antlion
+### Baby Antlion
 ![MiniAntlion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniAntlion.png)
 
 * Rare drop from any Antlion enemy
@@ -179,7 +179,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Mini Cultist
+### Dwarf Cultist
 ![PetCultist](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetCultist.png)
 
 * Rare drop from Lunatic Cultist
@@ -220,7 +220,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Mini Twins
+### Tiny Twins
 ![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
 
 * Rare drop from The Twins
