@@ -13,6 +13,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * Summoned via Bottled Cute `Color` Slime
+* Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
 
@@ -103,15 +104,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Brain of Confusion
-![BrainOfConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BrainOfConfusion.png)
-
-* Crafted at a Demon Altar with Brain of Confusion x1
-* Summoned via Brain of Confusion 
-![BrainofConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusion.png)
-
-***
-
 ### Goblet
 ![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Goblet.png)
 
@@ -140,13 +132,13 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Mini Fishron
-![MiniFishron](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniFishron.png)
+### Mini Antlion
+![MiniAntlion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniAntlion.png)
 
-* Rare drop from Duke Fishron
+* Rare drop from any Antlion enemy
 * Appearance can be changed with Costume Suitcase
-* Summoned via Soggy Fish Cake
-![PetFishronItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetFishronItem.png)
+* Summoned via Antlion Egg
+![MiniAntlionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniAntlionItem.png)
 
 ***
 
@@ -156,15 +148,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Guaranteed drop from Little Megalodon
 * Summoned via Small Megalodon Tooth
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodon.png)
-
-***
-
-### Origami Crane
-![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/OrigamiCrane.png)
-
-* Rare drop from Foldfish
-* Summoned via Origami Crane
-![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OrigamiCrane.png)
 
 ***
 
@@ -186,6 +169,83 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
+### Small Megalodon
+![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SmallMegalodon.png)
+
+* Guaranteed drop from Megalodon
+* Summoned via Large Megalodon Tooth
+![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SmallMegalodon.png)
+
+***
+## Dropped By Bosses
+
+### Brain of Confusion
+![BrainOfConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BrainOfConfusion.png)
+
+* Rare drop from Brain of Cthulhu
+* Summoned via Brain of Confusion 
+![BrainofConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusion.png)
+
+***
+
+### Mini Cultist
+![PetCultist](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetCultist.png)
+
+* Rare drop from Lunatic Cultist
+* Light pet slot
+* Heals the player for 0.75 HP/s when their health falls below 50%
+* Appearance can be changed with Costume Suitcase
+* Summoned via Tiny Ominous Coin
+![PetCultistItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetCultistItem.png)
+
+***
+
+### Mini Fishron
+![MiniFishron](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniFishron.png)
+
+* Rare drop from Duke Fishron
+* Appearance can be changed with Costume Suitcase
+* Summoned via Soggy Fish Cake
+![PetFishronItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetFishronItem.png)
+
+***
+
+### Mini Plantera
+![PetPlantera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetPlantera.png)
+
+* Rare drop from Plantera
+* Summoned via Potted Plantera Seed
+![PetPlanteraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetPlanteraItem.png)
+
+***
+
+### Mini Twins
+![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
+
+* Rare drop from The Twins
+* Summoned via Tiny Twins
+![TinyTwinsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TinyTwinsItem.png)
+
+***
+
+### Observing Eye
+![ObservingEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ObservingEye.png)
+
+* Rare drop from Eye of Cthulhu
+* Summoned via Observing Eye
+![ObservingEyeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ObservingEyeItem.png)
+
+***
+
+### Origami Crane
+![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/OrigamiCrane.png)
+
+* Rare drop from [Foldfish](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
+* Summoned via Origami Crane
+![OrigamiCrane](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OrigamiCrane.png)
+
+***
+
 ### Queen Larva
 ![QueenLarva](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/QueenLarva.png)
 
@@ -196,12 +256,40 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Small Megalodon
-![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SmallMegalodon.png)
+### Replica Golem Head
+![PetGolemHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetGolemHead.png)
 
-* Guaranteed drop from Megalodon
-* Summoned via Large Megalodon Tooth
-![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SmallMegalodon.png)
+* Rare drop from Golem 
+* Shoots weak bouncing fireballs toward enemies in close proximity
+* Summoned via Replica Golem Head
+![PetGolemHeadItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGolemHeadItem.png)
+
+***
+
+### Skeletron's Spare Hand
+![SkeletronHand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SkeletronHand.png)
+
+* Rare drop from Skeletron
+* Summoned via Skeletron's Spare Hand
+![SkeletronHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronHandItem.png)
+
+***
+
+### Skeletron Prime's Spare Hand
+![SkeletronPrimeHand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SkeletronPrimeHand.png)
+
+* Rare drop from Skeletron Prime
+* Summoned via Skeletron Prime's Spare Hand
+![SkeletronPrimeHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronPrimeHandItem.png)
+
+***
+
+### True Observing Eye
+![TrueObservingEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TrueObservingEye.png)
+
+* Rare drop from Moon Lord
+* Summoned via True Observing Eye
+![TrueObservingEyeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TrueObservingEyeItem.png)
 
 ***
 
@@ -301,6 +389,15 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
+### Drumstick Elemental
+![DrumstickElemental](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DrumstickElemental.png)
+
+* Crafted at a Cooking Pot with Duck or Mallard Duck x1
+* Summoned via Docile Demon Eye
+![DrumstickElementalItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DrumstickElementalItem.png)
+
+***
+
 ### Enchanted Sword
 ![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/EnchantedSword.png)
 
@@ -327,6 +424,16 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Appearance can be changed with Costume Suitcase
 * Summoned via Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
+
+***
+
+### Possessed Goldfish
+![PetGoldfish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetGoldfish.png)
+
+* Crafted at a Demon Altar with Fish Statue x1
+* Appearance can be changed with Costume Suitcase
+* Summoned via Possessed Fish Idol
+![PetGoldfishItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGoldfishItem.png)
 
 ***
 
