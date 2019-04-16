@@ -40,7 +40,7 @@
 	* Might : Post-Destroyer, highest damage and knockback
 	* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-* Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
+* Additional Bonus: Wearing the [Soul Savior Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
 * Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
 
 ***
