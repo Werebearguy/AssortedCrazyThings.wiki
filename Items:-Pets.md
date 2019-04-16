@@ -355,7 +355,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
-* Crafted at a Crystal Ball with Companion Soul (Pet slot) x1
+* Crafted at a Crystal Ball with [Companion Soul (Light Pet slot)](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#companion-soul-1) x1
 * Summoned via Companion Soul (Pet slot)
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
