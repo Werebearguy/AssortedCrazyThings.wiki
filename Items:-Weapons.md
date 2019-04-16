@@ -19,7 +19,7 @@
 ### Everglow Lantern
 ![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
 * 12x2 summon damage
-	* both summoned minions deal 13 damage
+	* both summoned minions deal 12 damage
 * Extremely weak knockback
 * Uses 10 mana
 * Summons two freed Dungeon Souls at a time to fight for you
