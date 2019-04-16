@@ -51,7 +51,7 @@
 
 * Post-Golem enemy that has a vicious attack
 * Drops Emerald upon defeat
-* Has a chance to drop a pet
+* Has a chance to drop [Baby Ocram](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#baby-ocram)
 
 ***
 
@@ -208,7 +208,7 @@
 
 * A flying, sparkling tome
 * Drops Spell Tome
-* Rarely drops Origami Manual
+* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
 
 ***
 
@@ -242,7 +242,7 @@
 ![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantAnomalocaris.png)
 
 * A larger Anomalocaris 
-* Rarely drops Anomalous Wings
+* Rarely drops [Anomalous Wings](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#anomalous-wings)
 
 ***
 
@@ -258,7 +258,7 @@
 ![LittleMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/LittleMegalodon.png)
 
 * A large Shark that acts as a deterrent for the ocean waters
-* Drops a pet upon defeat
+* Drops [Small Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#mini-megalodon) upon defeat
 * Deals high damage, swim with caution
 
 ***
@@ -267,7 +267,7 @@
 ![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megalodon.png)
 
 * A massive Shark that really doesn't like you in its water
-* Drops a pet upon defeat
+* Drops [Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#megalodon) upon defeat
 * Deals incredibly high damage, swim with extreme caution
 
 ***
