@@ -27,7 +27,7 @@
 ### Jellied Ale
 ![CuteSlimeSpawnEnableFlask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/CuteSlimeSpawnEnableFlask.png)
 
-* Depending on your Config setting in the following field: `CuteSlimesPotionOnly`
+* Depending on your Config setting in the `CuteSlimesPotionOnly` field
     * `true`: Allows Cute Slimes to spawn
     * `false`: Increases spawn chance of Cute Slimes by about 250%
 * 5 Minute Duration
