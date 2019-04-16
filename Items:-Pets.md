@@ -346,7 +346,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Chunky and Meatball
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 
-* Crafted at a Demon Altar with Chunky's Eye x1 + Meatball's Eye x1
+* Crafted at a Demon Altar with [Chunky's Eye](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#chunkys-eye) x1 + [Meatball's Eye](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#meatballs-eye) x1
 * Summoned via Chunky and Meatball
 ![ChunkyandMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatball.png)
 
@@ -472,7 +472,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
-* Crafted at a Crystal Ball with [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x1 + Desiccated Leather x1 + Bone x2
+* Crafted at a Crystal Ball with [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x1 + [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#desiccated-leather) x1 + Bone x2
 * Summoned via Companion Soul (Light Pet slot) 
 ![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
@@ -481,7 +481,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Healing Drone
 ![HealingDroneItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HealingDroneItem.png)
 
-* Crafted at any Hardmode Anvil with Drone Parts x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
+* Crafted at any Hardmode Anvil with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
 * Heals the player for 0.75 HP/s when their health falls below 50%
 * Summoned via Healing Drone
 ![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
