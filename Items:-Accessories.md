@@ -98,7 +98,7 @@
 * Increases your max number of minions
 	* +1 Minion Slot
 * 5% increased summon damage
-* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + Freed Dungeon Soul x10 + Desiccated Leather x2
+* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x10 + Desiccated Leather x2
 
 ***
 	
