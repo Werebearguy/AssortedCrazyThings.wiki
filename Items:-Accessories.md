@@ -267,7 +267,6 @@ The following items are rewarded for failing to defeat a vanilla boss within 5 a
 * 15% reduced damage taken from the boss
 * Immunity to its debuffs while the boss is alive
 * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
-
 * Slime Inquisition Notice (King Slime) ![KingSlimeGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/KingSlimeGitgud.png)
 * Broken Lens (Eye of Cthulhu) ![EyeOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EyeOfCthulhuGitgud.png)
 * Insanity-B-Gone (Brain of Cthulhu) ![BrainOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/BrainOfCthulhuGitgud.png)
