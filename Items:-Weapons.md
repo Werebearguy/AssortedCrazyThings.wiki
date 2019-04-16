@@ -40,8 +40,8 @@
 	* Might : Post-Destroyer, highest damage and knockback
 	* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-* Recipe: Crafted at any Hardmode Anvil with Everglow Lantern x1 + Soul of Light x5 + Soul of Night x5
 * Additional Bonus: Wearing the Soul Savior Set "empowers" the Soul, gaining 30% more damage
+* Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
 
 ***
 
@@ -112,11 +112,11 @@
 * 4% critical strike chance
 * Fast speed
 * Weak knockback
-* Recipe: Crafted at any Hardmode Anvil with Legendary Wooden Sword x1 + Broken Hero Sword x1
 * Notes:
 	* Creates sparkles when swung
 	* Fires an arcing projectile when swung
 	* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
+* Recipe: Crafted at any Hardmode Anvil with [Legendary Wooden Sword](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items%3A-Weapons#legendary-wooden-sword) x1 + Broken Hero Sword x1
 
 ***
 
