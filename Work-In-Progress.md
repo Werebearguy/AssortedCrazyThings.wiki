@@ -76,10 +76,10 @@ variant
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
         * Several vanilla enemies can now drop new pets
             * All the boss pets go here
-            * Pet Antlion
+            * Mini Antlion
         * Several new pets can now be crafted 
             * Drumstick Elemental
-            * Pet Goldfish
+            * Possessed Goldfish
     * Consumables
         * Added Enhanced Hunter Potion
             * Does everything the regular Hunter Potion does, but better
