@@ -455,41 +455,41 @@
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
 
 * Passive humanoid Slimes of various colors
-* Bar some exceptions, Spawn conditions and size matches their vanilla slime counterparts
+* Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
         * During the day. Doesn't spawn in or around towns and near evil biomes
-        * friendly
+        * Friendly
     * Corrupt:
         * In Hardmode in the Surface Corruption. During blood moon, in the Surface Crimson
-        * hostile
+        * Hostile
     * Crimson:
         * In Hardmode in the Surface Crimson. During blood moon, in the Surface Corruption
-        * hostile
+        * Hostile
     * Dungeon:
         * In the Dungeon after Skeletron has been defeated. Doesn't spawn in or around towns and near evil biomes
-        * hostile
+        * Hostile
     * Ice:
         * During the day in the Surface Tundra. Doesn't spawn in or around towns
-        * friendly
+        * Friendly
     * Illuminant:
         * In Hardmode in the Underground Hallow
-        * hostile
+        * Hostile
     * Jungle:
         * During the day in the Surface Jungle. Doesn't spawn in or around towns
-        * hostile
+        * Hostile
     * Lava:
         * In the Underworld. Doesn't spawn in or around towns
-        * hostile
+        * Hostile
     * Sand:
         * In the Surface Desert. Doesn't spawn in or around towns
-        * hostile
+        * Hostile
     * Toxic:
         * In Hardmode in the Underground (between Surface and Caverns). Doesn't spawn in or around towns and near evil biomes
-        * hostile
+        * Hostile
     * Christmas:
         * During the holiday season, during the day. Doesn't spawn in or around towns and near evil biomes
-        * friendly
+        * Friendly
