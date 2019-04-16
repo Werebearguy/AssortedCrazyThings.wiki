@@ -455,7 +455,7 @@
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
 
 * Passive humanoid Slimes of various colors
-* Size matches their vanilla slime counterparts
+* Bar some exceptions, Spawn conditions and size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
