@@ -201,7 +201,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Mini Plantera
+### Plantera Sprout
 ![PetPlantera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetPlantera.png)
 
 * Rare drop from Plantera
