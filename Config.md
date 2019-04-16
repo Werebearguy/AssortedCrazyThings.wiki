@@ -13,4 +13,4 @@ and offers the following customization options:
 
 * **WARNING**: Watch the syntax! Setting something not specified (i.e `yes` or `True` instead of `true`) will cause the config to be reset to the default.
 
-The `"version"` setting is there to track the config version and its contents, so in case an update makes a new customization option available, it will be updated automatically, and the whole config will be reset to the default.
+The `version` setting is there to track the config version and its contents, so in case an update makes a new customization option available, it will be updated automatically.
