@@ -264,9 +264,24 @@
 
 ## Consolation
 The following items are rewarded for failing to defeat a vanilla boss within 5 attempts
-### Green Thumb ![GreenThumb](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GreenThumb.png)
-* Reduces damage taken from Plantera by 15%
-* Grants immunity to poison while Plantera is alive
-* 'git gud'
+* 15% reduced damage taken from the boss
+* Immunity to its debuffs while the boss is alive
+* After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
+
+* Slime Inquisition Notice (King Slime) ![KingSlimeGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/KingSlimeGitgud.png)
+* Broken Lens (Eye of Cthulhu) ![EyeOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EyeOfCthulhuGitgud.png)
+* Insanity-B-Gone (Brain of Cthulhu) ![BrainOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/BrainOfCthulhuGitgud.png)
+* Toy Seagull (Eater of Worlds) ![EaterOfWorldsGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EaterOfWorldsGitgud.png)
+* Honey Thimble (Queen Bee) ![QueenBeeGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/QueenBeeGitgud.png)
+* Carton of Soy Milk (Skeletron) ![SkeletronGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SkeletronGitgud.png)
+* Wall of Flesh Voodoo Doll (Wall of Flesh) ![WallOfFleshGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/WallOfFleshGitgud.png)
+* Metal Dreamcatcher (The Destroyer) ![DestroyerGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/DestroyerGitgud.png)
+* Metal Contact Lens (The Twins) ![TwinsGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/TwinsGitgud.png)
+* Clock Set Ten Years Ahead (Skeletron Prime) ![SkeletronPrimeGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SkeletronPrimeGitgud.png)
+* Green Thumb (Plantera) ![GreenThumb](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GreenThumb.png)
+* Rechargeable Solar Battery (Golem) ![GolemGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/GolemGitgud.png)
+* White Hook (Duke Fishron) ![DukeFishronGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/DukeFishronGitgud.png)
+* Notice of Occupational Termination (Lunatic Cultist) ![LunaticCultistGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/LunaticCultistGitgud.png)
+* Bright Side of the Moon (Moon Lord) ![MoonLordGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/MoonLordGitgud.png)
 
 ***
