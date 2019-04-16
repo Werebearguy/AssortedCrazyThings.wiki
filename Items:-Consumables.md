@@ -11,3 +11,16 @@
 * Recipe: Crafted via Alchemy with Bottled Water x1 + Freed Dungeon Soul x3 + Bone x10
 
 ***
+
+### Enhanced Hunter Potion
+![EnhancedHunterPotion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/EnhancedHunterPotion.png)
+
+[Video of how it looks like](some link)
+* Does everything the regular Hunter Potion does
+* Highlights hostile NPCs outside of your screen via a sprite and an arrow
+* Range is the same as the [Radar](https://terraria.gamepedia.com/Radar) accessory 
+* Arrow is red when there is no direct line of sight between the NPC and the player, green otherwise
+* 5 Minute Duration
+* Recipe: Crafted via Alchemy with Hunter Potion x1 + Pixie Dust x1 + Freed Dungeon Soul x1
+
+***
