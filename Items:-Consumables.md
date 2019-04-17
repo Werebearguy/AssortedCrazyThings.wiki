@@ -27,9 +27,10 @@
 ### Jellied Ale
 ![CuteSlimeSpawnEnableFlask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/CuteSlimeSpawnEnableFlask.png)
 
-* Depending on your Config setting in the `CuteSlimesPotionOnly` field
+* Depending on your [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) setting in the `CuteSlimesPotionOnly` field:
     * `true`: Allows Cute Slimes to spawn
     * `false`: Increases spawn chance of Cute Slimes by about 250%
+* Tells you what Cute Slimes can spawn at the location of the player. Note that this doesn't represent which Cute Slimes will spawn _around_ the player, since NPCs spawn outside the screen
 * 5 Minute Duration
 * Recipe: Crafted via [Keg](https://terraria.gamepedia.com/Keg) with Ale x1 + Gel x1
 
