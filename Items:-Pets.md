@@ -95,6 +95,16 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ***
 ## Dropped By Enemies
 
+### Baby Antlion
+![MiniAntlion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniAntlion.png)
+
+* Rare drop from any Antlion enemy
+* Appearance can be changed with Costume Suitcase
+* Summoned via Antlion Egg
+![MiniAntlionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniAntlionItem.png)
+
+***
+
 ### Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
@@ -129,16 +139,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Appearance can be changed with Costume Suitcase
 * Summoned via Gilded Coffin
 ![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
-
-***
-
-### Baby Antlion
-![MiniAntlion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniAntlion.png)
-
-* Rare drop from any Antlion enemy
-* Appearance can be changed with Costume Suitcase
-* Summoned via Antlion Egg
-![MiniAntlionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniAntlionItem.png)
 
 ***
 
