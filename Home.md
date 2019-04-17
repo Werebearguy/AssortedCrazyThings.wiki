@@ -14,13 +14,9 @@ This mod also includes a plethora of items for you to use to your heart's conten
 
 You can view a text listing of all of the content in the mod on the right, organized by the type of content. You can also click <>Code up top to view our work in progress. The wiki is being worked on constantly so that it can be a useful resource for when you want to know just what you're getting in to.
 
-## Mod Authors:
-* Werebearguy
-	* contact: https://forums.terraria.org/index.php?members/harblesnargits.22048/
-* direwolf420
-	* contact: https://forums.terraria.org/index.php?members/direwolf420.123064/
-	
-* Mod Homepage on Terraria Community Forums:
-	* https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/
+## Forum and Contact:
+* [Mod Homepage on Terraria Community Forums](https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/)
+* [Werebearguy](contact: https://forums.terraria.org/index.php?members/harblesnargits.22048/)
+* [direwolf420](contact: https://forums.terraria.org/index.php?members/direwolf420.123064/)
 
 ![Image](https://i.imgur.com/TrGntzx.png)
