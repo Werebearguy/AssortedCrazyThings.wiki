@@ -64,7 +64,7 @@ variant
             * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
     * Pets
         * [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#cute-slime) roster has been increased
-            * Corrupt, Crimson, Dungeon, Ice, Illuminant, Jungle, Lava, Sand and Toxic
+            * Corrupt, Crimson, Dungeon, Ice, Illuminant, Jungle, Lava, Princess, Sand and Toxic
             * Spawn conditions can be found [here](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes)
         * [Ocean Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
