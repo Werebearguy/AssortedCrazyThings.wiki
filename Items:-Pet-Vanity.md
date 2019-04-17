@@ -6,79 +6,79 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 
 Note: As of update v1.3, your previous costume is now reset when you first start the game. This is due to the new system we have in place for storing and selecting the accessories. Any old items still present from the old system can be crafted into their proper current version.
 
-* How to use:
-	* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
-	* Have a Bottled Cute Slime equipped in your pet slot and visible (make sure the eye icon is lit up)
-	* Cute Slimes have four available slots; Head, Chest, Hand, and Accessory
-		* Only one item per slot can be equipped
-	* Item has one of two left click functions:
-		* If the item has multiple colors to choose from, it will open a UI
-			* Mouse over the color you wish to use for the item
-			* Let go of the Left Mouse Button while hovering over or close to the color you want to apply
-			* If the item is already applied to the pet, hover over the center icon and let go to remove it
-		* If the item doesn't have multiple colors, left clicking will toggle the item on/off
-	* Hold right click to remove all items after a short delay
-	* Hold right click to return the previous costume part(s)
-	* Mouse over the Bottled Cute Slime item in your pet slot to check what items are equipped in each slot
+### How to use:
+* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
+* Have a Bottled Cute Slime equipped in your pet slot and visible (make sure the eye icon is lit up)
+* Cute Slimes have four available slots; Head, Chest, Hand, and Accessory
+	* Only one item per slot can be equipped
+* Item has one of two left click functions:
+	* If the item has multiple colors to choose from, it will open a UI
+		* Mouse over the color you wish to use for the item
+		* Let go of the Left Mouse Button while hovering over or close to the color you want to apply
+		* If the item is already applied to the pet, hover over the center icon and let go to remove it
+	* If the item doesn't have multiple colors, left clicking will toggle the item on/off
+* Hold right click to remove all items after a short delay
+* Hold right click to return the previous costume part(s)
+* Mouse over the Bottled Cute Slime item in your pet slot to check what items are equipped in each slot
 
-* Available Items:
-	* Cute Bowtie, chest slot
+### Available Items:
+* Cute Bowtie, chest slot
 ![PetAccessoryBowtie](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBowtie.png)
-		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
-	* Cute Crown, head slot
+	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+* Cute Crown, head slot
 ![PetAccessoryCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryCrown.png)
-		* Comes in Gold, Platinum
-	* Cute Hair Bow, head slot
+	* Comes in Gold, Platinum
+* Cute Hair Bow, head slot
 ![PetAccessoryHairBow](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryHairBow.png)
-		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
-	* Cute Head Slime, head slot
+	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+* Cute Head Slime, head slot
 ![PetAccessorySlimeHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySlimeHead.png)
-		* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
-	* Cute Kitchen Knife, hand slot
+	* Comes in Red, Yellow, Green, Blue, Purple, Pink, Pinky, Black
+* Cute Kitchen Knife, hand slot
 ![PetAccessoryKitchenKnife](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryKitchenKnife.png)
-		* Your Cute Slime can't hurt itself with this knife, don't worry
-		* Comes in Iron and Gold variants
-	* Cute Knight's Breastplate, body slot
+	* Your Cute Slime can't hurt itself with this knife, don't worry
+	* Comes in Iron and Gold variants
+* Cute Knight's Breastplate, body slot
 ![PetAccessoryToyBreastplate](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyBreastplate.png)
-		* It's not very effective
-		* Comes in Iron and Gold variants
-	* Cute Knight's Helmet, head slot
+	* It's not very effective
+	* Comes in Iron and Gold variants
+* Cute Knight's Helmet, head slot
 ![PetAccessoryMetalHelmet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMetalHelmet.png)
-		* It's not very effective
-		* Comes in Iron and Gold variants
-	* Cute Knight's Shield, accessory slot
+	* It's not very effective
+	* Comes in Iron and Gold variants
+* Cute Knight's Shield, accessory slot
 ![PetAccessoryToyShield](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyShield.png)
-		* Doubles as a dinner plate
-		* Comes in Iron and Gold variants
-	* Cute Knight's Sword, hand slot
+	* Doubles as a dinner plate
+	* Comes in Iron and Gold variants
+* Cute Knight's Sword, hand slot
 ![PetAccessoryToySword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySword.png)
-		* Don't worry, it's a stuffed toy
-		* Comes in Iron and Gold variants
-	* Cute Paladin's Mace, hand slot
+	* Don't worry, it's a stuffed toy
+	* Comes in Iron and Gold variants
+* Cute Paladin's Mace, hand slot
 ![PetAccessoryToyMace](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToyMace.png)
-		* Don't worry, it's a stuffed toy
-		* Comes in Iron and Gold variants
-	* Cute Spartan's Spear, hand slot
+	* Don't worry, it's a stuffed toy
+	* Comes in Iron and Gold variants
+* Cute Spartan's Spear, hand slot
 ![PetAccessoryToySpear](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryToySpear.png)
-		* Don't worry, it's a stuffed toy
-		* Comes in Iron and Gold variants
-	* Cute Swallowed Key, accessory slot
+	* Don't worry, it's a stuffed toy
+	* Comes in Iron and Gold variants
+* Cute Swallowed Key, accessory slot
 ![PetAccessorySwallowedKey](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessorySwallowedKey.png)
-		* ...
-		* Cannot be crafted from Knitting Set. Instead, it drops regularly from Cute Dungeon Slime
-		* Can be crafted into a Golden Key by Hand
-	* Cute Mittens, accessory slot
+	* ...
+	* Cannot be crafted from Knitting Set. Instead, it drops regularly from Cute Dungeon Slime
+	* Can be crafted into a Golden Key by Hand
+* Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
-		* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
-	* Cute Santa Hat, head slot
+	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
+* Cute Santa Hat, head slot
 ![PetAccessoryXmasHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryXmasHat.png)
-		* Comes in Red, Green
-	* Cute Staff, hand slot
+	* Comes in Red, Green
+* Cute Staff, hand slot
 ![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
-		* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
-	* Cute Wizard Hat, head slot
+	* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
+* Cute Wizard Hat, head slot
 ![PetAccessoryWizardHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryWizardHat.png)
-		* +0 Magic, +10 Cute
+	* +0 Magic, +10 Cute
 		
 ## Alternate Sprites
 
