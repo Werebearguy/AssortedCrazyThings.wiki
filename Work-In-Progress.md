@@ -69,8 +69,8 @@ variant
         * [Ocean Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
         * Several vanilla enemies can now drop new pets
-            * [All vanilla bosses](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#dropped-by-bosses) besides Eater of Worlds, The Destroyer, and DD2 Event ones
-            * Baby Antlion
+            * [All vanilla bosses](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#dropped-by-bosses) except Eater of Worlds, The Destroyer, and DD2 Event ones
+            * [Baby Antlion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#baby-antlion)
         * Several new pets can now be crafted 
             * [Drumstick Elemental](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#drumstick-elemental)
             * [Possessed Goldfish](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#possessed-goldfish)
