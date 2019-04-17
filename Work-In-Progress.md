@@ -28,7 +28,7 @@ Current Status: Cleaning up, preparing wiki
     * Fixed Costume Suitcase bug when both left and right-clicking
     * Added gore to enemies that didn't have any
     * Harvester Wings now match the color of the Soul Savior armor set
-    * Pet Fishron now matches the appearance selected by its owner in Multiplayer
+    * Mini Fishron now matches the appearance selected by its owner in Multiplayer
 
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
