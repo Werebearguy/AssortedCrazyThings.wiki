@@ -390,7 +390,7 @@
 ### Walking Chest
 ![WalkingChest](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingChest.png)
 
-* Cavern-dwelling crabs that use a Chest as natural camouflage
+* Cavern-dwelling crab that uses a Chest as natural camouflage
 * Drops Chest
 * Does not harm the player
 
@@ -399,7 +399,7 @@
 ### Horned Slime
 ![HornedSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/HornedSlime.png)
 
-* A pink slime that lacks lava resistance
+* A pink slime with lava resistance
 * Can be captured with a Bug Net
 
 ***
