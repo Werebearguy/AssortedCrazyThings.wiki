@@ -5,8 +5,6 @@ Current Status: Cleaning up, preparing wiki
 
 ## To-Do List: Both
 * Contemplate existence
-* Add new and changed content to wiki
-* Tweak harvester, config, pet vanity, etc pages 
 
 ## To-Do List: direwolf420
 
@@ -18,7 +16,7 @@ Current Status: Cleaning up, preparing wiki
 * FIXES
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
-    * Pets added by this mod no longer lag behind when the player's position drastically changes
+    * Pets added by this mod no longer lag behind when the player's position drastically changes (e.g. teleporting)
     * Minions summoned by the Slime Handler Knapsack will benefit from damage or knockback boosts now
     * Minions summoned by the Slime Handler Knapsack won't get stuck if summoned standing next to a wall
     * Fixed pvp bug with empowerment flask
@@ -51,52 +49,46 @@ variant
 
 * ADDITIONS
     * Accessories
-        * Added consolation prizes
+        * Added [consolation prizes](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation)
             * Awarded after losing to a vanilla boss 5 times in a row
             * 15% reduced damage taken from the boss
             * Immunity to its debuffs while the boss is alive
             * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
             * (See [Items: Accessories](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation) for more information)
+        * Added [Crazy Bundle of Assorted Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#crazy-bundle-of-assorted-balloons)
     * Pet Vanity
-        * Added Knitting Set, a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
-        * New Cute Slime vanity items have been added
+        * Added [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
+        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
             * Cute Knight's Breastplate
             * Cute Swallowed Key
             * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
     * Pets
-        * Cute Slime roster has been increased
-            * (maybe include their spawn conditions in the pet/npc page instead)
-            * Corrupt = Hostile, spawns in hardmode Corruption or during a Blood Moon in Crimson worlds
-            * Crimson = Hostile, spawns in hardmode Crimson or during a Blood Moon in Corruption worlds
-            * Dungeon = Hostile, spawns in the Dungeon, can drop Cute Swallowed Key
-            * Jungle = Hostile, spawns in the Jungle
-            * Ice = Friendly, spawns in the Tundra
-            * Sand = Hostile, spawns in the Desert
-            * Toxic = Hostile, spawns underground in hardmode
-            * Princess = Doesn't appear in the world, has to be crafted
-        * Ocean Slime now spawns in four variants; Blue, Shark, Squid, and Jellyfish
+        * [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#cute-slime) roster has been increased
+            * Corrupt, Crimson, Dungeon, Ice, Illuminant, Jungle, Lava, Sand and Toxic
+            * Spawn conditions can be found [here](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes)
+        * [Ocean Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
         * Several vanilla enemies can now drop new pets
-            * All the boss pets go here
-            * Mini Antlion
+            * [All vanilla bosses](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#dropped-by-bosses) besides Eater of Worlds, The Destroyer, and DD2 Event ones
+            * Baby Antlion
         * Several new pets can now be crafted 
-            * Drumstick Elemental
-            * Possessed Goldfish
+            * [Drumstick Elemental](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#drumstick-elemental)
+            * [Possessed Goldfish](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#possessed-goldfish)
     * Consumables
-        * Added Enhanced Hunter Potion
+        * Added [Enhanced Hunter Potion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#enhanced-hunter-potion)
             * Does everything the regular Hunter Potion does, but better
-            * Shows enemies outside of your screen via an indicator, its color changes depending on if you have direct line of sight to them or not 
-        * Added Jellied Ale
+            * Shows enemies outside of your screen via an indicator
+        * Added [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
             * Increases the spawn rate of Cute Slimes
             * (See [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes) for more information)
     * Weapons
-        * Slime Handler Knapsack got an upgrade
+        * [Slime Handler Knapsack](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#slime-handlers-knapsack) got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
 Regular, Assorted, and Spiked Slimes
             * Assorted Slimes are an assortment of this mods' slimes, including Joyous Slime, Meatball and new ones
             * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
-        * Added Plague of Toads
-            * Similar to Crimson Staff or Nimbus Rod
+        * Added [Plague of Toads](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#plague-of-toads)
+            * Similar to Crimson or Nimbus Rod
             * Much weaker but can be obtained early
 
 * REMOVALS
