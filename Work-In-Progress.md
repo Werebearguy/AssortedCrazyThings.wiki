@@ -112,6 +112,9 @@ Regular, Assorted, and Spiked Slimes
 ### TODO for next update
 
 ## Both
+* Pet renaming
+* Wyvern campfire
+* Fill bombs
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
