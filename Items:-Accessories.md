@@ -11,7 +11,7 @@
 ### Sigil of Emergency
 ![SigilOfEmergency](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfEmergency.png)
 * Summons a temporary minion to help you upon reaching critical health
-	* Minion is twice as strong as the minion spawned by the Everglow Lantern weapon
+	* Minion is twice as strong as the minion spawned by the [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) weapon
 	* This accessory can only create one temporary minion at a time
 	* Temporary minion despawns after ten seconds of taking no damage
 * Increases your max number of minions
@@ -22,7 +22,7 @@
 
 ### Sigil of Pain Suppression
 ![SigilOfPainSuppression](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfPainSuppression.png)
-* Drastically increases your defense when you are about to die
+* Saves you when you are about to die
 	* Provides "Rapid Healing" buff, drastically increasing life regeneration for 10 seconds
 	* Your defense is greatly improved for 10 seconds
 * Has a ten minute cooldown
