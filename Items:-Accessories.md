@@ -203,10 +203,8 @@
 	* Jump height is equal to Shiny Red Balloon
 * Spawns a Bee when hurt
 * Increased enemy spawn rate, reduced enemy spawn rate, and increases jump height
-	* Jump height is equal to Shiny Red Balloon
 	* Both spawn rates cancel each other out by design
 * Increased mana regeneration and jump height 
-	* Jump height is equal to Shiny Red Balloon
 	* Effect does not stack with Star in a Bottle
 * Glows in the dark
 * Recipe: Crafted at a Tinkerer's Workbench with [Massive Bundle of Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#massive-bundle-of-balloons) x1 + [Bipolar Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#bipolar-candle-in-a-balloon) x1 + [Star Wisp Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#star-wisp-balloon) x1 + [Cobballoon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#cobballoon) x1 + [Retinazer Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#retinazer-eye-lloon) x1 + [Spazmatism Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#spazmatism-eye-lloon) x1 + Bundled Party Balloons x1 + Balloon Animal x1
