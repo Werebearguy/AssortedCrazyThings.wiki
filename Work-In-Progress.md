@@ -59,6 +59,7 @@ variant
     * Pet Vanity
         * Added [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
         * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
+            * Cute Bunny Ears
             * Cute Knight's Breastplate
             * Cute Swallowed Key
             * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
@@ -108,6 +109,7 @@ Regular, Assorted, and Spiked Slimes
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
         * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
     * Hovering over Chunky's/Meatball's Eye tells you to catch it with a net
+    * Added compatibility with Terraria Overhaul Mod to have the Extendo-Net appear on the Quick Use selection
 
 ### TODO for next update
 
