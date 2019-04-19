@@ -15,7 +15,7 @@
 ### Enhanced Hunter Potion
 ![EnhancedHunterPotion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/EnhancedHunterPotion.png)
 
-[Video of how it looks like](some link)
+[Video of how it looks like](https://gfycat.com/DaringBoldIrishsetter)
 * Does everything the regular Hunter Potion does
 * Highlights hostile NPCs outside of your screen via a sprite and an arrow
 * Range is the same as the [Radar](https://terraria.gamepedia.com/Radar) accessory 
