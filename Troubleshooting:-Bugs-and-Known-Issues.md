@@ -3,7 +3,8 @@
 	* Fix: break any blocks or platforms under it to make it fall
 
 ## Compatibility
-* Nothing yet
+* Overhaul + Fargos: Items won't stack up to fargos increased limit
+    * Fix: use MaxStackPlus instead
 
 ## Issues
 * Loose Dungeon Soul stored in chests prior to defeating a Soul Harvester do not upgrade
