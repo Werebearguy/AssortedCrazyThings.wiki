@@ -3,19 +3,9 @@ This is basically where we will say what we're working on.
 
 Current Status: Cleaning up, preparing wiki
 
+
+
 ## To-Do List: Both
-* Contemplate existence
-
-## To-Do List: direwolf420
-
-## To-Do List: Werebearguy
-
-## Premature Changelog
-Nothing Yet!
-
-### TODO for next update
-
-## Both
 * Pet renaming
 * Wyvern campfire
 * Fill bombs
@@ -27,5 +17,9 @@ Nothing Yet!
 * Remove legacy appearance Cute Slime files
 
 ## To-Do List: Werebearguy
+* Create alt sprite for bunny ears for Toxic Slime
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
+
+## Premature Changelog
+Nothing Yet!
