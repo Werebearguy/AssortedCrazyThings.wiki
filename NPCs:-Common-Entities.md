@@ -486,11 +486,11 @@
         * In the Underworld. Doesn't spawn in or around towns
         * Hostile
     * Sand:
-        * In the Surface Desert. Doesn't spawn in or around towns
+        * In the Surface Desert. Doesn't spawn in or around towns and near evil biomes
         * Hostile
     * Toxic:
         * In Hardmode in the Underground (between Surface and Caverns). Doesn't spawn in or around towns and near evil biomes
         * Hostile
     * Christmas:
-        * During the holiday season, during the day. Doesn't spawn in or around towns and near evil biomes
+        * During the holiday season, during the day on the Surface. Doesn't spawn in or around towns and near evil biomes
         * Friendly
