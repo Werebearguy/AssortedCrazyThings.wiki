@@ -462,7 +462,7 @@
 * Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
-        * During the day. Doesn't spawn in or around towns and near evil biomes
+        * During the day on the Surface. Doesn't spawn in or around towns and near evil biomes
         * Friendly
     * Corrupt:
         * In Hardmode in the Surface Corruption. During blood moon, in the Surface Crimson
