@@ -15,6 +15,7 @@ Current Status: Cleaning up, preparing wiki
 * Eventually figure out how to make worm AI pets
 * Remove redundant Pet Vanity files
 * Remove legacy appearance Cute Slime files
+* Nerf ever*** candles
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content
