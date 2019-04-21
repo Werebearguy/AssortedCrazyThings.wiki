@@ -24,4 +24,25 @@ Current Status: Cleaning up, preparing wiki
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
 
 ## Premature Changelog
-Nothing Yet!
+
+* MODIFICATIONS:
+    * Modified the sprites for the following Items;
+        * Breath of Spazmatism
+        * Extend-o-Net
+        * Golden Extend-o-Net
+        * Origami Manual
+        * Sight of Retinazer
+        * Sigil of Last Stand
+        * Soul Harvester Wings
+        * Tome of Shadowflame Skull
+    * Modified the sprites for the following NPCs;
+        * Blood Shark
+        * Chunky's Eye
+        * Juggerllusc
+        * Meatball's Eye
+        * Whale Shark
+    * Modified the sprites for the following Pets;
+        * Chunky and Meatball
+        * Docile Demon Eye
+        * Observing Eye
+        * Tiny Twins
