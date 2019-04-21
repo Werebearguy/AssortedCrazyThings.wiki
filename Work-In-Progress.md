@@ -17,7 +17,8 @@ Current Status: Cleaning up, preparing wiki
 * Remove legacy appearance Cute Slime files
 
 ## To-Do List: Werebearguy
-* Create alt sprite for bunny ears for Toxic Slime
+* Update oldest sprites to look more fitting with newer content
+* Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
 
