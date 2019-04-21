@@ -25,9 +25,9 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 * Cute Bowtie, chest slot
 ![PetAccessoryBowtie](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBowtie.png)
 	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
-* Cute Bunny Ears
-    * head slot
+* Cute Bunny Ears, head slot
 ![PetAccessoryBunnyEars](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBunnyEars.png)
+    * Easter update special
 * Cute Crown, head slot
 ![PetAccessoryCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryCrown.png)
 	* Comes in Gold, Platinum
