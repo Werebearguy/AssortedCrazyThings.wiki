@@ -22,11 +22,12 @@ Current Status: Cleaning up, preparing wiki
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
+* Please use ":" instead of ";" :^)
 
 ## Premature Changelog
 
-* MODIFICATIONS:
-    * Modified the sprites for the following Items;
+* CHANGES:
+    * Modified the sprites for the following Items:
         * Breath of Spazmatism
         * Extend-o-Net
         * Golden Extend-o-Net
@@ -35,13 +36,13 @@ Current Status: Cleaning up, preparing wiki
         * Sigil of Last Stand
         * Soul Harvester Wings
         * Tome of Shadowflame Skull
-    * Modified the sprites for the following NPCs;
+    * Modified the sprites for the following NPCs:
         * Blood Shark
         * Chunky's Eye
         * Juggerllusc
         * Meatball's Eye
         * Whale Shark
-    * Modified the sprites for the following Pets;
+    * Modified the sprites for the following Pets:
         * Chunky and Meatball
         * Docile Demon Eye
         * Observing Eye
