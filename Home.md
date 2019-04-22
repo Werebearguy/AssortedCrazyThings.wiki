@@ -4,6 +4,8 @@
 
 As the namesake implies, this mod adds an assortment of things that spice up the game!
 
+**NOTE: Some sprites on the wiki do not match the current release. Please be patient!**
+
 Many of the enemies are simply flavor additions to the vanilla experience, including recolors of the vanilla Demon Eye NPCs so that each shape and form has a green and purple variant. However, this mod also includes fierce new monsters such as the Spawn of Ocram, cute new enemies such as the Cute Slimes, and a great deal of interesting creatures that strive to fit in the vanilla game experience. Not every enemy is simply a vanilla recolor though; some enemies have custom code which gives them unique traits, such as Demon Eyes that shoot lasers, stone soldiers and walking tombstones that drop items based on their appearance, and mini bosses with custom attacks and patterns!
 
 This mod also includes a plethora of items for you to use to your heart's content. Items included in this mod range from simple vanity, such as pets and balloons, to incredibly useful items that provide benefits under certain circumstances early on. Accessories that allow for increased or reduced enemy spawns, pets that can be dressed up, and more can be found in Assorted Crazy Things. There's a lot of toys to play with that won't ruin your vanilla experience, but may come in handy with modded runs.
