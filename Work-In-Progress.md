@@ -12,6 +12,7 @@ Current Status: Taking a break
 * Remove redundant Pet Vanity files
 * Remove legacy appearance Cute Slime files
 * Nerf ever*** candles
+* Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content
