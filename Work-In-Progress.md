@@ -1,18 +1,14 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Cleaning up, preparing wiki
-
-
+Current Status: Taking a break
 
 ## To-Do List: Both
-* Pet renaming
 * Wyvern campfire
-* Fill bombs
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
-* Eventually figure out how to make worm AI pets
+* Code for Eater of Worlds Pet, The Destroyer Pet
 * Remove redundant Pet Vanity files
 * Remove legacy appearance Cute Slime files
 * Nerf ever*** candles
