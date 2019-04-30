@@ -12,6 +12,7 @@ Current Status: Taking a break
 * Remove redundant Pet Vanity files
 * Remove legacy appearance Cute Slime files
 * Nerf ever*** candles
+* Animated tome pet
 * Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
@@ -32,7 +33,7 @@ Current Status: Taking a break
         * Sight of Retinazer
         * Sigil of Last Stand
         * Soul Harvester Wings
-        * Tome of Shadowflame Skull
+        * Tome of Shadowflame Skulls
     * Modified the sprites for the following NPCs:
         * Blood Shark
         * Chunky's Eye
