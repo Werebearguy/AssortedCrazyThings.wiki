@@ -96,7 +96,7 @@ Regular, Assorted, and Spiked Slimes
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
         * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
     * Hovering over Chunky's/Meatball's Eye tells you to catch it with a net
-    * Added compatibility with Terraria Overhaul Mod to have the Extendo-Net appear on the Quick Use selection
+    * Added compatibility with Terraria Overhaul Mod to have the [Extendo-Net](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Tools#extendo-net) appear on the Quick Use selection
 
 -------------
 Mar 08, 2019 (1.2.3.0)
