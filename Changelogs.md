@@ -42,7 +42,6 @@ variant
             * 15% reduced damage taken from the boss
             * Immunity to its debuffs while the boss is alive
             * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
-            * (See [Items: Accessories](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation) for more information)
         * Added [Crazy Bundle of Assorted Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#crazy-bundle-of-assorted-balloons)
     * Pet Vanity
         * Added [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
