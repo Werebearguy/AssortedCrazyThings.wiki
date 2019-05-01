@@ -394,7 +394,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![DrumstickElemental](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DrumstickElemental.png)
 
 * Crafted at a Cooking Pot with Duck or Mallard Duck x1
-* Summoned via Docile Demon Eye
+* Summoned via Magical Drumstick
 ![DrumstickElementalItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DrumstickElementalItem.png)
 
 ***
