@@ -1,6 +1,8 @@
 ------------
 Apr 19, 2019 (1.3.0) (latest version)
 ------------
+Huge update dedicated to pets, and a whole bunch of bugfixes
+
 * FIXES
     * Toxikarp now properly spawns only in hardmode
     * Ever*** Candles don't spam as much dust anymore when used with boomerangs or other mods' damage classes
