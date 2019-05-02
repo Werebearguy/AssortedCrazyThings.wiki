@@ -24,6 +24,7 @@ Current Status: Taking a break
 
 ## Premature Changelog
 
+* FIXES:
 * CHANGES:
     * Modified the sprites for the following Items:
         * Breath of Spazmatism
@@ -45,3 +46,7 @@ Current Status: Taking a break
         * Docile Demon Eye
         * Observing Eye
         * Tiny Twins
+* ADDITIONS:
+* REMOVALS:
+    * Removed deprecated Pet Vanity items that only vary in color
+    * Removed summoning items of legacy appearance Cute Slimes  
