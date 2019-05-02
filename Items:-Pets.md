@@ -309,8 +309,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Abeemination
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Abeemination.png)
 
-* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 * Summoned via Abeemination
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
 
@@ -364,8 +364,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Cursed Skull
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CursedSkull.png)
 
-* Crafted at a Demon Altar with Bone x10
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Bone x10
 * Summoned via Inert Skull
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkull.png)
 
@@ -383,8 +383,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Docile Demon Eye
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DocileDemonEye.png)
 
-* Crafted at a Demon Altar with Black Lens x1 + Lens x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Black Lens x1 + Lens x1
 * Summoned via Docile Demon Eye
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEye.png)
 
@@ -411,8 +411,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LifelikeMechanicalFrog.png)
 
-* Crafted at any Anvil with Frog x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at any Anvil with Frog x1
 * Summoned via Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrog.png)
 
@@ -421,8 +421,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Pigronata.png)
 
-* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 * Summoned via Pigronata
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
@@ -431,8 +431,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Possessed Goldfish
 ![PetGoldfish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetGoldfish.png)
 
-* Crafted at a Demon Altar with Fish Statue x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Fish Statue x1
 * Summoned via Possessed Fish Idol
 ![PetGoldfishItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGoldfishItem.png)
 
@@ -450,8 +450,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Vampire Bat
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/VampireBat.png)
 
-* Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Summoned via Fixed Bat Wing 
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBat.png)
 
@@ -460,8 +460,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Wyverntail
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-* Crafted at a Workbench with Wyverntail x1
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Workbench with Wyverntail x1
 * Summoned via Wyverntail 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvern.png)
 
@@ -481,8 +481,8 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Healing Drone
 ![HealingDroneItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HealingDroneItem.png)
 
-* Crafted at any Hardmode Anvil with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
 * Heals the player for 0.75 HP/s when their health falls below 50%
+* Crafted at any Hardmode Anvil with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
 * Summoned via Healing Drone
 ![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
 
@@ -491,11 +491,11 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Personal Moon
 ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
-* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
 * Provides a modest amount of light
 * Appearance matches your current world's moon phases
 * Cannot be dyed
 * Appearance can be changed with Costume Suitcase
+* Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
 * Summoned via Bottled Moon
 ![MoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MoonPetItem.png)
 
@@ -504,10 +504,10 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Personal Sun
 ![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png)
 
-* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
 * Provides a hefty amount of light
 * Appearance changes during a Solar Eclipse, or if you wear Sunglasses
 * Cannot be dyed
+* Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
 * Summoned via Bottled Sun
 ![SunPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunPetItem.png)
 
@@ -516,12 +516,12 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Personal Sun and Moon
 ![SunPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SunPet.png) ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
-* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
 * Provides some light behind you and a hefty amount of light in front of you
 * Both the Sun and Moon light pets are visible at the same time
 * Both the Sun and Moon change appearance according to your world's current sun and moon
 * Cannot be dyed
 * Appearance (Moon only) can be changed with Costume Suitcase
+* Crafted at a Crystal Ball with Bottled Moon x1 + Bottled Sun x1
 * Summoned via Bottled Sun and Moon
 ![SunMoonPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SunMoonPetItem.png)
 
