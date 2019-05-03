@@ -16,10 +16,10 @@ Current Status: Taking a break
 * Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
-* Update oldest sprites to look more fitting with newer content
+* Update oldest sprites to look more fitting with newer content, to the wiki aswell
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime
-* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer
+* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Please use ":" instead of ";" :^)
 
 ## Premature Changelog
