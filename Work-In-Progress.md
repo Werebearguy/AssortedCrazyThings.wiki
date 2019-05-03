@@ -9,9 +9,6 @@ Current Status: Taking a break
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
-* Code for Eater of Worlds Pet, The Destroyer Pet
-* Remove redundant Pet Vanity files
-* Remove legacy appearance Cute Slime files
 * Nerf ever*** candles
 * Animated tome pet
 * Change sand cute slime spawn to all deserts, not just regular one
@@ -49,6 +46,10 @@ Current Status: Taking a break
         * Tiny Twins
     * Cute Gastropod now hostile instead of friendly
 * ADDITIONS:
+    * Pets
+        * Several vanilla enemies can now drop new pets
+            * Tiny Eater of Worlds
+            * Tiny Destroyer
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
