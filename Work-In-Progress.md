@@ -46,7 +46,10 @@ Current Status: Taking a break
         * Docile Demon Eye
         * Observing Eye
         * Tiny Twins
+    * Cute Gastropod now hostile instead of friendly
 * ADDITIONS:
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
+*MISC:
+    * Cute Slimes now show up as "rare creatures"
