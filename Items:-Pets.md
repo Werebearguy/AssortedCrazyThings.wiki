@@ -206,6 +206,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 * Rare drop from Plantera
 * Latches onto enemies in close proximity
+* Cannot be dyed
 * Summoned via Potted Plantera Seed
 ![PetPlanteraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetPlanteraItem.png)
 
