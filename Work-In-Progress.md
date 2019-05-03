@@ -51,5 +51,5 @@ Current Status: Taking a break
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
-*MISC:
+* MISC:
     * Cute Slimes now show up as "rare creatures"
