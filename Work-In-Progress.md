@@ -5,6 +5,7 @@ Current Status: Taking a break
 
 ## To-Do List: Both
 * Wyvern campfire
+* Test worm pets in MP
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
