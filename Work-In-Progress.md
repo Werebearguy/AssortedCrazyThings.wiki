@@ -1,16 +1,14 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Taking a break
+Current Status: Adding new content
 
 ## To-Do List: Both
 * Wyvern campfire
-* Test worm pets in MP
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Nerf ever*** candles
-* Animated tome pet
 * Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
@@ -18,6 +16,7 @@ Current Status: Taking a break
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
+* Create sprites for Animated Tome pet (item, buff)
 * Please use ":" instead of ";" :^)
 
 ## Premature Changelog
@@ -50,6 +49,8 @@ Current Status: Taking a break
         * Several vanilla enemies can now drop new pets
             * Tiny Eater of Worlds
             * Tiny Destroyer
+        * Several modded enemies can now be captured as pets 
+            * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
