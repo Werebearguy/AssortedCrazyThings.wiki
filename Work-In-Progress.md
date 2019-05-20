@@ -4,6 +4,7 @@ This is basically where we will say what we're working on.
 Current Status: Adding new content
 
 ## To-Do List: Both
+* Recipe for wyvern campfire
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
