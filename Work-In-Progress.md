@@ -4,7 +4,6 @@ This is basically where we will say what we're working on.
 Current Status: Adding new content
 
 ## To-Do List: Both
-* Wyvern campfire
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
@@ -17,6 +16,7 @@ Current Status: Adding new content
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Create sprites for Animated Tome pet (item, buff)
+* Create sprites for Wyvern Campfire (item, buff, tile _Highlight)
 * Please use ":" instead of ";" :^)
 
 ## Premature Changelog
@@ -51,6 +51,9 @@ Current Status: Adding new content
             * Tiny Destroyer
         * Several modded enemies can now be captured as pets 
             * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
+    * Tiles
+        * Added Wyvern Campfire
+            * Keeps wyverns away and negates knockback from harpy feathers
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
