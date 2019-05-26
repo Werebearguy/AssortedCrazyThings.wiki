@@ -7,14 +7,13 @@ Current Status: Adding new content
 * Recipe for wyvern campfire
 
 ## To-Do List: direwolf420
-- [ ] Water candle recipe change (the dungeon soul one) (low priority)
-- [ ] Nerf ever*** candles
-- [ ] Change sand cute slime spawn to all deserts, not just regular one
-- [ ] Move healing drone to a minion, make a "NO" dummy projectile, make recipe for the controller
-- [ ] Tweak healing drone behavior
-- [ ] Make drones unlockable 
-- [x] Make drones in general
-- [ ] Make shield drone
+* Water candle recipe change (the dungeon soul one) (low priority)
+* Nerf ever*** candles
+* Change sand cute slime spawn to all deserts, not just regular one
+* Make recipe for the controller
+* Make drones unlockable 
+* Make drones in general
+* Make shield drone
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell
@@ -24,6 +23,7 @@ Current Status: Adding new content
 * Create sprites for Animated Tome pet (item, buff)
 * Create sprites for Wyvern Campfire (item, buff, tile _Highlight)
 * Create sprites for Drone Controller (item, buff), and the rocket drone (projectile)
+* Change the "obsolete" texture for the healing drone in the Pets/ Folder
 * Please use ":" instead of ";" :^)
 
 ## Premature Changelog
