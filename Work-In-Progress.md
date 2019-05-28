@@ -5,14 +5,13 @@ Current Status: Adding new content
 
 ## To-Do List: Both
 * Recipe for wyvern campfire
+* Test wyvern campfire in MP
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority)
 * Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
-* Make recipe for the controller
-* Make drones unlockable 
-* Make drones in general
+* Make drones unlockable
 * Make shield drone
 
 ## To-Do List: Werebearguy
