@@ -10,8 +10,7 @@ Current Status: Adding new content
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
-* Make shield drone
-* Make wyvern campfire just prevent wyverns from spawning
+* test shield drone in mp
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell
@@ -20,9 +19,9 @@ Current Status: Adding new content
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Create sprites for Animated Tome pet (item, buff)
 * Create sprites for Wyvern Campfire (item, buff, tile _Highlight)
-* Create sprites for Drone Controller (item, buff), and the rocket drone (projectile)
+* Create sprites for Drone Controller (item, buff), and other drones (projectile)
 * Change the "obsolete" texture for the healing drone in the Pets/ Folder
-* Please use ":" instead of ";" :^)
+* Please use ":" instead of ";"
 
 ## Premature Changelog
 
