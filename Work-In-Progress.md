@@ -56,6 +56,8 @@ Current Status: Adding new content
         * Several modded enemies can now be captured as pets 
             * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
     * Tiles
+        * Added Cute Slime Statue
+            * Spawns all the forest biome cute slimes, not catchable
         * Added Wyvern Campfire
             * Keeps wyverns away and negates knockback from harpy feathers
 * REMOVALS:
