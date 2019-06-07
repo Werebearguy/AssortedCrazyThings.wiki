@@ -9,16 +9,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Cute Slime
-![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
-
-* Summoned via Bottled Cute `Color` Slime
-* Bottled Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
-
-![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
-
-***
-
 ### Cute Gastropod
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteGastropod.png)
 
@@ -108,7 +98,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
-* Rare drop from Spawn of Ocram
+* Rare drop from [Spawn of Ocram](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#spawn-of-ocram)
 * Summoned via Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcram.png)
 
@@ -145,7 +135,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Mini Megalodon
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniMegalodon.png)
 
-* Guaranteed drop from Little Megalodon
+* Guaranteed drop from [Little Megalodon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#little-megalodon)
 * Summoned via Small Megalodon Tooth
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodon.png)
 
@@ -163,7 +153,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Small Megalodon
 ![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SmallMegalodon.png)
 
-* Guaranteed drop from Megalodon
+* Guaranteed drop from [Megalodon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#megalodon)
 * Summoned via Large Megalodon Tooth
 ![SmallMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SmallMegalodon.png)
 
@@ -536,3 +526,14 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Crafted at a Demon Altar with Demon Heart x1
 * Summoned via Demon Heart 
 ![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeart.png)
+
+***
+
+## Cute Slimes
+![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
+
+* [Captured with a Bug Net](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes)
+* Summoned via Bottled Cute `Color` Slime
+* Bottled Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
+
+![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
