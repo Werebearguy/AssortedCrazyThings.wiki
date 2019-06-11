@@ -3,7 +3,6 @@
 ![Foldfishhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/FoldfishBoss_Head_Boss.png)
 
 * Joke boss that originated over a typo of goldfish
-* Summoned by using an Origami Manual, a drop from Animated Tome in the Dungeon
 * Similar mechanics to the King Slime encounter in Vanilla Terraria, but without helpful spawns
 * Foldfish loot table:
     * 25% chance to drop [Origami Crane](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#origami-crane)
