@@ -5,12 +5,14 @@
 * Joke boss that originated over a typo of goldfish
 * Summoned by using an Origami Manual, a drop from Animated Tome in the Dungeon
 * Similar mechanics to the King Slime encounter in Vanilla Terraria, but without helpful spawns
-* Can drop a vanity hat and a pet
+* Foldfish loot table:
+    * 25% chance to drop [Origami Crane](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#origami-crane)
+    * 100% chance to drop [Origami Hat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#origami-hat)
 * Summoned via Origami Manual
 ![Origami Manual](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/OrigamiManual.png)
     * "This book can be folded a thousand times..."
         * Summons the Foldfish
-        * Source: Rare drop from Animated Tome
+        * Source: Rare drop from [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
 
 ## Soul Harvester
 
@@ -27,7 +29,12 @@
 * Further consumption will result in it becoming a dangerous flying beast
 * Soul Harvester attacks by flying above the player and kicking with extending talons
 * Defeating the Soul Harvester transforms all Loose Dungeon Souls into Freed Dungeon Souls
-* Soul Harvester can drop a vanity mask, three accessories, and a unique type of leather
+* Soul Harvester loot table:
+    * 10% chance to drop [Soul Harvester Mask](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#soul-harvester-mask)
+    * 25% chance to drop Idol of Decay (see below)
+    * 33% chance to drop one of [Sigil of Emergency](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-emergency), [Sigil of Pain Supression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-retreat)
+    * 100% chance to drop 40-60 Bones
+    * 100% chance to drop [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#desiccated-leather)
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Harvester and Souls themselves
