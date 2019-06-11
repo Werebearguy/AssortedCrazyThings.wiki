@@ -208,8 +208,6 @@
 
 * A flying, sparkling tome
 * Drops Spell Tome
-* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
-
 ***
 
 ### Animated Tome
@@ -217,6 +215,7 @@
 
 * A flying tome
 * Drops Book
+* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
 
 ***
 
