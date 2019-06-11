@@ -32,7 +32,7 @@
 * Soul Harvester loot table:
     * 10% chance to drop [Soul Harvester Mask](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#soul-harvester-mask)
     * 25% chance to drop Idol of Decay (see below)
-    * 33% chance to drop one of [Sigil of Emergency](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-emergency), [Sigil of Pain Supression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-retreat)
+    * 33% chance to drop one of [Sigil of Emergency](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-retreat)
     * 100% chance to drop 40-60 Bones
     * 100% chance to drop [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#desiccated-leather)
 * Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
