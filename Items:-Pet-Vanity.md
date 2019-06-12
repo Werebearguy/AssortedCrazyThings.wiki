@@ -91,7 +91,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) wiki page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
+There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
 Major credit goes out to the developers of the [Ammobox+ mod](https://forums.terraria.org/index.php?threads/ammobox.72004/) for providing assistance in creating the selector code.
 
