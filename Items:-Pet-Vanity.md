@@ -9,7 +9,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 ### How to use:
 * Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
 * Have a Bottled Cute Slime equipped in your pet slot and visible (make sure the eye icon is lit up)
-* Cute Slimes have four available slots; Head, Chest, Hand, and Accessory
+* Cute Slimes have four available slots; Head, Body, Hand, and Accessory
 	* Only one item per slot can be equipped
 * Item has one of two left click functions:
 	* If the item has multiple colors to choose from, it will open a UI
@@ -22,7 +22,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 * Mouse over the Bottled Cute Slime item in your pet slot to check what items are equipped in each slot
 
 ### Available Items:
-* Cute Bowtie, chest slot
+* Cute Bowtie, body slot
 ![PetAccessoryBowtie](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBowtie.png)
 	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
 * Cute Bunny Ears, head slot
