@@ -10,7 +10,7 @@ Current Status: Adding new content
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
-* test shield drone in mp
+* make drone parts drop per player until unlocked all
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell
