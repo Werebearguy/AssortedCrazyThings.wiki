@@ -48,6 +48,7 @@ Current Status: Adding new content
         * Observing Eye
         * Tiny Twins
     * Cute Gastropod now hostile instead of friendly
+    * Cute Slime (Overworld/Forest) spawn chance slightly reduced
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
 * ADDITIONS:
