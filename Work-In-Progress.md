@@ -51,6 +51,7 @@ Current Status: Adding new content
     * Cute Slime (Overworld/Forest) spawn chance slightly reduced
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
+        * One per game session, so it won't clutter the inventory
 * ADDITIONS:
     * Pets
         * Several vanilla enemies can now drop new pets
