@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Adding new content
+Current Status: On hiatus
 
 ## To-Do List: Both
 * Recipe for wyvern campfire
