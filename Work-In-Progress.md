@@ -18,7 +18,7 @@ Current Status: On hiatus
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Create sprites for Animated Tome pet (item, buff)
-* Create sprites for Wyvern Campfire (item, buff, tile _Highlight)
+* Create sprites for Wyvern Campfire (item, buff, tile + _Highlight)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
 * Change the "obsolete" texture for the healing drone in the Pets/ Folder
 * Please use ":" instead of ";"
@@ -69,3 +69,6 @@ Current Status: On hiatus
     * Removed summoning items of legacy appearance Cute Slimes  
 * MISC:
     * Cute Slimes now show up as "rare creatures"
+    * Soul Harvester
+        * Statue summoned NPCs don't drop souls
+        * Some loot (accessories and souls) drops more the more players are present during the fight
