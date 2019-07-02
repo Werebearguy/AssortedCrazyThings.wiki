@@ -5,6 +5,7 @@ Current Status: On hiatus
 
 ## To-Do List: Both
 * Recipe for wyvern campfire
+* We might have forgotten to remove/include Opabinia in the wiki
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
@@ -26,6 +27,7 @@ Current Status: On hiatus
 ## Premature Changelog
 
 * FIXES:
+    * Most accessories dropped from NPCs can now receive modifiers
 * CHANGES:
     * Modified the sprites for the following Items:
         * Breath of Spazmatism
@@ -49,6 +51,7 @@ Current Status: On hiatus
         * Tiny Twins
     * Cute Gastropod now hostile instead of friendly
     * Cute Slime (Overworld/Forest) spawn chance slightly reduced
+    * Giant Anomalocaris spawn rate and its drops slightly increased
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
         * One per game session, so it won't clutter the inventory
