@@ -11,7 +11,7 @@ Current Status: On hiatus
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
-* make drone parts drop per player until unlocked all
+* Change the "obsolete" texture for the healing drone in the Pets/ Folder
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell
@@ -21,7 +21,7 @@ Current Status: On hiatus
 * Create sprites for Animated Tome pet (item, buff)
 * Create sprites for Wyvern Campfire (item, buff, tile + _Highlight)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
-* Change the "obsolete" texture for the healing drone in the Pets/ Folder
+* Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
 ## Premature Changelog
@@ -62,6 +62,10 @@ Current Status: On hiatus
             * Tiny Destroyer
         * Several modded enemies can now be captured as pets 
             * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
+    * Pet Vanity
+        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
+            * Cute Top Hat
+            * The staff got a new type: 'Magic'
     * Tiles
         * Added Cute Slime Statue
             * Spawns all the forest biome cute slimes, not catchable
