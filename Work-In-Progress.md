@@ -28,6 +28,7 @@ Current Status: On hiatus
 
 * FIXES:
     * Most accessories dropped from NPCs can now receive modifiers
+    * Fix some pets glitching out when enemies were nearby
 * CHANGES:
     * Modified the sprites for the following Items:
         * Breath of Spazmatism
