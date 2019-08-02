@@ -26,8 +26,9 @@ Current Status: On hiatus
 
 ## Premature Changelog
 
+**Updated to tModLoader 0.11!**
 * FIXES:
-    * Most accessories dropped from NPCs can now receive modifiers
+    * Most accessories dropped from NPCs can now drop with prefixes on them
     * Fix some pets glitching out when enemies were nearby
 * CHANGES:
     * Modified the sprites for the following Items:
@@ -56,6 +57,7 @@ Current Status: On hiatus
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
         * One per game session, so it won't clutter the inventory
+    * Config is now integrated into "Mod Configurations"
 * ADDITIONS:
     * Pets
         * Several vanilla enemies can now drop new pets
