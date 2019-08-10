@@ -3,8 +3,7 @@
 	* Fix: break any blocks or platforms under it to make it fall
 
 ## Compatibility
-* Overhaul + Fargos: Items won't stack up to fargos increased limit
-    * Fix: use MaxStackPlus instead
+* 0.11.3: If you use Terraria Overhaul, this mod can't be enabled
 
 ## Issues
 * Loose Dungeon Soul stored in chests prior to defeating a Soul Harvester do not upgrade
