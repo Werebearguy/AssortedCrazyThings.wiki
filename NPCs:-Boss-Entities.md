@@ -16,6 +16,7 @@
 ## Soul Harvester
 
 ![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
+[Video](https://gfycat.com/baremagnificentbangeltiger)
 
 * Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
     * Chance to spawn: 20% each night until defeated, after atleast one player has 300 HP
