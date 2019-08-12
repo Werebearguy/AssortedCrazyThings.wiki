@@ -20,6 +20,7 @@ Current Status: On hiatus
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Create sprites for Animated Tome pet (item, buff)
 * Create sprites for Wyvern Campfire (item, buff, tile + _Highlight)
+* Create sprites for Vanity Dresser (item, tile)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
@@ -74,6 +75,8 @@ Current Status: On hiatus
             * Spawns all the forest biome cute slimes, not catchable
         * Added Wyvern Campfire
             * Keeps wyverns away and negates knockback from harpy feathers
+        * Added Costume Dresser
+            * Works like the [Costume Suitcase](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#how-to-use-1), saves an inventory slot
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
