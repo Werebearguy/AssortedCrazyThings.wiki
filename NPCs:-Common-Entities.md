@@ -459,6 +459,7 @@
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
 * Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
+* No, they don't spawn during Slime Rain Event or the King Slime fight
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
         * During the day on the Surface. Doesn't spawn in or around towns and near evil biomes
