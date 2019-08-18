@@ -83,5 +83,6 @@ Current Status: On hiatus
 * MISC:
     * Cute Slimes now show up as "rare creatures"
     * Soul Harvester
+        * You can now use [Loose Dungeon Souls](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#loose-dungeon-soul) while he is alive to spawn them for the Soul Harvester to eat
         * Statue summoned NPCs don't drop souls
         * Some loot (accessories and souls) drops more the more players are present during the fight
