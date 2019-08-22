@@ -22,6 +22,7 @@ Current Status: On hiatus
 * Create sprites for Wyvern Campfire (item, buff, tile + _Highlight)
 * Create sprites for Vanity Dresser (item, tile)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
+* Create sprite for Costume Dresser (item, tile)
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
