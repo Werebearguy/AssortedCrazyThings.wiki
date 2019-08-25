@@ -32,6 +32,7 @@ Current Status: On hiatus
 * FIXES:
     * Most accessories dropped from NPCs can now drop with prefixes on them
     * Fix some pets glitching out when enemies were nearby
+    * Fix some NPCs with the slime AI that glitched into the ground
 * CHANGES:
     * Modified the sprites for the following Items:
         * Breath of Spazmatism
