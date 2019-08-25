@@ -56,6 +56,7 @@ Current Status: On hiatus
         * Tiny Twins
     * Cute Gastropod now hostile instead of friendly
     * Cute Slime (Overworld/Forest) spawn chance slightly reduced
+    * Cute Dungeon Slime now drops Golden Key most of the time
     * Giant Anomalocaris spawn rate and its drops slightly increased
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
