@@ -102,6 +102,7 @@ Major credit goes out to the developers of the [Ammobox+ mod](https://forums.ter
 * Hold Left Click (Pet) or Right click (Light Pet), and mouse over the skin you wish to use for your pet
 * Let go of the Mouse Button while hovering over or close to the appearance you want to apply it
 * The skin you select is saved with your character, so you do not need to reapply it every time you load your save
+* **make sure to have "Frame Skip: Off" in the video settings if it doesn't work for you**
 
 
 ![CostumeSuitcaseDemo](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/CostumeSuitcaseDemo.png)
