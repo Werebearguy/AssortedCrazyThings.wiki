@@ -23,6 +23,7 @@ Current Status: On hiatus
 * Create sprites for Vanity Dresser (item, tile)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
 * Create sprite for Costume Dresser (item, tile)
+* Create sprite for Magic Slime Sling (item, minion)
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
@@ -63,6 +64,9 @@ Current Status: On hiatus
         * One per game session, so it won't clutter the inventory
     * Config is now integrated into "Mod Configurations"
 * ADDITIONS:
+    * Weapons
+        * Magic Slime Sling
+            * Early game summoner weapon, summons up to three (more with additional minion slots) magic slimes when the magic gel hits something
     * Pets
         * Several vanilla enemies can now drop new pets
             * Tiny Eater of Worlds
