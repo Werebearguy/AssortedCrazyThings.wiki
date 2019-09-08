@@ -19,8 +19,6 @@ Current Status: On hiatus
 * Create sprites for Cute Mother Slime
 * Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
 * Create sprites for Animated Tome pet (item, buff)
-* Create sprites for Wyvern Campfire (item, buff, tile + _Highlight)
-* Create sprites for Vanity Dresser (item, tile)
 * Create sprites for Drone Controller (item, buff), and other drones (projectile)
 * Create sprite for Costume Dresser (item, tile)
 * Create sprite for Magic Slime Sling (item, minion)
