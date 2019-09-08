@@ -55,7 +55,7 @@
 
 ### Everburning Candle
 ![EverburningCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCandle.png)
-* Inflicts fire damage on all attacks
+* Applies fire damage to all attacks
 	* Includes summoned minions
 * Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Light x50
 
@@ -63,7 +63,7 @@
 
 ### Everburning Cursed Candle
 ![EverburningCursedCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCursedCandle.png)
-* Inflicts cursed fire damage on all attacks
+* Applies cursed fire damage to all attacks
 	* Includes summoned minions
 * Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Cursed Flame x50
 
@@ -71,7 +71,7 @@
 
 ### Everburning Shadowflame Candle
 ![EverburningShadowflameCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningShadowflameCandle.png)
-* Inflicts shadowflame damage on all attacks
+* Applies shadowflame damage to all attacks
 	* Includes summoned minions
 * Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Night x50
 
@@ -79,7 +79,7 @@
 
 ### Everfrozen Candle
 ![EverfrozenCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverfrozenCandle.png)
-* Inflicts frostburn damage on all attacks
+* Applies frostburn damage to all attacks
 	* Includes summoned minions
 * Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Ice Block x50
 
@@ -222,7 +222,7 @@
 
 ### Everburning Candelabra
 ![EverburningCandelabra](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCandelabra.png)
-* Inflicts various forms of fire damage on all attacks
+* Applies various forms of fire damage to all attacks
 	* Inflicts the following debuffs: On Fire, Cursed Inferno, Shadowflame, and Frostburn
 * Recipe: Crafted at a Tinkerer's Workbench with [Everburning Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-candle) x1 + [Everburning Cursed Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-cursed-candle) x1 + [Everburning Shadow Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-shadowflame-candle) x1 + [Everfrozen Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everfrozen-candle) x1
 
