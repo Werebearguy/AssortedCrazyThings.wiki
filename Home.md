@@ -2,6 +2,8 @@
 
 ![Icon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/icon.png)
 
+[Alternative download link](https://github.com/Werebearguy/AssortedCrazyThings/releases/tag/v1.3.0)
+
 As the namesake implies, this mod adds an assortment of things that spice up the game!
 
 **NOTE: Some sprites on the wiki do not match the current release. Please be patient!**
