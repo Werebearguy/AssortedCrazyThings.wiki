@@ -60,11 +60,13 @@ Current Status: On hiatus
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
         * One per game session, so it won't clutter the inventory
-    * Config is now integrated into "Mod Configurations"
+    * Config is now integrated into "Mod Configurations" when you press "Escape"
 * ADDITIONS:
     * Weapons
         * Magic Slime Sling
-            * Early game summoner weapon, summons up to three (more with additional minion slots) magic slimes when the magic gel hits something
+            * Earlygame summoner weapon, summons up to three (more with additional minion slots) magic slimes when the magic gel hits something
+    * Enemies
+        * Cute Slimes can sometimes carry items that get dropped when killed or catched
     * Pets
         * Several vanilla enemies can now drop new pets
             * Tiny Eater of Worlds
