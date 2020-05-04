@@ -14,13 +14,9 @@ Current Status: On hiatus
 * Change the "obsolete" texture for the healing drone in the Pets/ Folder
 
 ## To-Do List: Werebearguy
-* Update oldest sprites to look more fitting with newer content, to the wiki aswell
+* Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 * Create alt sprite for bunny ears for all Cute Slimes
-* Create sprites for Cute Mother Slime
-* Create sprites for remaining boss pets: Eater of Worlds, The Destroyer (plus drones)
-* Create sprites for Animated Tome pet (item, buff)
-* Create sprites for Drone Controller (item, buff), and other drones (projectile)
-* Create sprite for Costume Dresser (item, tile)
+* Create sprites for Cute Mother Slime -- IN PROGRESS
 * Create sprite for Magic Slime Sling (item, minion)
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
