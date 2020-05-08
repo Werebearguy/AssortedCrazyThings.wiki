@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: On hiatus
+Current Status: Preparing for an update before 1.4
 
 ## To-Do List: Both
 * Recipe for wyvern campfire
@@ -11,13 +11,12 @@ Current Status: On hiatus
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
-* Change the "obsolete" texture for the healing drone in the Pets/ Folder
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime -- IN PROGRESS
-* Create sprite for Magic Slime Sling (item, minion)
+* Create sprite for Magic Slime Sling (minion)
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
@@ -60,7 +59,15 @@ Current Status: On hiatus
 * ADDITIONS:
     * Weapons
         * Magic Slime Sling
-            * Earlygame summoner weapon, summons up to three (more with additional minion slots) magic slimes when the magic gel hits something
+            * Earlygame summoner weapon, summons up to three (more with additional minion slots) short lived magic slimes when the magic gel hits something. Can only be used horizontally
+            * Drone Controller
+                * Command an army of drones, aiding you in battle both offensively and defensively
+                    * Basic Laser Drone
+                    * Heavy Laser Drone
+                    * Missile Drone
+                    * Healing Drone
+                    * Shield Drone
+                * Unlock them by defeating The Destroyer for Drone Parts and then crafting the wanted drone type unlockable
     * Enemies
         * Cute Slimes can sometimes carry items that get dropped when killed or catched
     * Pets
@@ -83,6 +90,7 @@ Current Status: On hiatus
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
+    * Healing Drone item is now deprecated, craft it into the unlock for the Drone Controller
 * MISC:
     * Cute Slimes now show up as "rare creatures"
     * Soul Harvester
