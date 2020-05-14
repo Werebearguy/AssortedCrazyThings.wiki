@@ -9,14 +9,15 @@ Current Status: Preparing for an update before 1.4
 
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
-* Nerf ever*** candles
 * Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
+* High priority:
+    * Create sprite for Drone Parts
+
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime -- IN PROGRESS
-* Create sprite for Drone Parts
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
@@ -55,7 +56,8 @@ Current Status: Preparing for an update before 1.4
     * Soul Harvester won't spawn randomly now
         * Instead, until Soul Harvester is defeated, every dungeon enemy has a 0.5% chance to drop Idol of Decay
         * One per game session, so it won't clutter the inventory
-    * Config is now integrated into "Mod Configurations" when you press "Escape"
+    * Config is now integrated into "Mod Configurations"
+    * Everburning Candle (and its counterparts) now only apply with 20% chance (guaranteed before)
 * ADDITIONS:
     * Weapons
         * Magic Slime Sling
