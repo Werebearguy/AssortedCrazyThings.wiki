@@ -16,7 +16,7 @@ Current Status: Preparing for an update before 1.4
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime -- IN PROGRESS
-* Create sprite for Magic Slime Sling (minion)
+* Create sprite for Drone Parts
 * Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
