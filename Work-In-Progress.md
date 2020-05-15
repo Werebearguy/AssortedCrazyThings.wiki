@@ -4,21 +4,16 @@ This is basically where we will say what we're working on.
 Current Status: Preparing for an update before 1.4
 
 ## To-Do List: Both
-* Recipe for wyvern campfire
-* We might have forgotten to remove/include Opabinia in the wiki
 
 ## To-Do List: direwolf420
+* Wiki opabinia and other new stuff
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Change sand cute slime spawn to all deserts, not just regular one
 
 ## To-Do List: Werebearguy
-* High priority:
-    * Create sprite for Drone Parts
-
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 * Create alt sprite for bunny ears for all Cute Slimes
 * Create sprites for Cute Mother Slime -- IN PROGRESS
-* Update wiki sprites for newly added pet vanity
 * Please use ":" instead of ";"
 
 ## Premature Changelog
