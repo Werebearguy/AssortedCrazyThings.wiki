@@ -50,7 +50,7 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
                     * Shield Drone
                 * Unlock them by defeating The Destroyer for Drone Parts and then crafting the wanted drone type unlockable
     * Enemies
-        * Cute Slimes can sometimes carry items that get dropped when killed or catched
+        * Cute Slimes can sometimes carry items that get dropped when killed or cought
     * Pets
         * Several vanilla enemies can now drop new pets
             * Tiny Eater of Worlds
