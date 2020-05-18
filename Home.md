@@ -4,6 +4,8 @@
 
 [Alternative download link (Overhaul fix for tml versions before 0.11.6.2)](https://github.com/Werebearguy/AssortedCrazyThings/releases/download/v1.3.0.1/AssortedCrazyThings.tmod)
 
+**Wiki doesn't contain stuff from the 1.3.1 update, please be patient!**
+
 As the namesake implies, this mod adds an assortment of things that spice up the game!
 
 Many of the enemies are simply flavor additions to the vanilla experience, including recolors of the vanilla Demon Eye NPCs so that each shape and form has a green and purple variant. However, this mod also includes fierce new monsters such as the Spawn of Ocram, cute new enemies such as the Cute Slimes, and a great deal of interesting creatures that strive to fit in the vanilla game experience. Not every enemy is simply a vanilla recolor though; some enemies have custom code which gives them unique traits, such as Demon Eyes that shoot lasers, stone soldiers and walking tombstones that drop items based on their appearance, and mini bosses with custom attacks and patterns!
@@ -17,4 +19,4 @@ You can view a text listing of all of the content in the mod on the right, organ
 * [Werebearguy](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
 * [direwolf420](https://forums.terraria.org/index.php?members/direwolf420.123064/)
 
- ![Image](https://i.imgur.com/qdG1ATj.png)
+ ![Image](https://i.imgur.com/oVGGHXe.png)
