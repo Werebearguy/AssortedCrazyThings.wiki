@@ -1,5 +1,20 @@
 ## Crafted By Players
 
+### Drone Components
+![DroneUnlockableBasicLaserDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/DroneUnlockableBasicLaserDrone.png)
+![DroneUnlockableHealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/DroneUnlockableHealingDrone.png)
+![DroneUnlockableHeavyLaserDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/DroneUnlockableHeavyLaserDrone.png)
+![DroneUnlockableMissileDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/DroneUnlockableMissileDrone.png)
+![DroneUnlockableShieldDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/DroneUnlockableShieldDrone.png)
+
+* Basic Laser Drone Components
+* Healing Drone Components
+* Heavy Laser Drone Components
+* Missile Drone Components
+* Shield Drone Components
+* When used, unlocks this drone type for the Drone Controller. Can't be crafted or used again if already unlocked
+* Recipe: Crafted via Hand with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1
+
 ### Empowerment Flask
 ![EmpowermentFlask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/EmpowermentFlask.png)
 * Incrementally increases damage dealt over time
