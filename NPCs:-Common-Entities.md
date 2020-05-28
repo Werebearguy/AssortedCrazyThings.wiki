@@ -454,8 +454,10 @@
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
 
 * Passive humanoid Slimes of various colors
+* Show up as "rare creatures" via Lifeform Alalyzer
 * Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
+* Just like their counterparts, they can carry items inside them. When killed or caught, you will receive this item
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
 * Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
