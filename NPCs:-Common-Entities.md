@@ -215,6 +215,7 @@
 
 * A flying tome
 * Drops Book
+* Can be captured with a Bug Net
 * Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
 
 ***
