@@ -1,6 +1,15 @@
 ## Caught With Bug Net
 See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities) wiki page to learn where to find the required enemies
 
+### Animated Tome
+![AnimatedTome](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/AnimatedTome.png)
+
+* Appearance can be changed with Costume Suitcase
+* Summoned via Animated Tome
+![AnimatedTomeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AnimatedTomeItem.png)
+
+***
+
 ### Chunky
 ![Chunky](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Chunky.png)
 
@@ -211,6 +220,24 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
+### Tiny Destroyer
+![PetDestroyer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetDestroyer.png)
+
+* Rare drop from The Destroyer
+* Also summons two drones that fire weak lasers towards enemies in close proximity
+* Summoned via Destroyer's Core
+![PetDestroyerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetDestroyerItem.png)
+
+***
+### Tiny Eater of Worlds
+![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
+
+* Rare drop from Eater of Worlds
+* Summoned via Cracked Worm Egg
+![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
+
+***
+
 ### Tiny Twins
 ![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
 
@@ -252,7 +279,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ![PetGolemHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetGolemHead.png)
 
 * Rare drop from Golem 
-* Shoots weak bouncing fireballs toward enemies in close proximity
+* Shoots weak bouncing fireballs towards enemies in close proximity
 * Summoned via Replica Golem Head
 ![PetGolemHeadItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGolemHeadItem.png)
 
