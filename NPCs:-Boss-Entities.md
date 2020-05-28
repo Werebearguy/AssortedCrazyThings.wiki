@@ -18,8 +18,10 @@
 ![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
 [Video](https://gfycat.com/baremagnificentbangeltiger)
 
-* Miniboss that spawns in the Dungeon after Skeletron has been defeated for the first time
-    * Chance to spawn: 20% each night until defeated, after atleast one player has 300 HP
+* Summoned via Idol of Decay (every dungeon enemy has a 0.5% chance to drop it once per game session, until it is defeated)
+![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
+    * Summons Soul Harvester's first form in the dungeon
+    * Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
 * Initially spawns as a small skeletal bird that cannot be harmed
 * In its presence, all enemy kills spawn Loose Dungeon Soul NPCs
 * The unassuming skeletal bird will walk and jump towards these souls, and eat any it can grab
@@ -35,17 +37,12 @@
     * 33% chance to drop one of [Sigil of Emergency](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-retreat)
     * 100% chance to drop 40-60 Bones
     * 100% chance to drop [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#desiccated-leather)
-* Once the Soul Harvester has been defeated, it will no longer naturally appear in the Dungeon
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Harvester and Souls themselves
     * NPCs that are immune to all debuffs
     * Boss "minions" (eg. Servant of Cthulhu, Creeper, includes slimes spawned from King Slime)
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
-* It won't eat the [item version](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#loose-dungeon-soul) of the soul
+* You can use the [item version](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#loose-dungeon-soul) of the soul to spawn the version that the Soul Harvester can consume
 * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
-* Summoned via Idol of Decay
-![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
-    * Summons Soul Harvester's first form in the dungeon
-    * Recipe: Crafted at a Demon Altar with Water Candle x1 + Bone x50
 
 *** 
