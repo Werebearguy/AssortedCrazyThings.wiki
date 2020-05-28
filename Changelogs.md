@@ -1,5 +1,12 @@
 ------------
-May 15, 2020 (1.3.1) (latest version)
+May 28, 2020 (1.3.1.1) (latest version)
+------------
+Tweaks to things we forgot to include in the previous version
+* Spazmatism pet from "Tiny Twins" will now be much closer to the player to resemble the original
+* All drones summoned by Drone Controller are now worth 1 minion slot (Missile and Heavy were 2 previously)
+
+------------
+May 15, 2020 (1.3.1)
 ------------
 Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some new tiles and summoner weapons!
 
