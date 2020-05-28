@@ -34,7 +34,7 @@
 
 ### Drone Parts
 ![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
-* Obtained from a Destroyer Treasure Bag in expert mode
+* Obtained from The Destroyer, guaranteed drop, until all drones for the Drone Controller are unlocked
 
 ***
 ## Crafted By Players
