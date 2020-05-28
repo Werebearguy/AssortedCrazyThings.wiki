@@ -3,6 +3,7 @@
 ### Loose Dungeon Soul
 ![CaughtDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/CaughtDungeonSoul.png)
 * Obtained by capturing with a net during the [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#soul-harvester) encounter
+* Use it to release the soul back into the world for the Soul Harvester to consume
 
 ***
 
