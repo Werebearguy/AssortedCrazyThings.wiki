@@ -27,6 +27,7 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
     * Modified the sprites for the following NPCs:
         * Blood Shark
         * Chunky's Eye
+        * Deep Salamander
         * Juggerllusc
         * Meatball's Eye
         * Whale Shark
