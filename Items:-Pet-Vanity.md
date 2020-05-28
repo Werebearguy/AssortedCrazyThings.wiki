@@ -28,6 +28,9 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 * Cute Bunny Ears, head slot
 ![PetAccessoryBunnyEars](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryBunnyEars.png)
     * Easter update special
+* Cute Top Hat, head slot
+![PetAccessoryTopHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryTopHat.png)
+    * A little bit of magic
 * Cute Crown, head slot
 ![PetAccessoryCrown](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryCrown.png)
 	* Comes in Gold, Platinum
@@ -78,7 +81,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 	* Comes in Red, Green
 * Cute Staff, hand slot
 ![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
-	* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz
+	* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz, Magic
 * Cute Wizard Hat, head slot
 ![PetAccessoryWizardHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryWizardHat.png)
 	* +0 Magic, +10 Cute
