@@ -34,7 +34,7 @@
 
 ### Drone Parts
 ![DroneParts](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Materials/DroneParts.png)
-* Obtained from The Destroyer, guaranteed drop, until all drones for the Drone Controller are unlocked
+* Obtained from The Destroyer, guaranteed drop, until all drones for the [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller) are unlocked
 
 ***
 ## Crafted By Players
