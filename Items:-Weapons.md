@@ -15,6 +15,34 @@
 * Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
+### Drone Controller
+![DroneController](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/DroneController.png)
+* Summons a friendly Drone to support or fight for you
+* Right click to pick from available drones
+* Defeat The Destroyer to unlock [more drones](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components)
+* Holding the item improves the Drones supportive and offensive abilities
+* Recipe: Crafted at any Hardmode Anvil with Hallowed Bar x1 + Switch x2 + Wire x10
+
+#### Available Drones:
+* Basic Laser Drone
+    * 22 damage, very weak knockback
+    * Rapidly fires lasers
+* Heavy Laser Drone
+    * 200 damage, very strong knockback
+    * Fires a penetrating laser after a long delay
+* Missile Drone
+    * 70 damage, very weak knockback
+    * Fires a salvo of missiles after a long delay
+* Healing Drone
+    * Heals the player when hurt
+    * Roughly 2 HP every 3 seconds
+    * Only one can be summoned
+* Shield Drone
+    * Creates a damage reducing shield over time, up to 35%
+    * Shield resets if drone despawns
+    * Only one can be summoned
+
+***
 
 ### Everglow Lantern
 ![EverglowLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverglowLantern.png)
