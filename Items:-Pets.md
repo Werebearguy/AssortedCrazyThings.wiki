@@ -220,6 +220,15 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
+### Tiny Eater of Worlds
+![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
+
+* Rare drop from Eater of Worlds
+* Summoned via Cracked Worm Egg
+![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
+
+***
+
 ### Tiny Destroyer
 ![PetDestroyer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetDestroyer.png)
 
@@ -227,14 +236,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 * Also summons two drones that fire weak lasers towards enemies in close proximity
 * Summoned via Destroyer's Core
 ![PetDestroyerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetDestroyerItem.png)
-
-***
-### Tiny Eater of Worlds
-![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
-
-* Rare drop from Eater of Worlds
-* Summoned via Cracked Worm Egg
-![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
 
 ***
 
