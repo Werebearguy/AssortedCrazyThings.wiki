@@ -12,7 +12,7 @@
 * Heavy Laser Drone Components
 * Missile Drone Components
 * Shield Drone Components
-* When used, unlocks this drone type for the Drone Controller. Can't be crafted or used again if already unlocked
+* When used, unlocks this drone type for the [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller). Can't be crafted or used again if already unlocked
 * Recipe: Crafted via Hand with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1
 
 ### Empowerment Flask
