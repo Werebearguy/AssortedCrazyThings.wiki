@@ -20,7 +20,7 @@
 * Summons a friendly Drone to support or fight for you
 * Right click to pick from available drones
 * Defeat The Destroyer to unlock [more drones](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components)
-* Holding the item improves the Drones supportive and offensive abilities
+* Holding the item improves the Drones' supportive and offensive abilities
 * Recipe: Crafted at any Hardmode Anvil with Hallowed Bar x1 + Switch x2 + Wire x10
 
 #### Available Drones:
@@ -39,6 +39,7 @@
     * Only one can be summoned
 * Shield Drone
     * Creates a damage reducing shield over time, up to 35%
+    * Shield loses power if hit
     * Shield resets if drone despawns
     * Only one can be summoned
 
