@@ -40,6 +40,7 @@
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Harvester and Souls themselves
     * NPCs that are immune to all debuffs
+    * Statue spawned NPCs
     * Boss "minions" (eg. Servant of Cthulhu, Creeper, includes slimes spawned from King Slime)
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
 * You can use the [item version](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#loose-dungeon-soul) of the soul to spawn the version that the Soul Harvester can consume
