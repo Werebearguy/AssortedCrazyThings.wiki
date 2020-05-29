@@ -497,16 +497,6 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 
 ***
 
-### Healing Drone
-![HealingDroneItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HealingDroneItem.png)
-
-* Heals the player for 0.75 HP/s when their health falls below 50%
-* Crafted at any Hardmode Anvil with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1 + Wire Bulb x1 + Life Crystal x1 + Wire x5 + Cog x5
-* Summoned via Healing Drone
-![HealingDrone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HealingDrone.png)
-
-***
-
 ### Personal Moon
 ![MoonPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MoonPet.png)
 
