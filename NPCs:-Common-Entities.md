@@ -287,6 +287,14 @@
 
 ***
 
+### Opabinia
+![Opabinia](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Opabinia.png)
+
+* An ancient predator
+* Drops Shrimp
+
+***
+
 ### Reaver Shark
 ![ReaverShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ReaverShark.png)
 
