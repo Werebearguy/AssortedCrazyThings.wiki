@@ -27,12 +27,15 @@
 * Basic Laser Drone
 	* 22 damage, very weak knockback
 	* Rapidly fires lasers
+	* Can only shoot at enemies below itself
 * Heavy Laser Drone
 	* 200 damage, very strong knockback
 	* Fires a penetrating laser after a long delay
+	* Can only shoot at enemies below itself
 * Missile Drone
 	* 70 damage, very weak knockback
 	* Fires a salvo of missiles after a long delay
+	* Can only shoot if there is enough space above it (about 10 tiles)
 * Healing Drone
 	* Heals the player when hurt
 	* Roughly 2 HP every 3 seconds
