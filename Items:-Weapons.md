@@ -25,23 +25,23 @@
 
 #### Available Drones:
 * Basic Laser Drone
-    * 22 damage, very weak knockback
-    * Rapidly fires lasers
+	* 22 damage, very weak knockback
+	* Rapidly fires lasers
 * Heavy Laser Drone
-    * 200 damage, very strong knockback
-    * Fires a penetrating laser after a long delay
+	* 200 damage, very strong knockback
+	* Fires a penetrating laser after a long delay
 * Missile Drone
-    * 70 damage, very weak knockback
-    * Fires a salvo of missiles after a long delay
+	* 70 damage, very weak knockback
+	* Fires a salvo of missiles after a long delay
 * Healing Drone
-    * Heals the player when hurt
-    * Roughly 2 HP every 3 seconds
-    * Only one can be summoned
+	* Heals the player when hurt
+	* Roughly 2 HP every 3 seconds
+	* Only one can be summoned
 * Shield Drone
-    * Creates a damage reducing shield over time, up to 35%
-    * Shield loses power if hit
-    * Shield resets if drone despawns
-    * Only one can be summoned
+	* Creates a damage reducing shield over time, up to 35%
+	* Shield loses power if hit
+	* Shield resets if drone despawns
+	* Only one can be summoned
 
 ***
 
@@ -57,6 +57,7 @@
 * Recipe: Crafted at any Anvil with Meteorite Bar x5 + Freed Dungeon Soul x2
 
 ***
+
 ### Everhallowed Lantern
 ![EverhallowedLantern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EverhallowedLantern.png)
 * 28 summon damage
@@ -71,6 +72,19 @@
 	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
 * Additional Bonus: Wearing the [Soul Savior Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
 * Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
+
+***
+
+### Magic Slime Sling
+![MagicSlimeSling](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/MagicSlimeSling.png)
+* 5 summon damage
+* No knockback
+* Uses 10 mana
+* Shoots magic gel that turns into slime minions on hit
+	* Slime minions disappear after 6 seconds
+	* starting minion slot allows up to three slime minions to be active at once, +1 for each additional minion slot
+	* Magic Slime Sling can still be used beyond the limit, it just won't spawn more slime minions until older ones expire
+* Recipe: Crafted at a Workbench with Gel x20 + Fallen Star x3
 
 ***
 
