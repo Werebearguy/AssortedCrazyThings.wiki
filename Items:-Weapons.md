@@ -87,6 +87,7 @@
 	* Slime minions disappear after 6 seconds
 	* starting minion slot allows up to three slime minions to be active at once, +1 for each additional minion slot
 	* Magic Slime Sling can still be used beyond the limit, it just won't spawn more slime minions until older ones expire
+* Limited to shooting directly left or right
 * Recipe: Crafted at a Workbench with Gel x20 + Fallen Star x3
 
 ***
