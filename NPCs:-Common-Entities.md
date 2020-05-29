@@ -419,7 +419,6 @@
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteGastropod.png)
 
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how it spawns
-* A friendly NPC that tries to follow you
 * Can be captured with a Bug Net
 * Does not harm the player
 
