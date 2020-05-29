@@ -2,8 +2,8 @@
 May 28, 2020 (1.3.1.1) (latest version)
 ------------
 Tweaks to things we forgot to include in the previous version
-* Spazmatism pet from "Tiny Twins" will now be much closer to the player to resemble the original
-* All drones summoned by Drone Controller are now worth 1 minion slot (Missile and Heavy were 2 previously)
+* Spazmatism pet from [Tiny Twins](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-twins) will now be much closer to the player to resemble the original
+* All drones summoned by [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller) are now worth 1 minion slot (Missile and Heavy were 2 previously)
 
 ------------
 May 15, 2020 (1.3.1)
@@ -47,9 +47,9 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
     * Everburning Candle (and its counterparts) now only apply with 20% chance (guaranteed before)
 * ADDITIONS:
     * Weapons
-        * Magic Slime Sling
+        * [Magic Slime Sling](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#magic-slime-sling)
             * Earlygame summoner weapon, summons up to three (more with additional minion slots) short lived magic slimes when the magic gel hits something. Can only be used horizontally
-            * Drone Controller
+            * [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller)
                 * Command an army of drones, aiding you in battle both offensively and defensively
                     * Basic Laser Drone
                     * Heavy Laser Drone
@@ -61,20 +61,20 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
         * Cute Slimes can sometimes carry items that get dropped when killed or cought
     * Pets
         * Several vanilla enemies can now drop new pets
-            * Tiny Eater of Worlds
-            * Tiny Destroyer
+            * [Tiny Eater of Worlds](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-eater-of-worlds)
+            * [Tiny Destroyer](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-destroyer)
         * Several modded enemies can now be captured as pets 
-            * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#animated-tome)
+            * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#animated-tome)
     * Pet Vanity
         * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
             * Cute Top Hat
             * The staff got a new type: 'Magic'
     * Tiles
-        * Added Cute Slime Statue
+        * [Cute Slime Statue](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#cute-slime-statue)
             * Spawns all the forest biome cute slimes, not catchable
-        * Added Wyvern Campfire
+        * [Wyvern Campfire](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#wyvern-campfire)
             * Keeps wyverns away and negates knockback from harpy feathers
-        * Added Costume Dresser
+        * [Costume Dresser](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#costume-dresser)
             * Works like the [Costume Suitcase](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#how-to-use-1), saves an inventory slot
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
