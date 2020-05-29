@@ -6,8 +6,8 @@
 ![WyvernCampfireItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/WyvernCampfireItem.png)
 * Acts like a regular campfire
 * When activated and player is in range of the "Cozy Fire" Buff:
-    * Wyverns will disappear
-    * Player receives no knockback from harpy feathers
+	* Wyverns will disappear
+	* Player receives no knockback from harpy feathers
 
 ***
 
