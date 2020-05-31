@@ -15,4 +15,4 @@ You can view a text listing of all of the content in the mod on the right, organ
 * [Werebearguy](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
 * [direwolf420](https://forums.terraria.org/index.php?members/direwolf420.123064/)
 
- ![Image](https://i.imgur.com/oVGGHXe.png)
+ ![Image](https://i.imgur.com/2wJ6dkm.png)
