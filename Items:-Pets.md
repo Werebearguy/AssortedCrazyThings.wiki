@@ -45,7 +45,7 @@ See the [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThin
 ### Joyous Slime
 ![JoyousSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/JoyousSlime.png)
 
-* Summoned via Bottled Horned Slime
+* Summoned via Bottled Joyous Slime
 ![JoyousSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/JoyousSlimeItem.png)
 
 ***
