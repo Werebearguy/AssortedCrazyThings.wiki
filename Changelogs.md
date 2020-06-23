@@ -56,7 +56,7 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
                     * Missile Drone
                     * Healing Drone
                     * Shield Drone
-                * Unlock them by defeating The Destroyer for Drone Parts and then crafting the wanted drone type unlockable
+                * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components) and then crafting the wanted drone type unlockable
     * Enemies
         * Cute Slimes can sometimes carry items that get dropped when killed or cought
     * Pets
