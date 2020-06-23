@@ -20,6 +20,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 * Hold right click to remove all items after a short delay
 * Hold right click to return the previous costume part(s)
 * Mouse over the Bottled Cute Slime item in your pet slot to check what items are equipped in each slot
+* **Make sure to have "Frame Skip: Off" in the video settings if it doesn't work for you**
 
 ### Available Items:
 * Cute Bowtie, body slot
@@ -94,7 +95,7 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) page, can have their visual appearance altered with the use of the Costume Suitcase item. This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
+There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) page, can have their visual appearance altered with the use of the Costume Suitcase item (Alternatively, use the [Costume Dresser tile](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#costume-dresser)). This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
 Major credit goes out to the developers of the [Ammobox+ mod](https://forums.terraria.org/index.php?threads/ammobox.72004/) for providing assistance in creating the selector code.
 
@@ -105,7 +106,7 @@ Major credit goes out to the developers of the [Ammobox+ mod](https://forums.ter
 * Hold Left Click (Pet) or Right click (Light Pet), and mouse over the skin you wish to use for your pet
 * Let go of the Mouse Button while hovering over or close to the appearance you want to apply it
 * The skin you select is saved with your character, so you do not need to reapply it every time you load your save
-* **make sure to have "Frame Skip: Off" in the video settings if it doesn't work for you**
+* **Make sure to have "Frame Skip: Off" in the video settings if it doesn't work for you**
 
 
 ![CostumeSuitcaseDemo](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/CostumeSuitcaseDemo.png)
