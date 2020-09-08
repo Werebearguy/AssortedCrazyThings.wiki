@@ -6,7 +6,7 @@ Major and minor bugfixes, and an update to newest Boss Checklist version
 * FIXES:
     * Probes from Tiny Destroyer will now also teleport if player teleports
     * Soul Harvester's Talons now retract fast enough
-    * Costume Suitcase is now breakable in multiplayer
+    * Costume Dresser is now breakable in multiplayer
 
 * CHANGES:
     * Jellied Ale has increased effect the more modded NPCs are added by other mods. Expect even more Cute Slimes to spawn
