@@ -1,5 +1,24 @@
 ------------
-May 28, 2020 (1.3.1.1) (latest version)
+Sep 08, 2020 (1.3.1.2) (latest version)
+------------
+Major and minor bugfixes, and an update to newest Boss Checklist version
+
+* FIXES:
+    * Probes from Tiny Destroyer will now also teleport if player teleports
+    * Soul Harvester's Talons now retract fast enough
+    * Costume Suitcase is now breakable in multiplayer
+
+* CHANGES:
+    * Jellied Ale has increased effect the more modded NPCs are added by other mods. Expect even more Cute Slimes to spawn
+
+* REMOVALS:
+    * Healing Drone item (deprecated) is now fully removed
+
+* MISC:
+    * Updated boss entries to newest Boss Checklist version
+
+------------
+May 28, 2020 (1.3.1.1)
 ------------
 Tweaks to things we forgot to include in the previous version
 * Spazmatism pet from [Tiny Twins](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-twins) will now be much closer to the player to resemble the original
