@@ -16,5 +16,4 @@ Current Status: Waiting for tml 1.4
 * Create sprites for Cute Mother Slime -- IN PROGRESS
 
 ## Premature Changelog
-* FIXES
-    * Probes from Tiny Destroyer will now also teleport if player teleports
+Nothing!
