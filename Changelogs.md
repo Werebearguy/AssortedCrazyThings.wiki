@@ -68,14 +68,14 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
     * Weapons
         * [Magic Slime Sling](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#magic-slime-sling)
             * Earlygame summoner weapon, summons up to three (more with additional minion slots) short lived magic slimes when the magic gel hits something. Can only be used horizontally
-            * [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller)
-                * Command an army of drones, aiding you in battle both offensively and defensively
-                    * Basic Laser Drone
-                    * Heavy Laser Drone
-                    * Missile Drone
-                    * Healing Drone
-                    * Shield Drone
-                * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components) and then crafting the wanted drone type unlockable
+        * [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller)
+            * Command an army of drones, aiding you in battle both offensively and defensively
+                * Basic Laser Drone
+                * Heavy Laser Drone
+                * Missile Drone
+                * Healing Drone
+                * Shield Drone
+            * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components) and then crafting the wanted drone type unlockable
     * Enemies
         * Cute Slimes can sometimes carry items that get dropped when killed or cought
     * Pets
