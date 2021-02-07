@@ -10,7 +10,8 @@ This mod also includes a plethora of items for you to use to your heart's conten
 
 You can view a text listing of all of the content in the mod on the right, organized by the type of content. You can view our [work in progress](https://github.com/Werebearguy/AssortedCrazyThings). The wiki is being worked on constantly so that it can be a useful resource for when you want to know just what you're getting in to.
 
-## Forum and Contact:
+## Links:
+* [Manual Downloads on github](https://github.com/Werebearguy/AssortedCrazyThings/releases)
 * [Mod Homepage on Terraria Community Forums](https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/)
 * [Werebearguy](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
 * [direwolf420](https://forums.terraria.org/index.php?members/direwolf420.123064/)
