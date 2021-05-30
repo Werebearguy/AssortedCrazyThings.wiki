@@ -16,4 +16,41 @@ Current Status: Waiting for tml 1.4
 * Create sprites for Cute Mother Slime -- IN PROGRESS
 
 ## Premature Changelog
-Nothing!
+* REMOVALS
+    * Items
+        * Anomalous Wings
+        * Loot Magnet
+        * Peace Candle in a Balloon
+        * Water Candle in a Balloon
+        * Bipolar Candle in a Balloon
+        * Large Megalodon Tooth
+        * Origami Crane
+        * Origami Hat
+        * Origami Manual
+    * Enemies
+        * Larger variant of Megalodon removed, smaller variant name simplified to 'Megalodon'
+        * Regular variants of Walking Tombstone
+        * Anomalocaris
+        * Giant Anomalocaris
+        * Blood Shark
+        * Juggerllusc
+        * Megashark
+        * Opabinia
+        * Reaver Shark
+        * Reaver Shark Pup
+        * Sawtooth Shark
+        * Sawtooth Shark Pup
+        * Shark Head
+        * Sharkron Pup
+        * Whale Shark
+        * Whale Shark Pup
+        * Crystal Serpent
+        * Toxikarp
+        * Bladetongue
+        * Deep Salamander
+        * Walking Chest
+        * Unfortunate Delver
+        * Zombie Florist
+        * Flying Spider
+    * Bosses
+        * Foldfish
