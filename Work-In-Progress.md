@@ -18,6 +18,7 @@ Current Status: Waiting for tml 1.4
 ## Premature Changelog
 * CHANGES
     * Modified the sprites for the following Items:
+        * Chunky's Eye
         * Companion Soul
         * Desiccated Leather
         * Empowerment Flask
@@ -31,6 +32,7 @@ Current Status: Waiting for tml 1.4
         * Harvester Wings
         * Idol of Decay
         * Loose Dungeon Soul
+        * Meatball's Eye
         * Sigil of Emergency
         * Sigil of Pain Suppression
         * Sigil of Retreat
