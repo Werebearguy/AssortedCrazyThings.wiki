@@ -20,6 +20,8 @@ Current Status: Waiting for tml 1.4
     * Modified the sprites for the following Items:
         * Companion Soul
         * Desiccated Leather
+        * Empowerment Flask
+        * Enhanced Hunter Potion
         * Everburning Candelabra
         * Everburning Candle
         * Everburning Cursed Candle
