@@ -16,9 +16,31 @@ Current Status: Waiting for tml 1.4
 * Create sprites for Cute Mother Slime -- IN PROGRESS
 
 ## Premature Changelog
+* CHANGES
+    * Modified the sprites for the following Items:
+        * Companion Soul
+        * Desiccated Leather
+        * Everburning Candelabra
+        * Everburning Candle
+        * Everburning Cursed Candle
+        * Everburning Shadowflame Candle
+        * Everfrozen Candle
+        * Freed Dungeon Soul
+        * Harvester Wings
+        * Idol of Decay
+        * Loose Dungeon Soul
+        * Sigil of Emergency
+        * Sigil of Pain Suppression
+        * Sigil of Retreat
+        * Sigil of Last Stand
+        * True Legendary Wooden Sword
+    * Modified the sprites for the following Pets:
+        * Companion Soul
+    * Modified the sprites for the following Tiles:
+        * Cute Slime Statue
 * ADDITIONS
     * Placeables
-        * Added several paintings 
+        * Several paintings 
 * REMOVALS
     * Items
         * Anomalous Wings
