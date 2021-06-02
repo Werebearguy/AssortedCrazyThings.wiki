@@ -43,8 +43,16 @@ Current Status: Waiting for tml 1.4
         * Companion Soul
     * Modified the sprites for the following Tiles:
         * Cute Slime Statue
-    * Modified the sprites for the following Enemies:
-        * TODO
+    * Modified the sprites for the following NPCs:
+        * Animated Spell Tome
+        * Animated Tome
+        * Bass
+        * Bloated Bait Thief
+        * Chunky's Eye
+        * Cute Gastropod
+        * Meatball's Eye
+        * Megalodon
+        * Young Harpy
 * ADDITIONS
     * Placeables
         * Several paintings 
@@ -59,7 +67,7 @@ Current Status: Waiting for tml 1.4
         * Origami Crane
         * Origami Hat
         * Origami Manual
-    * Enemies
+    * NPCs
         * Larger variant of Megalodon removed, smaller variant name simplified to 'Megalodon'
         * Regular variants of Walking Tombstone
         * Anomalocaris
@@ -74,6 +82,7 @@ Current Status: Waiting for tml 1.4
         * Sawtooth Shark Pup
         * Shark Head
         * Sharkron Pup
+        * Slimefish
         * Whale Shark
         * Whale Shark Pup
         * Crystal Serpent
