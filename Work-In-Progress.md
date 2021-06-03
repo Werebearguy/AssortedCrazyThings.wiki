@@ -46,8 +46,14 @@ Current Status: Waiting for tml 1.4
         * Companion Soul
         * Cute Gastropod
         * Docile Demon Eye
+        * Lil Wraps
+        * Mini Fishron
         * Observing Eye
+        * Personal Moon
+        * Personal Sun
         * Tiny Twins
+        * Wall Fragments
+        * Young Harpy
     * Modified the sprites for the following Tiles:
         * Cute Slime Statue
     * Modified the sprites for the following NPCs:
@@ -61,6 +67,10 @@ Current Status: Waiting for tml 1.4
         * Megalodon
         * Young Harpy
 * ADDITIONS
+    * Pet Vanity
+        * Added new appearances to several pets, found when using the Costume Suitcase
+            * Personal Moon
+            * Young Harpy
     * Placeables
         * Several paintings 
 * REMOVALS
