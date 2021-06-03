@@ -40,7 +40,14 @@ Current Status: Waiting for tml 1.4
         * Soul Harvester Mask
         * True Legendary Wooden Sword
     * Modified the sprites for the following Pets:
+        * Animated Tome
+        * Baby Ocram
+        * Chunky and Meatball
         * Companion Soul
+        * Cute Gastropod
+        * Docile Demon Eye
+        * Observing Eye
+        * Tiny Twins
     * Modified the sprites for the following Tiles:
         * Cute Slime Statue
     * Modified the sprites for the following NPCs:
