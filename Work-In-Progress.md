@@ -9,6 +9,7 @@ Current Status: Waiting for tml 1.4
 ## To-Do List: direwolf420
 * Water candle recipe change (the dungeon soul one) (low priority) (scrapped probably)
 * Change sand cute slime spawn to all deserts, not just regular one
+* Re-check all hitboxes
 
 ## To-Do List: Werebearguy
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
@@ -53,6 +54,7 @@ Current Status: Waiting for tml 1.4
         * Personal Sun
         * Tiny Twins
         * Wall Fragments
+        * Wyverntail
         * Young Harpy
     * Modified the sprites for the following Tiles:
         * Cute Slime Statue
