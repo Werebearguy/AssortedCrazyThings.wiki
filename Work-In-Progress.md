@@ -65,6 +65,7 @@ Current Status: Waiting for tml 1.4
         * Bloated Bait Thief
         * Chunky's Eye
         * Cute Gastropod
+        * Cute Slime
         * Meatball's Eye
         * Megalodon
         * Young Harpy
@@ -73,6 +74,8 @@ Current Status: Waiting for tml 1.4
         * Added new appearances to several pets, found when using the Costume Suitcase
             * Personal Moon
             * Young Harpy
+            * Bottled Sting Slime (previously separate items)
+            * Wall Fragments
     * Placeables
         * Several paintings 
 * REMOVALS
