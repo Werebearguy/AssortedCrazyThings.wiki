@@ -46,6 +46,7 @@ Current Status: Waiting for tml 1.4
         * Chunky and Meatball
         * Companion Soul
         * Cute Gastropod
+        * Cute Slime
         * Docile Demon Eye
         * Lil Wraps
         * Mini Fishron
@@ -69,6 +70,7 @@ Current Status: Waiting for tml 1.4
         * Meatball's Eye
         * Megalodon
         * Young Harpy
+    * Modified the sprites for most pet buffs
 * ADDITIONS
     * Pet Vanity
         * Added new appearances to several pets, found when using the Costume Suitcase
@@ -78,6 +80,14 @@ Current Status: Waiting for tml 1.4
             * Wall Fragments
     * Placeables
         * Several paintings 
+    * Pets 
+        * Several modded enemies can now be captured as pets
+            * xyz
+        * Several vanilla enemies can now drop new pets
+            * Queen Slime drops Bottled Cute Queen Slime
+            * Empress of Light drops xyz
+        * Several new pets can now be crafted
+            * xyz
 * REMOVALS
     * Items
         * Anomalous Wings
