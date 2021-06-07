@@ -83,11 +83,17 @@ Current Status: Waiting for tml 1.4
             * Young Harpy
             * Bottled Sting Slime (previously separate items)
             * Wall Fragments
+        * New Cute Slime vanity items have been added
+            * Cute Bunny Suit
     * Placeables
         * Several paintings 
+        * Soul Harvester Relic
+        * Soul Harvester Trophy
     * Pets 
         * Several modded enemies can now be captured as pets
             * xyz
+        * Several modded enemies can now drop new pets
+            * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
             * Queen Slime drops Bottled Cute Queen Slime
             * Empress of Light drops xyz
