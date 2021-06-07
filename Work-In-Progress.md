@@ -19,9 +19,11 @@ Current Status: Waiting for tml 1.4
 ## Premature Changelog
 * CHANGES
     * Modified the sprites for the following Items:
+        * Animated Tome
         * Chunky's Eye
         * Companion Soul
         * Desiccated Leather
+        * Docile Demon Eye
         * Empowerment Flask
         * Enhanced Hunter Potion
         * Everburning Candelabra
@@ -34,11 +36,13 @@ Current Status: Waiting for tml 1.4
         * Idol of Decay
         * Loose Dungeon Soul
         * Meatball's Eye
+        * Observing Eye
         * Sigil of Emergency
         * Sigil of Pain Suppression
         * Sigil of Retreat
         * Sigil of Last Stand
         * Soul Harvester Mask
+        * Tiny Twins
         * True Legendary Wooden Sword
     * Modified the sprites for the following Pets:
         * Animated Tome
@@ -54,6 +58,7 @@ Current Status: Waiting for tml 1.4
         * Personal Moon
         * Personal Sun
         * Tiny Twins
+        * True Observing Eye
         * Wall Fragments
         * Wyverntail
         * Young Harpy
