@@ -17,6 +17,8 @@ Current Status: Waiting for tml 1.4
 * Create sprites for Cute Mother Slime -- IN PROGRESS
 
 ## Premature Changelog
+* FIXES
+    * Fixed some pets not being dyeable
 * CHANGES
     * Modified the sprites for the following Items:
         * Animated Tome
