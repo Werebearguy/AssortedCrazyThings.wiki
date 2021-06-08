@@ -97,8 +97,9 @@ Current Status: Waiting for tml 1.4
         * Several vanilla enemies can now drop new pets
             * Queen Slime drops Bottled Cute Queen Slime
             * Empress of Light drops xyz
-        * Several new pets can now be crafted
-            * xyz
+        * Several new pets can now be obtained
+            * Ornery Shrimp
+            * Suspicious Nugget
 * REMOVALS
     * Items
         * Anomalous Wings
