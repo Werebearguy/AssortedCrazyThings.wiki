@@ -19,6 +19,7 @@ Current Status: Waiting for tml 1.4
 ## Premature Changelog
 * FIXES
     * Fixed some pets not being dyeable
+    * Fixed some visual offsets on various UIs
 * CHANGES
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
@@ -102,6 +103,7 @@ Current Status: Waiting for tml 1.4
             * Queen Slime drops Bottled Cute Queen Slime
             * Empress of Light drops xyz
         * Several new pets can now be obtained
+            * Dynamite Carrot
             * Ornery Shrimp
             * Suspicious Nugget
 * REMOVALS
