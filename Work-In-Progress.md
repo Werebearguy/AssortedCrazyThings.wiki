@@ -41,7 +41,6 @@ Current Status: Waiting for tml 1.4
         * Idol of Decay
         * Loose Dungeon Soul
         * Meatball's Eye
-        * Observing Eye
         * Sigil of Emergency
         * Sigil of Pain Suppression
         * Sigil of Retreat
@@ -59,7 +58,6 @@ Current Status: Waiting for tml 1.4
         * Docile Demon Eye
         * Lil Wraps
         * Mini Fishron
-        * Observing Eye
         * Personal Moon
         * Personal Sun
         * Tiny Twins
@@ -98,10 +96,11 @@ Current Status: Waiting for tml 1.4
         * Several modded enemies can now be captured as pets
             * xyz
         * Several modded enemies can now drop new pets
+            * Eye of Cthulhu drops TBD
             * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
-            * Queen Slime drops Bottled Cute Queen Slime
-            * Empress of Light drops xyz
+            * Queen Slime drops TBD (currently Bottled Cute Queen Slime)
+            * Empress of Light drops TBD
         * Several new pets can now be obtained
             * Dynamite Carrot
             * Ornery Shrimp
@@ -114,6 +113,7 @@ Current Status: Waiting for tml 1.4
         * Water Candle in a Balloon
         * Bipolar Candle in a Balloon
         * Large Megalodon Tooth
+        * Observing Eye
         * Origami Crane
         * Origami Hat
         * Origami Manual
