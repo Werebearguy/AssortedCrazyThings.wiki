@@ -22,6 +22,8 @@ Current Status: Waiting for tml 1.4
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
     * Changed recipes of Juicy Vertebrae and Sleeping Ichor Sticker
+    * Changed Walking Tombstones to spawn in the Graveyard biome
+    * Changed Bottled Cute Princess Slime to drop from King Slime
     * Modified the sprites for the following Items:
         * Animated Tome
         * Chunky's Eye
@@ -79,6 +81,8 @@ Current Status: Waiting for tml 1.4
         * Young Harpy
     * Modified the sprites for most pet buffs
 * ADDITIONS
+    * Consumables
+        * Soul Harvester Treasure Bag
     * Pet Vanity
         * Added new appearances to several pets, found when using the Costume Suitcase
             * Personal Moon
@@ -95,10 +99,10 @@ Current Status: Waiting for tml 1.4
         * Several modded enemies can now be captured as pets
             * xyz
         * Several modded enemies can now drop new pets
-            * Eye of Cthulhu drops TBD
+            * Eye of Cthulhu drops Bottle of Restless Eyes
             * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
-            * Queen Slime drops TBD (currently Bottled Cute Queen Slime)
+            * Queen Slime drops Bottle of Assorted Fairies and Bottled Cute Queen Slime
             * Empress of Light drops TBD
         * Several new pets can now be obtained
             * Dynamite Carrot
