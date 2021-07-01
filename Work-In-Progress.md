@@ -9,6 +9,7 @@ Current Status: Waiting for tml 1.4
 
 ## To-Do List: direwolf420
 * Change sand cute slime spawn to all deserts, not just regular one
+* Add hit effects for all enemies
 * Re-check all hitboxes
 
 ## To-Do List: Werebearguy
@@ -66,6 +67,7 @@ Current Status: Waiting for tml 1.4
         * Wall Fragments
         * Wyverntail
         * Young Harpy
+        * All slimes
     * Modified the sprites for the following Tiles:
         * Cute Slime Statue
     * Modified the sprites for the following NPCs:
@@ -73,14 +75,16 @@ Current Status: Waiting for tml 1.4
         * Animated Tome
         * Bass
         * Bloated Bait Thief
-        * Chunky's Eye
         * Cute Gastropod
         * Cute Slime
         * Meatball's Eye
         * Megalodon
         * Young Harpy
+        * All slimes
     * Modified the sprites for most pet buffs
 * ADDITIONS
+    * General
+        * New config that lets you control content added by this mod
     * Consumables
         * Soul Harvester Treasure Bag
     * Pet Vanity
