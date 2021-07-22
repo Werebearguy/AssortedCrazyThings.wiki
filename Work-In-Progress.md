@@ -40,6 +40,7 @@ Current Status: Waiting for tml 1.4
         * Everfrozen Candle
         * Freed Dungeon Soul
         * Harvester Wings
+        * Harvester Armor Set
         * Idol of Decay
         * Loose Dungeon Soul
         * Meatball's Eye
@@ -106,8 +107,8 @@ Current Status: Waiting for tml 1.4
             * Eye of Cthulhu drops Bottle of Restless Eyes
             * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
-            * Queen Slime drops Bottle of Assorted Fairies and Bottled Cute Queen Slime
-            * Empress of Light drops TBD
+            * Queen Slime drops Playful Slimelings and Bottled Cute Queen Slime
+            * Empress of Light drops Bottle of Assorted Fairies
         * Several new pets can now be obtained
             * Dynamite Carrot
             * Ornery Shrimp
