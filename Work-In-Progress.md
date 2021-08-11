@@ -25,6 +25,8 @@ Current Status: Waiting for tml 1.4
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
     * Changed recipes of Juicy Vertebrae and Sleeping Ichor Sticker
+    * Changed recipes of Everburning Candle, Everburning Cursed Candle, Everburning Shadowflame Candle, and Everfrozen Candle
+    * Changed recipe of Star Forge
     * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
     * Buffed projectile damage of True Legendary Wooden Sword
