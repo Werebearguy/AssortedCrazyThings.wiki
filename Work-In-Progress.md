@@ -6,10 +6,12 @@ Current Status: Waiting for tml 1.4
 ## To-Do List: Both
 * Revisit rarity for every item
 * Revisit recipes for every item
+* Journey sacrifices for every item
 
 ## To-Do List: direwolf420
 * Change sand cute slime spawn to all deserts, not just regular one
 * Add hit effects for all enemies
+* Vanity balloon rework
 * Re-check all hitboxes
 
 ## To-Do List: Werebearguy
@@ -25,6 +27,7 @@ Current Status: Waiting for tml 1.4
     * Changed recipes of Juicy Vertebrae and Sleeping Ichor Sticker
     * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
+    * Buffed projectile damage of True Legendary Wooden Sword
     * Modified the sprites for the following Items:
         * Animated Tome
         * Chunky's Eye
@@ -42,6 +45,7 @@ Current Status: Waiting for tml 1.4
         * Harvester Wings
         * Harvester Armor Set
         * Idol of Decay
+        * Legendary Wooden Sword
         * Loose Dungeon Soul
         * Meatball's Eye
         * Sigil of Emergency
