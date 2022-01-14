@@ -59,6 +59,7 @@ Current Status: Waiting for tml 1.4
         * True Legendary Wooden Sword
     * Modified the sprites for the following Pets:
         * Animated Tome
+        * Baby Antlion
         * Baby Ocram
         * Chunky and Meatball
         * Companion Soul
@@ -96,6 +97,7 @@ Current Status: Waiting for tml 1.4
         * Soul Harvester Treasure Bag
     * Pet Vanity
         * Added new appearances to several pets, found when using the Costume Suitcase
+            * Baby Antlion
             * Personal Moon
             * Young Harpy
             * Bottled Sting Slime (previously separate items)
@@ -107,16 +109,23 @@ Current Status: Waiting for tml 1.4
         * Soul Harvester Relic
         * Soul Harvester Trophy
     * Pets 
+        * //TODO Failure Slime
         * Several modded enemies can now be captured as pets
             * xyz
         * Several modded enemies can now drop new pets
-            * Eye of Cthulhu drops Bottle of Restless Eyes
             * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
-            * Queen Slime drops Playful Slimelings and Bottled Cute Queen Slime
+            * Lamias drop Shaking Snake Pot
+            * Betsy drops Parasite Container
             * Empress of Light drops Bottle of Assorted Fairies
+            * Eye of Cthulhu drops Bottle of Restless Eyes
+            * Queen Slime drops Playful Slimelings and Bottled Cute Queen Slime
         * Several new pets can now be obtained
+            * Archaic Storage Device
+            * Godly Torch
+            * K-II Meter
             * Dynamite Carrot
+            * Odd Mechanical Device
             * Ornery Shrimp
             * Suspicious Nugget
 * REMOVALS
