@@ -30,8 +30,10 @@ Current Status: Waiting for tml 1.4
     * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
     * Buffed projectile damage of True Legendary Wooden Sword
+    * Buffed Breath of Spazmatism damage
     * Modified the sprites for the following Items:
         * Animated Tome
+        * Breath of Spazmatism
         * Chunky's Eye
         * Companion Soul
         * Desiccated Leather
@@ -43,6 +45,8 @@ Current Status: Waiting for tml 1.4
         * Everburning Cursed Candle
         * Everburning Shadowflame Candle
         * Everfrozen Candle
+        * Everglow Lantern
+        * Everhallowed Lantern
         * Freed Dungeon Soul
         * Harvester Wings
         * Harvester Armor Set
@@ -50,6 +54,7 @@ Current Status: Waiting for tml 1.4
         * Legendary Wooden Sword
         * Loose Dungeon Soul
         * Meatball's Eye
+        * Sight of Retinazer
         * Sigil of Emergency
         * Sigil of Pain Suppression
         * Sigil of Retreat
@@ -105,9 +110,10 @@ Current Status: Waiting for tml 1.4
         * New Cute Slime vanity items have been added
             * Cute Bunny Suit
     * Placeables
-        * Several paintings 
+        * Several paintings
         * Soul Harvester Relic
         * Soul Harvester Trophy
+        * Star Rod
     * Pets 
         * //TODO Failure Slime
         * Several modded enemies can now be captured as pets
