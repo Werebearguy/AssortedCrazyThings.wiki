@@ -12,8 +12,8 @@
 * Heavy Laser Drone Components
 * Missile Drone Components
 * Shield Drone Components
-* When used, unlocks this drone type for the [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller). Can't be crafted or used again if already unlocked
-* Recipe: Crafted via Hand with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#drone-parts) x1
+* When used, unlocks this drone type for the [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#drone-controller). Can't be crafted or used again if already unlocked
+* Recipe: Crafted via Hand with [Drone Parts](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials#drone-parts) x1
 
 ### Empowerment Flask
 ![EmpowermentFlask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/EmpowermentFlask.png)
@@ -23,7 +23,7 @@
 	* Master Ninja Gear doesn't prevent it, but Titanium armor will
 * (Summon damage only increases marginally)
 * 2 Minute Duration
-* Recipe: Crafted via Alchemy with Bottled Water x1 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x3 + Bone x10
+* Recipe: Crafted via Alchemy with Bottled Water x1 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials#freed-dungeon-soul) x3 + Bone x10
 
 ***
 
@@ -36,7 +36,7 @@
 * Range is the same as the [Radar](https://terraria.gamepedia.com/Radar) accessory 
 * Arrow is red when there is no direct line of sight between the NPC and the player, green otherwise
 * 5 Minute Duration
-* Recipe: Crafted via Alchemy with Hunter Potion x1 + Pixie Dust x1 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x1
+* Recipe: Crafted via Alchemy with Hunter Potion x1 + Pixie Dust x1 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials#freed-dungeon-soul) x1
 
 ***
 ### Jellied Ale
