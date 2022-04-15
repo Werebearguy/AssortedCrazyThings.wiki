@@ -7,7 +7,7 @@ Cute Slimes can wear accessories and hats, just like you. These worn items will 
 Note: As of update v1.3, your previous costume is now reset when you first start the game. This is due to the new system we have in place for storing and selecting the accessories. Any old items still present from the old system can be crafted into their proper current version.
 
 ### How to use:
-* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#knitting-set) x1
+* Craft any of the below Cute Vanity items at a Loom using [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials#knitting-set) x1
 * Have a Bottled Cute Slime equipped in your pet slot and visible (make sure the eye icon is lit up)
 * Cute Slimes have four available slots; Head, Body, Hand, and Accessory
 	* Only one item per slot can be equipped
@@ -95,13 +95,13 @@ Note: As of update v1.3, your previous costume is now reset when you first start
 
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
-There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) page, can have their visual appearance altered with the use of the Costume Suitcase item (Alternatively, use the [Costume Dresser tile](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#costume-dresser)). This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
+There are some pets that have various appearance differences, such as the Docile Demon Eye, Cursed Skull and Young Wyvern. These pets, which are labeled on the [Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets) page, can have their visual appearance altered with the use of the Costume Suitcase item (Alternatively, use the [Costume Dresser tile](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Placeable#costume-dresser)). This allows for greater customization of your companion. Unlike the Cute Slime vanity, these appearance changes are simply that; visual changes to the entire sprite rather than bits and pieces.
 
 Major credit goes out to the developers of the [Ammobox+ mod](https://forums.terraria.org/index.php?threads/ammobox.72004/) for providing assistance in creating the selector code.
 
 ### How to use:
 * Craft the Costume Suitcase at any Anvil with Silk x50 + Iron Bar x10 ![VanitySelector](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/VanitySelector.png)
-* Bring out your eligible pet (See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets) to know which are eligible)
+* Bring out your eligible pet (See [Items: Pets](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets) to know which are eligible)
 * Place the Costume Suitcase on your hotbar
 * Hold Left Click (Pet) or Right click (Light Pet), and mouse over the skin you wish to use for your pet
 * Let go of the Mouse Button while hovering over or close to the appearance you want to apply it
