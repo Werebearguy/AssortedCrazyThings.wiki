@@ -10,7 +10,7 @@ Current Status: Waiting for tml 1.4
 
 ## To-Do List: direwolf420
 * Change sand cute slime spawn to all deserts, not just regular one
-* Add hit effects for all enemies
+* Add hit effects for all enemies (finished slimes alraedy)
 * Vanity balloon rework
 * Re-check all hitboxes
 
@@ -21,6 +21,7 @@ Current Status: Waiting for tml 1.4
 * FIXES
     * Fixed some pets not being dyeable
     * Fixed some visual offsets on various UIs
+    * Fixed Wandering Eye variants not dropping loot
 * CHANGES
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
@@ -98,6 +99,7 @@ Current Status: Waiting for tml 1.4
 * ADDITIONS
     * General
         * New config that lets you control content added by this mod
+        * Support for the bestiary
     * Consumables
         * Soul Harvester Treasure Bag
     * Pet Vanity
@@ -110,14 +112,11 @@ Current Status: Waiting for tml 1.4
         * New Cute Slime vanity items have been added
             * Cute Bunny Suit
     * Placeables
-        * Several paintings
+        * 4 Paintings: "Fields of Joy", "A Study of Slate", "The Portrait", and "SCP-3515"
         * Soul Harvester Relic
         * Soul Harvester Trophy
         * Star Rod
     * Pets 
-        * //TODO Failure Slime
-        * Several modded enemies can now be captured as pets
-            * xyz
         * Several modded enemies can now drop new pets
             * Soul Harvester drops Stubborn Bird Soul in Master Mode
         * Several vanilla enemies can now drop new pets
