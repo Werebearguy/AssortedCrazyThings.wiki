@@ -19,7 +19,7 @@
 ![DroneController](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/DroneController.png)
 * Summons a friendly Drone to support or fight for you
 * Right click to pick from available drones
-* Defeat The Destroyer to unlock [more drones](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components)
+* Defeat The Destroyer to unlock [more drones](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#drone-components)
 * Holding the item improves the Drones' supportive and offensive abilities
 * Recipe: Crafted at any Hardmode Anvil with Hallowed Bar x1 + Switch x2 + Wire x10
 
@@ -73,8 +73,8 @@
 	* Might : Post-Destroyer, highest damage and knockback
 	* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-* Additional Bonus: Wearing the [Soul Savior Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
-* Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
+* Additional Bonus: Wearing the [Soul Savior Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
+* Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
 
 ***
 
@@ -182,4 +182,3 @@
 	* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
 
 ***
-	
