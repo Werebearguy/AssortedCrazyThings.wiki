@@ -21,8 +21,8 @@ Major and minor bugfixes, and an update to newest Boss Checklist version
 May 28, 2020 (1.3.1.1)
 ------------
 Tweaks to things we forgot to include in the previous version
-* Spazmatism pet from [Tiny Twins](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-twins) will now be much closer to the player to resemble the original
-* All drones summoned by [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller) are now worth 1 minion slot (Missile and Heavy were 2 previously)
+* Spazmatism pet from [Tiny Twins](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#tiny-twins) will now be much closer to the player to resemble the original
+* All drones summoned by [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#drone-controller) are now worth 1 minion slot (Missile and Heavy were 2 previously)
 
 ------------
 May 15, 2020 (1.3.1)
@@ -66,35 +66,35 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
     * Everburning Candle (and its counterparts) now only apply with 20% chance (guaranteed before)
 * ADDITIONS:
     * Weapons
-        * [Magic Slime Sling](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#magic-slime-sling)
+        * [Magic Slime Sling](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#magic-slime-sling)
             * Earlygame summoner weapon, summons up to three (more with additional minion slots) short lived magic slimes when the magic gel hits something. Can only be used horizontally
-        * [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#drone-controller)
+        * [Drone Controller](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#drone-controller)
             * Command an army of drones, aiding you in battle both offensively and defensively
                 * Basic Laser Drone
                 * Heavy Laser Drone
                 * Missile Drone
                 * Healing Drone
                 * Shield Drone
-            * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#drone-components) and then crafting the wanted drone type unlockable
+            * Unlock them by defeating The Destroyer for [Drone Components](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#drone-components) and then crafting the wanted drone type unlockable
     * Enemies
         * Cute Slimes can sometimes carry items that get dropped when killed or cought
     * Pets
         * Several vanilla enemies can now drop new pets
-            * [Tiny Eater of Worlds](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-eater-of-worlds)
-            * [Tiny Destroyer](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#tiny-destroyer)
+            * [Tiny Eater of Worlds](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#tiny-eater-of-worlds)
+            * [Tiny Destroyer](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#tiny-destroyer)
         * Several modded enemies can now be captured as pets 
-            * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#animated-tome)
+            * [Animated Tome](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#animated-tome)
     * Pet Vanity
-        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
+        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pet-Vanity#available-items) have been added
             * Cute Top Hat
             * The staff got a new type: 'Magic'
     * Tiles
-        * [Cute Slime Statue](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#cute-slime-statue)
+        * [Cute Slime Statue](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Placeable#cute-slime-statue)
             * Spawns all the forest biome cute slimes, not catchable
-        * [Wyvern Campfire](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#wyvern-campfire)
+        * [Wyvern Campfire](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Placeable#wyvern-campfire)
             * Keeps wyverns away and negates knockback from harpy feathers
-        * [Costume Dresser](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Placeable#costume-dresser)
-            * Works like the [Costume Suitcase](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#how-to-use-1), saves an inventory slot
+        * [Costume Dresser](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Placeable#costume-dresser)
+            * Works like the [Costume Suitcase](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pet-Vanity#how-to-use-1), saves an inventory slot
 * REMOVALS:
     * Removed deprecated Pet Vanity items that only vary in color
     * Removed summoning items of legacy appearance Cute Slimes  
@@ -102,7 +102,7 @@ Updated to tModLoader 0.11! Contains a few bugfixes, sprite touch-ups and some n
 * MISC:
     * Cute Slimes now show up as "rare creatures"
     * Soul Harvester
-        * You can now use [Loose Dungeon Souls](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#loose-dungeon-soul) while he is alive to spawn them for the Soul Harvester to eat
+        * You can now use [Loose Dungeon Souls](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials#loose-dungeon-soul) while he is alive to spawn them for the Soul Harvester to eat
         * Statue summoned NPCs don't drop souls
         * Some loot (accessories and souls) drops more the more players are present during the fight
 
@@ -130,7 +130,7 @@ Huge update dedicated to pets, and a whole bunch of bugfixes
 
 * CHANGES
     * Cute Slimes' sprites have been rounded out a bit, and given a better animation
-    * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity) for more information)
+    * Cute Slimes' Vanity system has been reworked, your current costume will be reset (See [Items: Pet Vanity](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pet-Vanity) for more information)
     * Cute Slimes are now disabled from spawning naturally per default. You can now get them to spawn (or increase their spawn rate) by using the Jellied Ale potion (See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information)
     * Resprited Megalodon-related enemies and pets
     * Reworked Slime Handler Knapsack (See ADDITIONS)
@@ -147,45 +147,45 @@ variant
 
 * ADDITIONS
     * Accessories
-        * Added [consolation prizes](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#consolation)
+        * Added [consolation prizes](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Accessories#consolation)
             * Awarded after losing to a vanilla boss 5 times in a row
             * 15% reduced damage taken from the boss
             * Immunity to its debuffs while the boss is alive
             * After you beat the boss, the accessory disappears from your inventory, regardless if you had it equipped or not
-        * Added [Crazy Bundle of Assorted Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#crazy-bundle-of-assorted-balloons)
+        * Added [Crazy Bundle of Assorted Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Accessories#crazy-bundle-of-assorted-balloons)
     * Pet Vanity
-        * Added [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
-        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pet-Vanity#available-items) have been added
+        * Added [Knitting Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Materials), a crafting component for (almost) all Cute Slime vanity items, craftable with 15 Silk at a Loom
+        * New [Cute Slime vanity items](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pet-Vanity#available-items) have been added
             * Cute Bunny Ears
             * Cute Knight's Breastplate
             * Cute Swallowed Key
             * The following got new colors to choose from: Hair Bow, Bow, Mittens, Kitchen Knife, Knight's Helmet, Knight's Shield, Knight's Sword, Paladin's Mace, Spartan's Spear
     * Pets
-        * [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#cute-slime) roster has been increased
+        * [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#cute-slime) roster has been increased
             * Corrupt, Crimson, Dungeon, Ice, Illuminant, Jungle, Lava, Princess, Sand and Toxic
-            * Spawn conditions can be found [here](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes)
-        * [Ocean Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
+            * Spawn conditions can be found [here](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs;-Common-Entities#cute-slimes)
+        * [Ocean Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs;-Common-Entities#ocean-slime) now spawns in four variants; Blue, Shark, Squid, and Jellyfish
             * Captured Ocean Slime can change between these four appearances with a Costume Suitcase
         * Several vanilla enemies can now drop new pets
-            * [All vanilla bosses](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#dropped-by-bosses) except Eater of Worlds, The Destroyer, and DD2 Event ones
-            * [Baby Antlion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#baby-antlion)
+            * [All vanilla bosses](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#dropped-by-bosses) except Eater of Worlds, The Destroyer, and DD2 Event ones
+            * [Baby Antlion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#baby-antlion)
         * Several new pets can now be crafted 
-            * [Drumstick Elemental](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#drumstick-elemental)
-            * [Possessed Goldfish](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#possessed-goldfish)
+            * [Drumstick Elemental](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#drumstick-elemental)
+            * [Possessed Goldfish](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#possessed-goldfish)
     * Consumables
-        * Added [Enhanced Hunter Potion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#enhanced-hunter-potion)
+        * Added [Enhanced Hunter Potion](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#enhanced-hunter-potion)
             * Does everything the regular Hunter Potion does, but better
             * Shows enemies outside of your screen via an indicator
-        * Added [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
+        * Added [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#jellied-ale)
             * Increases the spawn rate of Cute Slimes
-            * (See [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#cute-slimes) for more information)
+            * (See [NPCs: Common Entities](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs;-Common-Entities#cute-slimes) for more information)
     * Weapons
-        * [Slime Handler Knapsack](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#slime-handlers-knapsack) got an upgrade
+        * [Slime Handler Knapsack](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#slime-handlers-knapsack) got an upgrade
             * Similar to Everhallowed Lantern, it gives you the option to summon three types of minions:
 Regular, Assorted, and Spiked Slimes
             * Assorted Slimes are an assortment of this mods' slimes, including Joyous Slime, Meatball and new ones
             * Spiked Slimes are unlocked after you beat Plantera; They are stronger and shoot spikes that do additional damage, which makes them especially useful during invasions
-        * Added [Plague of Toads](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#plague-of-toads)
+        * Added [Plague of Toads](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#plague-of-toads)
             * Similar to Crimson or Nimbus Rod
             * Much weaker but can be obtained early
 
@@ -206,7 +206,7 @@ Regular, Assorted, and Spiked Slimes
         * Hovering over the Dungeon Souls and the Soul Harvester shows additional information
         * Soul Harvester's eating process can now be interrupted by catching the eaten soul in time
     * Hovering over Chunky's/Meatball's Eye tells you to catch it with a net
-    * Added compatibility with Terraria Overhaul Mod to have the [Extendo-Net](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Tools#extendo-net) appear on the Quick Use selection
+    * Added compatibility with Terraria Overhaul Mod to have the [Extendo-Net](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Tools#extendo-net) appear on the Quick Use selection
 
 -------------
 Mar 08, 2019 (1.2.3.0)
