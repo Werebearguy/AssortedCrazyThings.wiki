@@ -51,7 +51,7 @@
 
 * Post-Golem enemy that has a vicious attack
 * Drops Emerald upon defeat
-* Has a chance to drop [Baby Ocram](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#baby-ocram)
+* Has a chance to drop [Baby Ocram](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#baby-ocram)
 
 ***
 
@@ -216,7 +216,7 @@
 * A flying tome
 * Drops Book
 * Can be captured with a Bug Net
-* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#foldfish)
+* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs;-Boss-Entities#foldfish)
 
 ***
 
@@ -242,7 +242,7 @@
 ![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantAnomalocaris.png)
 
 * A larger Anomalocaris 
-* Rarely drops [Anomalous Wings](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#anomalous-wings)
+* Rarely drops [Anomalous Wings](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Accessories#anomalous-wings)
 
 ***
 
@@ -258,7 +258,7 @@
 ![LittleMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/LittleMegalodon.png)
 
 * A large Shark that acts as a deterrent for the ocean waters
-* Drops [Small Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#mini-megalodon) upon defeat
+* Drops [Small Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#mini-megalodon) upon defeat
 * Deals high damage, swim with caution
 
 ***
@@ -267,7 +267,7 @@
 ![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megalodon.png)
 
 * A massive Shark that really doesn't like you in its water
-* Drops [Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Pets#megalodon) upon defeat
+* Drops [Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#megalodon) upon defeat
 * Deals incredibly high damage, swim with extreme caution
 
 ***
@@ -468,7 +468,7 @@
 * Just like their counterparts, they can carry items inside them. When killed or caught, you will receive this item
 * Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
 * See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
-* Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Consumables#jellied-ale)
+* Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#jellied-ale)
 * No, they don't spawn during Slime Rain Event or the King Slime fight
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
