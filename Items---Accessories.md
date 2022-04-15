@@ -4,19 +4,19 @@
 ![AnomalousWings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/AnomalousWings.png)
 * In water: Acts like Flippers, allows uninhibited movement through liquid
 * Out of water: Allows for slowfall
-* Source: Rare drop from [Giant Anomalocaris](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Common-Entities#giant-anomalocaris)
+* Source: Rare drop from [Giant Anomalocaris](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs---Common-Entities#giant-anomalocaris)
 
 ***
 
 ### Sigil of Emergency
 ![SigilOfEmergency](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfEmergency.png)
 * Summons a temporary minion to help you upon reaching critical health
-	* Minion is twice as strong as the minion spawned by the [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Weapons#everglow-lantern) weapon
+	* Minion is twice as strong as the minion spawned by the [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Weapons#everglow-lantern) weapon
 	* This accessory can only create one temporary minion at a time
 	* Temporary minion despawns after ten seconds of taking no damage
 * Increases your max number of minions
 	* +1 Minion slot
-* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#soul-harvester)
+* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs---Boss-Entities#soul-harvester)
 
 ***
 
@@ -28,7 +28,7 @@
 * Has a ten minute cooldown
 	* Cooldown ticks down even when not worn or worn in the vanity slot
 	* Remaining cooldown in minutes can be seen in the tooltip
-* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#soul-harvester)
+* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs---Boss-Entities#soul-harvester)
 
 ***
 
@@ -39,7 +39,7 @@
 * Has a ten minute cooldown
 	* Cooldown ticks down even when not worn or worn in the vanity slot
 	* Remaining cooldown in minutes can be seen in the tooltip
-* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs:-Boss-Entities#soul-harvester)
+* Source: Rare drop from [Soul Harvester](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs---Boss-Entities#soul-harvester)
 
 ***
 
@@ -98,7 +98,7 @@
 * Increases your max number of minions
 	* +1 Minion Slot
 * 5% increased summon damage
-* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#freed-dungeon-soul) x10 + [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Materials#desiccated-leather) x2
+* Crafted at any Hardmode Anvil with Bone x25 + Soul of Flight x10 + [Freed Dungeon Soul](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Materials#freed-dungeon-soul) x10 + [Desiccated Leather](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Materials#desiccated-leather) x2
 
 ***
 	
@@ -207,7 +207,7 @@
 * Increased mana regeneration and jump height 
 	* Effect does not stack with Star in a Bottle
 * Glows in the dark
-* Recipe: Crafted at a Tinkerer's Workbench with [Massive Bundle of Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#massive-bundle-of-balloons) x1 + [Bipolar Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#bipolar-candle-in-a-balloon) x1 + [Star Wisp Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#star-wisp-balloon) x1 + [Cobballoon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#cobballoon) x1 + [Retinazer Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#retinazer-eye-lloon) x1 + [Spazmatism Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#spazmatism-eye-lloon) x1 + Bundled Party Balloons x1 + Balloon Animal x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Massive Bundle of Balloons](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#massive-bundle-of-balloons) x1 + [Bipolar Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#bipolar-candle-in-a-balloon) x1 + [Star Wisp Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#star-wisp-balloon) x1 + [Cobballoon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#cobballoon) x1 + [Retinazer Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#retinazer-eye-lloon) x1 + [Spazmatism Eye-lloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#spazmatism-eye-lloon) x1 + Bundled Party Balloons x1 + Balloon Animal x1
 
 ***
 
@@ -216,7 +216,7 @@
 * Increased enemy spawn rate, reduced enemy spawn rate, and increases jump height
 	* Jump height is equal to Shiny Red Balloon
 	* Both spawn rates cancel each other out by design
-* Recipe: Crafted at a Tinkerer's Workbench with [Water Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#water-candle-in-a-balloon) x1 + [Peace Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#peace-candle-in-a-balloon) x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Water Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#water-candle-in-a-balloon) x1 + [Peace Candle in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#peace-candle-in-a-balloon) x1
 
 ***
 
@@ -224,7 +224,7 @@
 ![EverburningCandelabra](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCandelabra.png)
 * Applies various forms of fire damage to all attacks
 	* Inflicts the following debuffs: On Fire, Cursed Inferno, Shadowflame, and Frostburn
-* Recipe: Crafted at a Tinkerer's Workbench with [Everburning Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-candle) x1 + [Everburning Cursed Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-cursed-candle) x1 + [Everburning Shadow Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everburning-shadowflame-candle) x1 + [Everfrozen Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#everfrozen-candle) x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Everburning Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#everburning-candle) x1 + [Everburning Cursed Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#everburning-cursed-candle) x1 + [Everburning Shadow Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#everburning-shadowflame-candle) x1 + [Everfrozen Candle](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#everfrozen-candle) x1
 
 ***
 
@@ -235,7 +235,7 @@
 * Negates fall damage and increases jump height
 	* Jump height is equal to Shiny Red Balloon
 * Spawns a Bee when hurt
-* Recipe: Crafted at a Tinkerer's Workbench with Bundle of Balloons x1 + Honey Balloon x1 + Fart in a Balloon x1 + Sharkron Balloon x1 + Lucky Horseshoe x1 + [Bottled Dreams](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#bottled-dreams) x1
+* Recipe: Crafted at a Tinkerer's Workbench with Bundle of Balloons x1 + Honey Balloon x1 + Fart in a Balloon x1 + Sharkron Balloon x1 + Lucky Horseshoe x1 + [Bottled Dreams](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#bottled-dreams) x1
 
 ***
 	
@@ -246,7 +246,7 @@
 	* Will activate Pain Suppression before Retreat
 	* Shows both cooldowns separately in tooltip
 	* Shares a cooldown with the materials used to create this accessory
-* Recipe: Crafted at a Tinkerer's Workbench with [Sigil of Pain Suppression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-pain-suppression) x1 + [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#sigil-of-retreat) x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Sigil of Pain Suppression](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#sigil-of-pain-suppression) x1 + [Sigil of Retreat](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#sigil-of-retreat) x1
 
 ***
 	
@@ -256,7 +256,7 @@
 	* Jump height is equal to Shiny Red Balloon
 	* Effect does not stack with Star in a Bottle
 * Glows in the dark
-* Recipe: Crafted at a Tinkerer's Workbench with [Star in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#star-in-a-balloon) x1 + [Wisp in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items:-Accessories#wisp-in-a-balloon) x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Star in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#star-in-a-balloon) x1 + [Wisp in a Balloon](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items---Accessories#wisp-in-a-balloon) x1
 
 ***
 
