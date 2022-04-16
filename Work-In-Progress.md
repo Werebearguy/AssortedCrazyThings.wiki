@@ -22,11 +22,13 @@ Current Status: release on 1.4-preview soon(tm)
     * Fixed some visual offsets on various UIs
     * Fixed Wandering Eye variants not dropping loot
 * CHANGES
+    * Reworked the Soul Harvester encounter
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
     * Changed recipes of Juicy Vertebrae and Sleeping Ichor Sticker
     * Changed recipes of Everburning Candle, Everburning Cursed Candle, Everburning Shadowflame Candle, and Everfrozen Candle
     * Changed recipe of Star Forge
+    * Changed Idol of Decay to unconsumable, and obtainment method
     * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
     * Buffed projectile damage of True Legendary Wooden Sword
