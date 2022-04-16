@@ -21,6 +21,7 @@ Current Status: release on 1.4-preview soon(tm)
     * Fixed some visual offsets on various UIs
     * Fixed Wandering Eye variants not dropping loot
 * CHANGES
+    * Updated to work on tModLoader 1.4, alongside latest Journey's End content
     * Reworked the Soul Harvester encounter
     * Changed Fairy Slime and previously hostile Cute Slimes to be friendly
     * Changed Young Harpy, Cute Gastropod, Joyous Slime, Fairy Slime, and Cute Slimes to not get hurt by enemies
