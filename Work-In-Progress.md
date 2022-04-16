@@ -31,6 +31,8 @@ Current Status: release on 1.4-preview soon(tm)
     * Changed Idol of Decay to unconsumable, and obtainment method
     * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
+    * Changed rarities for all items
+    * Changed sell prices for some items
     * Buffed projectile damage of True Legendary Wooden Sword
     * Buffed Breath of Spazmatism damage
     * Modified the sprites for the following Items:
@@ -101,6 +103,7 @@ Current Status: release on 1.4-preview soon(tm)
     * General
         * New config that lets you control content added by this mod
         * Support for the bestiary
+        * Support for Journey Mode research
     * Consumables
         * Soul Harvester Treasure Bag
     * Pet Vanity
