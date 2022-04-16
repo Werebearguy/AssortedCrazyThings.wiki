@@ -2,6 +2,8 @@
 
 ![Icon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/icon.png)
 
+===THE WIKI IS CURRENTLY OUTDATED AS WE DO OUR BEST TO UPDATE IT TO 1.4 CONTENT AS FAST AS POSSIBLE===
+
 As the namesake implies, this mod adds an assortment of things that spice up the game!
 
 Many of the enemies are simply flavor additions to the vanilla experience, including recolors of the vanilla Demon Eye NPCs so that each shape and form has a green and purple variant. However, this mod also includes fierce new monsters such as the Spawn of Ocram, cute new enemies such as the Cute Slimes, and a great deal of interesting creatures that strive to fit in the vanilla game experience. Not every enemy is simply a vanilla recolor though; some enemies have custom code which gives them unique traits, such as Demon Eyes that shoot lasers, stone soldiers and walking tombstones that drop items based on their appearance, and mini bosses with custom attacks and patterns!
