@@ -4,8 +4,7 @@ This is basically where we will say what we're working on.
 Current Status: release on 1.4-preview soon(tm)
 
 ## To-Do List: Both
-* Revisit rarity for every item
-* Journey sacrifices for every item
+* Nothing
 
 ## To-Do List: direwolf420
 * Change sand cute slime spawn to all deserts, not just regular one
@@ -29,10 +28,11 @@ Current Status: release on 1.4-preview soon(tm)
     * Changed recipes of Everburning Candle, Everburning Cursed Candle, Everburning Shadowflame Candle, and Everfrozen Candle
     * Changed recipe of Star Forge
     * Changed Idol of Decay to unconsumable, and obtainment method
-    * Changed Walking Tombstones to spawn in the Graveyard biome
     * Changed Bottled Cute Princess Slime to drop from King Slime
+    * Changed Plague of Toads cloud to stack with Crimson Rod cloud
     * Changed rarities for all items
     * Changed sell prices for some items
+    * Changed Walking Tombstones to spawn in the Graveyard biome
     * Buffed projectile damage of True Legendary Wooden Sword
     * Buffed Breath of Spazmatism damage
     * Modified the sprites for the following Items:
