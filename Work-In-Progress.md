@@ -1,11 +1,10 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Waiting for tml 1.4
+Current Status: release on 1.4-preview soon(tm)
 
 ## To-Do List: Both
 * Revisit rarity for every item
-* Revisit recipes for every item
 * Journey sacrifices for every item
 
 ## To-Do List: direwolf420
@@ -133,6 +132,8 @@ Current Status: Waiting for tml 1.4
             * Odd Mechanical Device
             * Ornery Shrimp
             * Suspicious Nugget
+    * Weapons
+        *  Satchel of Goodies
 * REMOVALS
     * Items
         * Anomalous Wings
