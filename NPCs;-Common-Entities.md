@@ -63,6 +63,16 @@
 
 ***
 
+### Wandering Eye
+![DemonEyeWandering](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeWandering.png)
+
+* Various additional skins for the Wandering Eye enemies
+
+***
+
+## Graveyard
+
+
 ### Walking Tombstone
 ![WalkingTombstone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingTombstone.png)
 
@@ -71,14 +81,6 @@
 * Does not harm the player
 
 ***
-
-### Wandering Eye
-![DemonEyeWandering](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DemonEyeWandering.png)
-
-* Various additional skins for the Wandering Eye enemies
-
-***
-
 
 ## Town
 
