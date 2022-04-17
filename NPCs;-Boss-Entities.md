@@ -8,7 +8,7 @@ Once it gorges itself on enough souls, you become the next main course. The boss
 
 * Soul Harvester loot table:
     * 100% chance to drop Idol of Decay (if it's not the player's inventory already), an unconsumable boss summon which immediately summons the final stage of the boss ![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
-    * [Master Mode] 100% chance to drop [Soul Harvester Relic](../Items;-Placeable#soul-harvester-relic)
+    * [Master Mode] 100% chance to drop [Soul Harvester Relic](./Items;-Placeable#soul-harvester-relic)
     * [Master Mode] 25% chance to drop [Stubborn Bird Soul](../Items;-Pets#stubborn-bird-soul)
     * 10% chance to drop [Soul Harvester Trophy](../Items;-Placeable#soul-harvester-trophy)
     * 10% chance to drop [Soul Harvester Mask](../Items;-Armor#soul-harvester-mask)
