@@ -1,6 +1,6 @@
 ## Soul Harvester
 
-![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Harvester_Head_Boss.png)
+![Harvesterhead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/HarvesterBoss_Head_Boss.png)
 
 This boss initially spawns upon entering the dungeon once Skeletron has been defeated. It will find its way to the first player who enters, giving them a debuff that shows that the bird is following that player. As you defeat enemies in the dungeon, Loose Dungeon Souls will spawn; the bird will fly over to these souls and absorb them, undergoing transformations after absorbing a certain amount of souls. You can track how many it has eaten by hovering over the debuff icon. The bird is quick, but if you're quicker with a bug net, you can take the souls first! 
 
