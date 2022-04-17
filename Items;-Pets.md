@@ -22,7 +22,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteGastropod.png)
 
 * Summoned via Mysterious Pod
-![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteGastropodItem.png)
+![CuteGastropodItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteGastropodItem.png)
 
 ***
 
@@ -88,7 +88,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Appearance can be changed with Costume Suitcase
 * Summoned via Clump of Down Feathers
-![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpyItem.png)
+![YoungHarpyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpyItem.png)
 
 ***
 ## Dropped By Enemies
@@ -108,7 +108,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Rare drop from [Spawn of Ocram](./NPCs:-Common-Entities#spawn-of-ocram)
 * Summoned via Baby Ocram
-![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcramItem.png)
+![BabyOcramItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcramItem.png)
 
 ***
 
@@ -117,7 +117,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Rare drop from Goblin Invasion enemies
 * Summoned via Goblet Battle Standard
-![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GobletItem.png)
+![GobletItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GobletItem.png)
 
 ***
 
@@ -145,7 +145,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Guaranteed drop from [Little Megalodon](./NPCs:-Common-Entities#megalodon)
 * Summoned via Small Megalodon Tooth
-![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodonItem.png)
+![MegalodonItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodonItem.png)
 
 ***
 
@@ -158,6 +158,15 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+### Small Snake
+![CuteLamiaPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteLamiaPet.png)
+
+* Appearance can be changed with Costume Suitcase
+* Summoned via Shaking Snake Pot
+![CuteLamiaPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteLamiaPetItem.png)
+
+***
+
 ## Dropped By Bosses
 
 ### Brain of Confusion
@@ -165,7 +174,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Rare drop from Brain of Cthulhu
 * Summoned via Brain of Confusion 
-![BrainofConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusionItem.png)
+![BrainofConfusionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusionItem.png)
 
 ***
 
@@ -178,6 +187,25 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Summoned via Tiny Ominous Coin
 ![PetCultistItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetCultistItem.png)
+
+***
+
+### Fairy Swarm
+![FairySwarm](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/FairySwarm.png)
+
+* Rare drop from Empress of Light
+* Summoned via Bottle of Assorted Fairies
+![FairySwarmItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/FairySwarmItem.png)
+
+***
+
+### Metroid
+![MetroidPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MetroidPet.png)
+
+* Rare drop from Betsy
+* Appearance can be changed with Costume Suitcase
+* Summoned via Parasite Container
+![MetroidPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MetroidPetItem.png)
 
 ***
 
@@ -202,40 +230,21 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+### Playful Slimelings
+![PetQueenSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetQueenSlime.png)
+
+* Rare drop from Queen Slime
+* Summoned via Playful Slimelings
+![PetQueenSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetQueenSlimeItem.png)
+
+***
+
 ### Prince Slime
 ![PrinceSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PrinceSlime.png)
 
 * Rare drop from King Slime
 * Summoned via Bottled Prince Slime
 ![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
-
-***
-
-### Tiny Eater of Worlds
-![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
-
-* Rare drop from Eater of Worlds
-* Summoned via Cracked Worm Egg
-![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
-
-***
-
-### Tiny Destroyer
-![PetDestroyer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetDestroyer.png)
-
-* Rare drop from The Destroyer
-* Also summons two drones that fire weak lasers towards enemies in close proximity
-* Summoned via Destroyer's Core
-![PetDestroyerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetDestroyerItem.png)
-
-***
-
-### Tiny Twins
-![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
-
-* Rare drop from The Twins
-* Summoned via Tiny Twins
-![TinyTwinsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TinyTwinsItem.png)
 
 ***
 
@@ -277,6 +286,24 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+### Stubborn Bird
+![StubbornBird](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetHarvester.png)
+
+* Master Mode drop from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
+* Summoned via Stubborn Bird Soul
+![PetHarvesterItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetHarvesterItem.png)
+
+***
+
+### Swarm of Cthulhu
+![SwarmofCthulhu](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SwarmofCthulhu.png)
+
+* Rare drop from Eye of Cthulhu
+* Summoned via Bottle of Restless Eyes
+![SwarmofCthulhuItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SwarmofCthulhuItem.png)
+
+***
+
 ### True Observing Eye
 ![TrueObservingEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TrueObservingEye.png)
 
@@ -286,13 +313,42 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+### Tiny Eater of Worlds
+![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
+
+* Rare drop from Eater of Worlds
+* Summoned via Cracked Worm Egg
+![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
+
+***
+
+### Tiny Destroyer
+![PetDestroyer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetDestroyer.png)
+
+* Rare drop from The Destroyer
+* Also summons two drones that fire weak lasers towards enemies in close proximity
+* Summoned via Destroyer's Core
+![PetDestroyerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetDestroyerItem.png)
+
+***
+
+### Tiny Twins
+![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
+
+* Rare drop from The Twins
+* Summoned via Tiny Twins
+![TinyTwinsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TinyTwinsItem.png)
+
+***
+
 ### Wall Fragments
 ![WallFragment](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/WallFragment.png)
 
 * Rare drop from Wall of Flesh
 * Spawns three pets at once
+* Appearance can be changed with Costume Suitcase
 * Summoned via Wall Fragment
-![WallFragment](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WallFragmentItem.png)
+![WallFragmentItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WallFragmentItem.png)
 
 ***
 
@@ -304,7 +360,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 * Summoned via Abeemination
-![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
+![AbeeminationItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
 
 ***
 
@@ -313,25 +369,25 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
 * Summoned via Vortex Nectar
-![AlienHornet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AlienHornetItem.png)
+![AlienHornetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AlienHornetItem.png)
 
 ***
 
 ### Baby Crimera
 ![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyCrimera.png)
 
-* Crafted at a Demon Altar with Vertebrae x30
+* Crafted at a Demon Altar with Vertebrae x10
 * Summoned via Juicy Vertebrae
-![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyCrimeraItem.png)
+![BabyCrimeraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyCrimeraItem.png)
 
 ***
 
 ### Baby Ichor Sticker
 ![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyIchorSticker.png)
 
-* Crafted at a Demon Altar with Vertebrae x30
+* Crafted at a Demon Altar with Vertebrae x15 + Ichor x5
 * Summoned via Sleeping Ichor Sticker
-![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyIchorStickerItem.png)
+![BabyIchorStickerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyIchorStickerItem.png)
 
 ***
 
@@ -340,7 +396,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with [Chunky's Eye](./Items:-Materials#chunkys-eye) x1 + [Meatball's Eye](./Items:-Materials#meatballs-eye) x1
 * Summoned via Chunky and Meatball
-![ChunkyandMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatballItem.png)
+![ChunkyandMeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatballItem.png)
 
 ***
 
@@ -349,7 +405,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Crystal Ball with [Companion Soul (Light Pet slot)](./Items:-Pets#companion-soul-1) x1
 * Summoned via Companion Soul (Pet slot)
-![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
+![CompanionDungeonSoulPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
 
@@ -359,7 +415,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Bone x10
 * Summoned via Inert Skull
-![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkullItem.png)
+![CursedSkullItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkullItem.png)
 
 ***
 
@@ -368,7 +424,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
 * Summoned via Unconscious Hungry
-![DetachedHungry](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DetachedHungryItem.png)
+![DetachedHungryItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DetachedHungryItem.png)
 
 ***
 
@@ -378,7 +434,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Black Lens x1 + Lens x1
 * Summoned via Docile Demon Eye
-![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEyeItem.png)
+![DocileDemonEyeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEyeItem.png)
 
 ***
 
@@ -396,7 +452,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with Enchanted Sword x1
 * Summoned via Enchanted Sword
-![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSwordItem.png)
+![EnchantedSwordItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSwordItem.png)
 
 ***
 
@@ -406,7 +462,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at any Anvil with Frog x1
 * Summoned via Lifelike Mechanical Frog
-![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrogItem.png)
+![LifelikeMechanicalFrogItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrogItem.png)
 
 ***
 
@@ -416,7 +472,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 * Summoned via Pigronata
-![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
+![PigronataItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
 
 ***
 
@@ -435,7 +491,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with Classy Cane x1
 * Summoned via Tortured Soul
-![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoulItem.png)
+![TorturedSoulItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoulItem.png)
 
 ***
 
@@ -445,7 +501,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Summoned via Fixed Bat Wing 
-![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBatItem.png)
+![VampireBatItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBatItem.png)
 
 ***
 
@@ -455,7 +511,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Workbench with Wyverntail x1
 * Summoned via Wyverntail 
-![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvernItem.png)
+![YoungWyvernItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvernItem.png)
 
 ***
 
@@ -466,7 +522,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Crystal Ball with [Freed Dungeon Soul](./Items:-Materials#freed-dungeon-soul) x1 + [Desiccated Leather](./Items:-Materials#desiccated-leather) x1 + Bone x2
 * Summoned via Companion Soul (Light Pet slot) 
-![CompanionSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
+![CompanionDungeonSoulPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
 
@@ -475,7 +531,6 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Provides a modest amount of light
 * Appearance matches your current world's moon phases
-* Cannot be dyed
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Crystal Ball with Bottle x1 + Moon Stone x1 + Sextant x1
 * Summoned via Bottled Moon
@@ -488,7 +543,6 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Provides a hefty amount of light
 * Appearance changes during a Solar Eclipse, or if you wear Sunglasses
-* Cannot be dyed
 * Crafted at a Crystal Ball with Bottle x1 + Sun Stone x1 + Hellstone x25
 * Summoned via Bottled Sun
 ![PetSunItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetSunItem.png)
@@ -516,7 +570,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Crafted at a Demon Altar with Demon Heart x1
 * Summoned via Demon Heart 
-![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeartItem.png)
+![DemonHeartItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeartItem.png)
 
 ***
 
@@ -526,5 +580,6 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * [Captured with a Bug Net](./NPCs:-Common-Entities#cute-slimes)
 * Summoned via Bottled Cute `Color` Slime
 * Bottled Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](./Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
+* Bottled Cute Queen Slime is a rare drop from Queen Slime
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
