@@ -51,7 +51,7 @@
 
 * Post-Golem enemy that has a vicious attack
 * Drops Emerald upon defeat
-* Has a chance to drop [Baby Ocram](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#baby-ocram)
+* Has a chance to drop [Baby Ocram](./Items;-Pets#baby-ocram)
 
 ***
 
@@ -66,10 +66,9 @@
 ### Walking Tombstone
 ![WalkingTombstone](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingTombstone.png)
 
-* Nocturnal Crab that uses a variety of tombstones as natural camouflage
+* Nocturnal Crab that uses a variety of golden tombstones as natural camouflage
 * Drops a Tombstone that matches the one it was wearing
 * Does not harm the player
-* Can be disabled from spawning via [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config)
 
 ***
 
@@ -99,16 +98,6 @@
 * Drops multiple Worms, rarely drops Golden Worm
 * Does not harm the player
 
-***
-
-### Slimefish
-![Slimefish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Slimefish.png)
-
-* An aquatic Slime 
-* Can be captured with a Bug Net
-* Drops Gel
-* Does not harm the player
-	
 ***
 
 ## Desert
@@ -143,25 +132,7 @@
 
 ***
 
-### Toxikarp
-![Toxikarp](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Toxikarp.png)
-
-* A Hardmode Corruption fish
-* Drops Toxikarp
-* Does not harm the player
-
-***
-
 ## Crimson
-
-### Bladetongue
-![Bladetongue](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Bladetongue.png)
-
-* A Hardmode Crimson fish 
-* Drops Bladetongue
-* Does not harm the player
-
-***
 
 ### Meatball
 ![Meatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Meatball.png)
@@ -193,14 +164,6 @@
 
 ***
 
-### Zombie Florist
-![ZombieFlorist](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ZombieFlorist.png)
-
-* A Zombie wearing Flower Boots that rarely spawns underground at night
-* Can drop Flower Boots
-
-***
-
 ## Dungeon
 
 ### Animated Spell Tome
@@ -216,66 +179,18 @@
 * A flying tome
 * Drops Book
 * Can be captured with a Bug Net
-* Rarely drops [Origami Manual](https://github.com/Werebearguy/AssortedCrazyThings/wiki/NPCs;-Boss-Entities#foldfish)
+* Rarely drops [Origami Manual](./NPCs;-Boss-Entities#foldfish)
 
 ***
 
 ## Ocean
 
-### Anomalocaris
-![Anomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Anomalocaris.png)
-
-* An ancient predator
-* Drops Shrimp
-
-***
-
-### Blood Shark
-![BloodShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/BloodShark.png)
-
-* A Shark that only spawns during a Blood Moon
-* Can drop Shark Tooth Necklace
-
-***
-
-### Giant Anomalocaris
-![GiantAnomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/GiantAnomalocaris.png)
-
-* A larger Anomalocaris 
-* Rarely drops [Anomalous Wings](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Accessories#anomalous-wings)
-
-***
-
-### Juggerllusc
-![Juggerllusc](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Juggerllusc.png)
-
-* A massive sea snail that comes in various colors
-* Can drop Flippers and Diving Helmet
-
-***
-
-### Little Megalodon
-![LittleMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/LittleMegalodon.png)
-
-* A large Shark that acts as a deterrent for the ocean waters
-* Drops [Small Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#mini-megalodon) upon defeat
-* Deals high damage, swim with caution
-
-***
-
 ### Megalodon
 ![Megalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megalodon.png)
 
-* A massive Shark that really doesn't like you in its water
-* Drops [Megalodon Tooth](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#megalodon) upon defeat
-* Deals incredibly high damage, swim with extreme caution
-
-***
-
-### Megashark
-![Megashark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Megashark.png)
-
-* A slightly stronger Shark variant
+* A large Shark that acts as a deterrent for the ocean waters
+* Drops [Small Megalodon Tooth](./Items;-Pets#mini-megalodon) upon defeat
+* Deals high damage, swim with caution
 
 ***
 
@@ -284,76 +199,6 @@
 
 * A bouyant slime that appears in salt water
 * Can be captured with a Bug Net
-
-***
-
-### Opabinia
-![Opabinia](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Opabinia.png)
-
-* An ancient predator
-* Drops Shrimp
-
-***
-
-### Reaver Shark
-![ReaverShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ReaverShark.png)
-
-* A Shark variant that resembles the tool of the same name
-* Can drop Reaver Shark
-
-***
-
-### Reaver Shark Pup
-![ReaverSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/ReaverSharkPup.png)
-
-* A smaller version of the aforementioned enemy
-* Can drop Reaver Shark
-
-***
-
-### Sawtooth Shark
-![SawtoothShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SawtoothShark.png)
-
-* A Shark variant that resembles the tool of the same name
-* Can drop Sawtooth Shark
-
-***
-
-### Sawtooth Shark Pup
-![SawtoothSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SawtoothSharkPup.png)
-
-* A smaller version of the aforementioned enemy
-* Can drop Sawtooth Shark
-
-***
-
-### Shark Head
-![SharkHead](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SharkHead.png)
-
-* A Zombie that believes it is a Shark
-
-***
-
-### Sharkron Pup
-![SharkronPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/SharkronPup.png)
-
-* A small Sharkron that begins spawning after Duke Fishron has been defeated
-
-***
-
-### Whale Shark
-![WhaleShark](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WhaleShark.png)
-
-* A large fish that isn't as passive as the real life version
-* Can drop Wooden Crate
-
-***
-
-### Whale Shark Pup
-![WhaleSharkPup](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WhaleSharkPup.png)
-
-* A smaller version of the aforementioned enemy
-* Can drop Wooden Crate
 
 ***
 
@@ -380,13 +225,6 @@
 
 ## Underground, Cavern
 
-### Deep Salamander
-![DeepSalamander](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/DeepSalamander.png)
-
-* Hardmode Salamander with a fast rate of spit-firing
-
-***
-
 ### Stone Soldier
 ![StoneSoldier](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StoneSoldier.png)
 
@@ -394,13 +232,6 @@
 * The further you descend, the more valuable are the gemstones
 
 ***
-
-### Walking Chest
-![WalkingChest](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/WalkingChest.png)
-
-* Cavern-dwelling crab that uses a Chest as natural camouflage
-* Drops Chest
-* Does not harm the player
 
 ## Underworld
 
@@ -414,19 +245,10 @@
 
 ## Hallow
 
-### Crystal Serpent
-![CrystalSerpent](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CrystalSerpent.png)
-
-* A Hardmode Hallow fish
-* Drops Crystal Serpent
-* Does not harm the player
-
-***
-
 ### Cute Gastropod
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteGastropod.png)
 
-* See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how it spawns
+* See [Config](./Config) for more information about how it spawns
 * Can be captured with a Bug Net
 * Does not harm the player
 
@@ -440,23 +262,6 @@
 
 ***
 
-## Spider Nest
-
-### Flying Spider
-![FlyingSpider](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FlyingSpider.png)
-
-* The stuff of nightmares
-
-***
-
-## Marble Caves
-
-### Unfortunate Delver
-![UnfortunateDelver](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/UnfortunateDelver.png)
-
-* Motionless statue that moans when hit
-* Does not harm the player
-
 ## Cute Slimes
 
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
@@ -465,42 +270,32 @@
 * Show up as "rare creatures" via Lifeform Alalyzer
 * Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
-* Just like their counterparts, they can carry items inside them. When killed or caught, you will receive this item
-* Does not harm the player ("friendly" means they can be hurt by hostile NPCs, "hostile" means you can hurt them)
-* See [Config](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Config) for more information about how they spawn
-* Spawn rate can be increased via [Jellied Ale](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#jellied-ale)
+* Does not harm the player
+* See [Config](./Config) for more information about how they spawn
+* Spawn rate can be increased via [Jellied Ale](./Items;-Consumables#jellied-ale)
 * No, they don't spawn during Slime Rain Event or the King Slime fight
 * Spawn conditions:
     * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
         * During the day on the Surface. Doesn't spawn in or around towns and near evil biomes
-        * Friendly
     * Corrupt:
         * In Hardmode in the Surface Corruption. During blood moon, in the Surface Crimson
-        * Hostile
     * Crimson:
         * In Hardmode in the Surface Crimson. During blood moon, in the Surface Corruption
-        * Hostile
     * Dungeon:
         * In the Dungeon after Skeletron has been defeated. Doesn't spawn in or around towns and near evil biomes
-        * Hostile
     * Ice:
         * During the day in the Surface Tundra. Doesn't spawn in or around towns
-        * Friendly
     * Illuminant:
         * In Hardmode in the Underground Hallow
-        * Hostile
     * Jungle:
         * During the day in the Surface Jungle. Doesn't spawn in or around towns
-        * Hostile
     * Lava:
         * In the Underworld. Doesn't spawn in or around towns
-        * Hostile
     * Sand:
         * In the Surface Desert. Doesn't spawn in or around towns and near evil biomes
-        * Hostile
     * Toxic:
         * In Hardmode in the Underground (between Surface and Caverns). Doesn't spawn in or around towns and near evil biomes
-        * Hostile
     * Christmas:
         * During the holiday season, during the day on the Surface. Doesn't spawn in or around towns and near evil biomes
-        * Friendly
+		
+***
