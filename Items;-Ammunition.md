@@ -16,7 +16,6 @@
 * Ammo
 * "An endless supply of the cosmos"
 	* Note: Counts as Fallen Star for ammo, such as with Star Cannon
-* Recipe: Crafted at a Crystal Ball with Fallen Star x3996
-	* This recipe requires a lot of inventory space, as Fallen Stars only stack to 99
+* Recipe: Crafted at an Anvil with Fallen Star x500
 
 ***
