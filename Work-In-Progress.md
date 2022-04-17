@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: release on 1.4-preview soon(tm)
+Current Status: released on 1.4-preview
 
 ## To-Do List: Both
 * Nothing
