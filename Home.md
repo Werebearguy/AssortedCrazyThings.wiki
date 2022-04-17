@@ -2,7 +2,7 @@
 
 ![Icon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/icon.png)
 
-===THE WIKI IS CURRENTLY OUTDATED AS WE DO OUR BEST TO UPDATE IT TO 1.4 CONTENT AS FAST AS POSSIBLE===
+===THE WIKI IS CURRENTLY OUTDATED WHILE WE DO OUR BEST TO UPDATE IT TO 1.4 CONTENT AS FAST AS POSSIBLE===
 
 As the namesake implies, this mod adds an assortment of things that spice up the game!
 
@@ -14,7 +14,7 @@ You can view a text listing of all of the content in the mod on the right, organ
 
 ## Links:
 * [1.3 Wiki](https://github.com/direwolf420/AssortedCrazyThings/wiki)
-* [Manual Downloads on github](https://github.com/Werebearguy/AssortedCrazyThings/releases)
+* [Manual 1.3 Downloads on github](https://github.com/Werebearguy/AssortedCrazyThings/releases)
 * [Mod Homepage on Terraria Community Forums](https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/)
 * [Werebearguy](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
 * [direwolf420](https://forums.terraria.org/index.php?members/direwolf420.123064/)
