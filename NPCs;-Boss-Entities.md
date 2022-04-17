@@ -9,19 +9,19 @@ Once it gorges itself on enough souls, you become the next main course. The boss
 * Soul Harvester loot table:
     * 100% chance to drop Idol of Decay (if it's not the player's inventory already), an unconsumable boss summon which immediately summons the final stage of the boss ![IdolOfDecay](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCBossEntities/Items/IdolOfDecay.png)
     * [Master Mode] 100% chance to drop [Soul Harvester Relic](./Items;-Placeable#soul-harvester-relic)
-    * [Master Mode] 25% chance to drop [Stubborn Bird Soul](../Items;-Pets#stubborn-bird-soul)
-    * 10% chance to drop [Soul Harvester Trophy](../Items;-Placeable#soul-harvester-trophy)
-    * 10% chance to drop [Soul Harvester Mask](../Items;-Armor#soul-harvester-mask)
-    * 33% chance to drop one of [Sigil of Emergency](../Items;-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](../Items;-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](../Items;-Accessories#sigil-of-retreat)
+    * [Master Mode] 25% chance to drop [Stubborn Bird Soul](./Items;-Pets#stubborn-bird-soul)
+    * 10% chance to drop [Soul Harvester Trophy](./Items;-Placeable#soul-harvester-trophy)
+    * 10% chance to drop [Soul Harvester Mask](./Items;-Armor#soul-harvester-mask)
+    * 33% chance to drop one of [Sigil of Emergency](./Items;-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](../Items;-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](./Items;-Accessories#sigil-of-retreat)
     * 100% chance to drop 40-60 Bones
-    * 100% chance to drop [Desiccated Leather](../Items;-Materials#desiccated-leather)
+    * 100% chance to drop [Desiccated Leather](./Items;-Materials#desiccated-leather)
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Harvester and Souls themselves
     * NPCs that are immune to all debuffs
     * Statue spawned NPCs
     * Boss "minions" (eg. Servant of Cthulhu, Creeper, includes slimes spawned from King Slime)
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
-* You can use the [item version](../Items;-Materials#loose-dungeon-soul) of the soul to spawn the version that the Soul Harvester can consume
+* You can use the [item version](./Items;-Materials#loose-dungeon-soul) of the soul to spawn the version that the Soul Harvester can consume
 * Hovering over the Dungeon Souls shows additional information
 * You cannot redo the first stage of the encounter again in the same world
 
