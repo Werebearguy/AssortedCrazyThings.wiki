@@ -286,15 +286,6 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
-### Stubborn Bird
-![StubbornBird](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetHarvester.png)
-
-* Master Mode drop from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
-* Summoned via Stubborn Bird Soul
-![PetHarvesterItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetHarvesterItem.png)
-
-***
-
 ### Swarm of Cthulhu
 ![SwarmofCthulhu](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SwarmofCthulhu.png)
 
@@ -456,6 +447,16 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+### Explosive Bunny
+![DynamiteBunny](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DynamiteBunny.png)
+
+* Appearance can be changed with Costume Suitcase
+* Crafted at a Demon Altar with Dynamite x1 + Carrot x1 or with Explosive Bunny x1
+* Summoned via Dynamite Carrot
+![DynamiteBunnyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DynamiteBunnyItem.png)
+
+***
+
 ### Lifelike Mechanical Frog
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LifelikeMechanicalFrog.png)
 
@@ -463,6 +464,15 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 * Crafted at any Anvil with Frog x1
 * Summoned via Lifelike Mechanical Frog
 ![LifelikeMechanicalFrogItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrogItem.png)
+
+***
+
+### Number Muncher
+![NumberMuncher](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/NumberMuncher.png)
+
+* Crafted at a Bookcase with Text statue "1" x2
+* Summoned via Archaic Storage Device
+![NumberMuncherItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/NumberMuncherItem.png)
 
 ***
 
@@ -500,8 +510,17 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 * Appearance can be changed with Costume Suitcase
 * Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
-* Summoned via Fixed Bat Wing 
+* Summoned via Fixed Bat Wing
 ![VampireBatItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBatItem.png)
+
+***
+
+### Vengeful Invader's Ghost
+![GhostMartian](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/GhostMartian.png)
+
+* Crafted at an Anvil + Ecto Mist with Martian Conduit Plating x25
+* Summoned via K-II Meter
+![GhostMartianItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GhostMartianItem.png)
 
 ***
 
@@ -525,6 +544,18 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ![CompanionDungeonSoulPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
 ***
+
+### Godly Torch
+![TorchGodLightPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TorchGodLightPet.png)
+
+* Drops from Torch God
+* Automatically places your normal torches with 'Smart Cursor' active (will not place anything if no regular torches are in your inventory)
+* Adheres to 'Biome Torches' toggle if Torch God's Favor was used
+* Alternatively, if doing the Torch God encounter is not possible, the following recipes are available:
+    * Crafted at a Demon Altar with Torch x999 + Torch God's Favor x1
+    * Crafted at a Demon Altar with Torch x999 + Life Crystal x2 (Only if Torch God's Favor was already used)
+* Summoned via Godly Torch
+![TorchGodLightPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorchGodLightPetItem.png)
 
 ### Personal Moon
 ![PetMoon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetMoon.png)
@@ -574,12 +605,54 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 
 ***
 
+## Master Mode Only
+
+### Stubborn Bird
+![StubbornBird](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetHarvester.png)
+
+* Drops from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
+* Summoned via Stubborn Bird Soul
+![PetHarvesterItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetHarvesterItem.png)
+
+***
+
+## Sold by NPCs
+
+### Strange Robot
+![StrangeRobot](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/StrangeRobot.png)
+
+* Rarely sold by Traveling Merchant for 1 platinum
+* Summoned via Odd Mechanical Device
+![StrangeRobotItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StrangeRobotItem.png)
+
+***
+
+### Suspicious Nugget
+![SuspiciousNugget](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SuspiciousNugget.png)
+
+* Rarely sold by Traveling Merchant for 50 platinum
+* Summoned via Suspicious Nugget
+![SuspiciousNuggetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SuspiciousNuggetItem.png)
+
+***
+
+## Caught by Fishing
+
+### Prehistoric Shrimp
+![Anomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Anomalocaris.png)
+
+* Rarely caught from fishing in oceans
+* Summoned via Ornery Shrimp
+![AnomalocarisItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AnomalocarisItem.png)
+
+***
+
 ## Cute Slimes
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * [Captured with a Bug Net](./NPCs:-Common-Entities#cute-slimes)
-* Summoned via Bottled Cute `Color` Slime
-* Bottled Cute Princess Slime instead crafted at a Solidifier with [Bottled Prince Slime](./Items:-Pets#prince-slime) x1 and Bottled Cute Blue Slime x1
+* Summoned via Bottled Cute <Color> Slime
+* Bottled Cute Princess Slime is a rare drop from King Slime
 * Bottled Cute Queen Slime is a rare drop from Queen Slime
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
