@@ -161,6 +161,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ### Small Snake
 ![CuteLamiaPet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteLamiaPet.png)
 
+* Rare drop from Lamias
 * Appearance can be changed with Costume Suitcase
 * Summoned via Shaking Snake Pot
 ![CuteLamiaPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteLamiaPetItem.png)
