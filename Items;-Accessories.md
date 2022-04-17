@@ -49,7 +49,7 @@
 ![EverburningCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCandle.png)
 * Applies fire damage to all attacks
 	* Includes summoned minions
-* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Light x50
+* Recipe: Crafted at a Tinkerer's Workbench with Water Candle x1 + Magma Stone x1 + Soul of Light x20
 
 ***
 
@@ -57,7 +57,7 @@
 ![EverburningCursedCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningCursedCandle.png)
 * Applies cursed fire damage to all attacks
 	* Includes summoned minions
-* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Cursed Flame x50
+* Recipe: Crafted at a Tinkerer's Workbench with Water Candle x1 x1 + Cursed Flame x20 + Soul of Night x20
 
 ***
 
@@ -65,7 +65,7 @@
 ![EverburningShadowflameCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverburningShadowflameCandle.png)
 * Applies shadowflame damage to all attacks
 	* Includes summoned minions
-* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Soul of Night x50
+* Recipe: Crafted at a Tinkerer's Workbench with Water Candle x1 + Forbidden Fragment x1 + Soul of Night x20
 
 ***
 
@@ -73,7 +73,7 @@
 ![EverfrozenCandle](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EverfrozenCandle.png)
 * Applies frostburn damage to all attacks
 	* Includes summoned minions
-* Recipe: Crafted at a Tinkerer's Workbench with Magma Stone x1 + Ice Block x50
+* Recipe: Crafted at a Tinkerer's Workbench with Water Candle x1 + Frost Core x1 + Soul of Night x20
 
 ***
 	
