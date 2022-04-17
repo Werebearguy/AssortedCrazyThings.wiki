@@ -19,6 +19,7 @@ Current Status: release on 1.4-preview soon(tm)
 * FIXES
     * Fixed some pets not being dyeable
     * Fixed some visual offsets on various UIs
+    * Fixed Drone Controller: Shield Drone shield getting reduced twice in 1 hit
     * Fixed Wandering Eye variants not dropping loot
 * CHANGES
     * Updated to work on tModLoader 1.4, alongside latest Journey's End content
