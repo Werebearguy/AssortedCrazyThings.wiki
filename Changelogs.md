@@ -107,10 +107,10 @@ Port to tModLoader 1.4 and Journey's End content
         * New [Cute Slime vanity items](./Items;-Pet-Vanity#available-items) have been added
             * Cute Bunny Suit
     * Placeables
-        * 4 Paintings: "Fields of Joy", "A Study of Slate", "The Portrait", and "SCP-3515"
-        * Soul Harvester Relic
-        * Soul Harvester Trophy
-        * Star Rod
+        * 4 [Paintings](./Items;-Placeable#paintings): "Fields of Joy", "A Study of Slate", "The Portrait", and "SCP-3515"
+        * [Soul Harvester Relic](./Items;-Placeable#soul-harvester-relic)
+        * [Soul Harvester Trophy](./Items;-Placeable#soul-harvester-trophy)
+        * [Star Rod](./Items;-Placeable#star-rod)
     * Pets 
         * Several modded enemies can now drop new pets
             * Soul Harvester drops [Stubborn Bird Soul](./Items;-Pets#stubborn-bird) in Master Mode
@@ -129,7 +129,7 @@ Port to tModLoader 1.4 and Journey's End content
             * [Ornery Shrimp](./Items;-Pets#metroid#prehistoric-shrimp)
             * [Suspicious Nugget](./Items;-Pets#suspicious-nugget)
     * Weapons
-        *  Satchel of Goodies
+        *  [Satchel of Goodies](./Items;-Weapons#satchel-of-goodies)
 * REMOVALS
     * Items
         * Anomalous Wings
