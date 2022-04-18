@@ -1,5 +1,5 @@
 ## Caught With Bug Net
-See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn where to find the required enemies
+See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn where to find the required enemies
 
 ### Animated Tome
 ![AnimatedTome](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/AnimatedTome.png)
@@ -106,7 +106,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ### Baby Ocram
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
-* Rare drop from [Spawn of Ocram](./NPCs:-Common-Entities#spawn-of-ocram)
+* Rare drop from [Spawn of Ocram](./NPCs;-Common-Entities#spawn-of-ocram)
 * Summoned via Baby Ocram
 ![BabyOcramItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcramItem.png)
 
@@ -143,7 +143,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ### Mini Megalodon
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniMegalodon.png)
 
-* Guaranteed drop from [Little Megalodon](./NPCs:-Common-Entities#megalodon)
+* Guaranteed drop from [Little Megalodon](./NPCs;-Common-Entities#megalodon)
 * Summoned via Small Megalodon Tooth
 ![MegalodonItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodonItem.png)
 
@@ -386,7 +386,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ### Chunky and Meatball
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 
-* Crafted at a Demon Altar with [Chunky's Eye](./Items:-Materials#chunkys-eye) x1 + [Meatball's Eye](./Items:-Materials#meatballs-eye) x1
+* Crafted at a Demon Altar with [Chunky's Eye](./Items;-Materials#chunkys-eye) x1 + [Meatball's Eye](./Items;-Materials#meatballs-eye) x1
 * Summoned via Chunky and Meatball
 ![ChunkyandMeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatballItem.png)
 
@@ -396,7 +396,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
 * Changes its expression depending on the circumstances
-* Crafted at a Crystal Ball with [Companion Soul (Light Pet slot)](./Items:-Pets#companion-soul-1) x1
+* Crafted at a Crystal Ball with [Companion Soul (Light Pet slot)](./Items;-Pets#companion-soul-1) x1
 * Summoned via Companion Soul (Pet slot)
 ![CompanionDungeonSoulPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
@@ -542,7 +542,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
 * Changes its expression depending on the circumstances
-* Crafted at a Crystal Ball with [Freed Dungeon Soul](./Items:-Materials#freed-dungeon-soul) x1 + [Desiccated Leather](./Items:-Materials#desiccated-leather) x1 + Bone x2
+* Crafted at a Crystal Ball with [Freed Dungeon Soul](./Items;-Materials#freed-dungeon-soul) x1 + [Desiccated Leather](./Items;-Materials#desiccated-leather) x1 + Bone x2
 * Summoned via Companion Soul (Light Pet slot) 
 ![CompanionDungeonSoulPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CompanionDungeonSoulPetItem.png)
 
@@ -653,7 +653,7 @@ See the [NPCs: Common Entities](./NPCs:-Common-Entities) wiki page to learn wher
 ## Cute Slimes
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
-* [Captured with a Bug Net](./NPCs:-Common-Entities#cute-slimes)
+* [Captured with a Bug Net](./NPCs;-Common-Entities#cute-slimes)
 * Summoned via Bottled Cute <Color> Slime
 * Bottled Cute Princess Slime is a rare drop from King Slime
 * Bottled Cute Queen Slime is a rare drop from Queen Slime
