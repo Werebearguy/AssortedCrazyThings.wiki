@@ -6,6 +6,9 @@ The mod is now available on the 1.4-stable beta of tModLoader!
 * FIXES:
     * Fixed some missing tooltips
     * Fixed glitch when looking up Soul Harvester in the bestiary
+* CHANGES:
+    * Magic Slime Sling slimes now fit through 1x1 gaps
+    * Companion Soul now doesn't swap sides if both variants are summoned
 
 ------------
 Apr 17, 2022 (1.4)
