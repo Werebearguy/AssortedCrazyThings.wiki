@@ -23,7 +23,7 @@
 
 ### Costume Dresser
 ![VanityDresser](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/VanityDresser.png)
-* Crafted via Hand with Dresser x1 + [Costume Suitcase](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pet-Vanity#how-to-use-1) x1
+* Crafted via Hand with Dresser x1 + [Costume Suitcase](./Items;-Pet-Vanity#how-to-use-1) x1
 ![VanityDresserItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/VanityDresserItem.png)
 * Functions the same as Costume Suitcase, on mouseover
 
@@ -31,7 +31,7 @@
 
 ### Cute Slime Statue
 ![CuteSlimeStatue](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/CuteSlimeStatue.png)
-* Crafted via Heavy Workbench with Gel x200 + Stone x50 + Any Forest [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#cute-slimes) x1
+* Crafted via Heavy Workbench with Gel x200 + Stone x50 + Any Forest [Cute Slime](./Items;-Pets#cute-slimes) x1
 ![CuteSlimeStatueItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/CuteSlimeStatueItem.png)
 * When receiving a wire signal, spawns cute slimes from the forest biome
 
