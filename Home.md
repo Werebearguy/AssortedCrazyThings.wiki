@@ -15,5 +15,5 @@ You can view a text listing of all of the content in the mod on the right, organ
 * [1.3 Wiki](https://github.com/direwolf420/AssortedCrazyThings/wiki)
 * [Manual 1.3 Downloads on github](https://github.com/Werebearguy/AssortedCrazyThings/releases)
 * [Mod Homepage on Terraria Community Forums](https://forums.terraria.org/index.php?threads/assorted-crazy-things-a-mod-full-of-crazy-things.74330/)
-* [Werebearguy](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
-* [direwolf420](https://forums.terraria.org/index.php?members/direwolf420.123064/)
+* [Werebearguy @TCF](https://forums.terraria.org/index.php?members/harblesnargits.22048/)
+* [direwolf420 @TCF](https://forums.terraria.org/index.php?members/direwolf420.123064/)
