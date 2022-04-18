@@ -100,7 +100,6 @@
 * No knockback
 * Uses 20 mana
 * Launches a cloud towards the cursor to rain toads on your foes
-* Does not stack with the cloud from Crimson Rod (only one of either or can be active at the same time)
 * Recipe: Crafted at an Anvil with Frog x3 + Wand of Sparking x1
 
 ***
