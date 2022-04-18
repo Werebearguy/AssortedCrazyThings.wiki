@@ -1,5 +1,14 @@
 ------------
-Apr 17, 2022 (1.4) (latest version)
+Apr 18, 2022 (1.4.0.1) (latest version)
+------------
+The mod is now available on the 1.4-stable beta of tModLoader!
+
+* FIXES:
+    * Fixed some missing tooltips
+    * Fixed glitch when looking up Soul Harvester in the bestiary
+
+------------
+Apr 17, 2022 (1.4)
 ------------
 Port to tModLoader 1.4 and Journey's End content
 
