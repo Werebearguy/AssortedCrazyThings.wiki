@@ -23,6 +23,7 @@ Port to tModLoader 1.4 and Journey's End content
     * Changed rarities for all items
     * Changed sell prices for some items
     * Changed Walking Tombstones to spawn in the Graveyard biome
+    * Changed Legendary Wooden Sword into a shortsword and changed it's obtainment method
     * Buffed projectile damage of True Legendary Wooden Sword
     * Buffed Breath of Spazmatism damage
     * Modified the sprites for the following Items:
