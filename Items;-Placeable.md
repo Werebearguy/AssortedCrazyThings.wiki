@@ -1,8 +1,16 @@
 ## Useful
 
+### Star Rod
+![StarRod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/StarRod.png)
+* Crafted via Anvil with Gold/Platinum Bar x10 + Demonite/Crimtane Bar x5 + Fallen Star x25 ![StarRodItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/StarRodItem.png)
+* Attracts Falling Stars when activated and player is in range of the "Star Rod" Buff at night
+	* Technically, this means that any Falling Stars that decide to spawn in a 5 screen range left/right of you are going to be redirected to spawn on the screen instead. This covers 28% of a small world and 15% of a large world
+
+***
+
 ### Wyvern Campfire
 ![WyvernCampfire](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/WyvernCampfire.png)
-* Crafted via Hand with Giant Harpy Feather x1 + Titanium/Adamantite x12
+* Crafted via Hand with Giant Harpy Feather x1 + Titanium/Adamantite Bar x12
 ![WyvernCampfireItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/WyvernCampfireItem.png)
 * Acts like a regular campfire
 * When activated and player is in range of the "Cozy Fire" Buff:
@@ -26,7 +34,6 @@
 * Crafted via Heavy Workbench with Gel x200 + Stone x50 + Any Forest [Cute Slime](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Pets#cute-slimes) x1
 ![CuteSlimeStatueItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/CuteSlimeStatueItem.png)
 * When receiving a wire signal, spawns cute slimes from the forest biome
-* These cute slimes can't be cought and don't carry items around
 
 ***
 
@@ -37,5 +44,48 @@
 * When activated, the Slime Rain background will occur after a short delay
 * When deactivated, it will disappear after a while
 * Currently does not work in Multiplayer
+***
+
+### Soul Harvester Relic
+![HarvesterRelic](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterRelic.png)
+* Dropped by [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester) in Master Mode
+![HarvesterRelicItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterRelicItem.png)
+
+***
+
+### Soul Harvester Trophy
+![HarvesterTrophy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterTrophy.png)
+* Rare drop by [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
+![HarvesterTrophyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterTrophyItem.png)
+
+***
+
+## Paintings
+
+### A Study of Slate
+![PretentiousRock](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/PretentiousRock.png)
+* Crafted via Sawmill with Tattered Cloth x2 + Any Wood x1 + Stone Block x1
+![PretentiousRockItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/PretentiousRockItem.png)
+
+***
+
+### Fields of Joy
+![FieldsOfJoy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/FieldsOfJoy.png)
+* Crafted via Sawmill with Tattered Cloth x2 + Any Wood x1 + Gel x1
+![FieldsOfJoyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/FieldsOfJoyItem.png)
+
+***
+
+### SCP-3515
+![SCP3515](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SCP3515.png)
+* Crafted via Sawmill with Tattered Cloth x2 + Any Wood x1 + Dirt Block x1
+![SCP3515Item](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SCP3515Item.png)
+
+***
+
+### The Portrait
+![SCP099](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SCP099.png)
+* Crafted via Sawmill with Tattered Cloth x2 + Any Wood x1 + Lens x1
+![SCP099Item](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/SCP099Item.png)
 
 ***
