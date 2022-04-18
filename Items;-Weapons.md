@@ -5,13 +5,13 @@
 
 ### Breath of Spazmatism
 ![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
-* 27 Ranged Damage
+* 35 Ranged Damage
 * 4% critical strike chance
 * Insanely fast speed
 * Extremely weak knockback
 * Fires a stream of cursed flames
 	* Uses gel as ammo
-	* has a 85% chance to not consume ammo
+	* has a 80% chance to not consume ammo
 * Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
@@ -19,7 +19,7 @@
 ![DroneController](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/DroneController.png)
 * Summons a friendly Drone to support or fight for you
 * Right click to pick from available drones
-* Defeat The Destroyer to unlock [more drones](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Consumables#drone-components)
+* Defeat The Destroyer to unlock [more drones](./Items;-Consumables#drone-components)
 * Holding the item improves the Drones' supportive and offensive abilities
 * Recipe: Crafted at any Hardmode Anvil with Hallowed Bar x1 + Switch x2 + Wire x10
 
@@ -73,8 +73,8 @@
 	* Might : Post-Destroyer, highest damage and knockback
 	* Sight : Post-Twins, clings to enemies and can inflict Cursed Inferno
 	* Fright : Post-Skeletron Prime, can inflict Ichor or Poison on hit
-* Additional Bonus: Wearing the [Soul Savior Set](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
-* Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items;-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
+* Additional Bonus: Wearing the [Soul Savior Set](./Items;-Armor#soul-savior-garb) "empowers" the Soul, gaining 30% more damage
+* Recipe: Crafted at any Hardmode Anvil with [Everglow Lantern](./Items;-Weapons#everglow-lantern) x1 + Soul of Light x5 + Soul of Night x5
 
 ***
 
@@ -154,6 +154,19 @@
 
 ***
 
+### Legendary Wooden Sword
+![LegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/LegendaryWoodenSword.png)
+* 8 melee damage
+* 4% critical strike chance
+* Very fast speed
+* Weak knockback
+* Recipe: Crafted at a Work Bench with Wood x10 + Boreal Wood x10 + Palm Wood x10 + Rich Mahogany x10 + Ebonwood/Shadewood x10
+* Notes:
+	* Shortsword
+	* Creates sparkles when used
+
+***
+
 ### True Legendary Wooden Sword
 ![TrueLegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/TrueLegendaryWoodenSword.png)
 * 39 melee damage
@@ -162,23 +175,35 @@
 * Weak knockback
 * Notes:
 	* Creates sparkles when swung
-	* Fires an arcing projectile when swung
+	* Fires a short ranged arcing projectile when swung
 	* Can receive the Legendary modifier, making it "Legendary True Legendary Wooden Sword"
-* Recipe: Crafted at any Hardmode Anvil with [Legendary Wooden Sword](https://github.com/Werebearguy/AssortedCrazyThings/wiki/Items%3A-Weapons#legendary-wooden-sword) x1 + Broken Hero Sword x1
+* Recipe: Crafted at any Hardmode Anvil with [Legendary Wooden Sword](./Items;-Weapons#legendary-wooden-sword) x1 + Broken Hero Sword x1
 
 ***
 
-## Dropped from Environment
+## Dropped from Enemies
 
-### Legendary Wooden Sword
-![LegendaryWoodenSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/LegendaryWoodenSword.png)
-* 8 melee damage
-* 4% critical strike chance
-* Very fast speed
-* Weak knockback
-* Drop: 10% chance to be found when breaking a false sword shrine
+### Satchel of Goodies
+![GoblinUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/GoblinUnderlingItem.png)
+* 8 summon damage
+* Uses 10 mana
+* Drop: 100% chance to drop after Goblin Invasion is completed (if the player does not have it in the inventory already)
+* Summons a Goblin Underling to fight for you
 * Notes:
-	* Creates sparkles when swung
-	* Can receive the Legendary modifier, making it "Legendary Legendary Wooden Sword"
+	* Does not occupy a minion slot. Only one can be summoned
+	* The summoned underling will gain new stats and visuals as the player progresses through the game (see table below)
+	* Visual changes can be disabled in the mod's [configuration](./Config)
+	* The summoned underling will periodically talk to the player. Can be adjusted in the mod's configuration
+	* The underling will attempt to melee her target, but will throw darts if she cannot reach (with ranged attack speed penalty)
+* Stats and progression table (based on strongest beaten boss):
+
+| Progression | Damage | Knockback | "Attack Speed" (Use Time) | Armor Penetration | Extra |
+|---|---|---|---|---|---|
+| Base | 8 | 1.5 | 22 | 0 | - |
+| Eye of Cthulhu | 10 | 1.8 | 22 | 0 | - |
+| Brain of Cthulhu/Eater of Worlds | 12 | 2.1 | 22 | 0 | - |
+| Skeletron | 14 | 2.4 | 18 | 10 | - |
+| Any Mechanical Boss | 24 | 2.7 | 18 | 10 | - |
+| Plantera | 28 | 3 | 14 | 10 | Gains Terra Blade ranged attack, no ranged attack speed penalty |
 
 ***
