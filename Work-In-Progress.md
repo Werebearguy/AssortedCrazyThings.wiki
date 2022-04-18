@@ -16,4 +16,6 @@ Current Status: released on 1.4-preview
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 
 ## Premature Changelog
-* Nothing
+* FIXES:
+    * Fixed some missing tooltips
+    * Fixed glitch when looking up Soul Harvester in the bestiary
