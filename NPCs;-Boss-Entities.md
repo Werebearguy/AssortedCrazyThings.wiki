@@ -14,7 +14,7 @@ Once it gorges itself on enough souls, you become the next main course. The boss
     * 10% chance to drop [Soul Harvester Mask](./Items;-Armor#soul-harvester-mask)
     * 33% chance to drop one of [Sigil of Emergency](./Items;-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](../Items;-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](./Items;-Accessories#sigil-of-retreat)
     * 100% chance to drop 40-60 Bones
-    * 100% chance to drop 15 [Freed Dungeon Souls](./Items;-Materials#freed-dungeon-soul) (multiplied by the number of people participating in the fight)
+    * 100% chance to spawn 15 [Freed Dungeon Souls](./Items;-Materials#freed-dungeon-soul) (multiplied by the number of people participating in the fight)
     * 100% chance to drop [Desiccated Leather](./Items;-Materials#desiccated-leather)
 * Certain NPCs are disabled from spawning Loose Dungeon Soul NPCs, those include:
     * Harvester and Souls themselves
@@ -24,6 +24,7 @@ Once it gorges itself on enough souls, you become the next main course. The boss
     * All worm NPC segments besides the head (including modded ones, but no guarantees, report on the forum thread if you find any that drop them)
 * You can use the [item version](./Items;-Materials#loose-dungeon-soul) of the soul to spawn the version that the Soul Harvester can consume
 * Hovering over the Dungeon Souls shows additional information
+* The boss will enrage if you leave the dungeon for prolonged periods of time
 * You cannot redo the first stage of the encounter again in the same world
 
 *** 
