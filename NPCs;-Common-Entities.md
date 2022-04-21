@@ -27,6 +27,7 @@
 ![JoyousSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/JoyousSlime.png)
 
 * Passive purple slime with the purest smile
+* Affected by Guide To Critter Companionship
 * Can be captured with a Bug Net
 * Does not harm the player
 
@@ -260,7 +261,9 @@
 ![FairySlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/FairySlime.png)
 
 * A cute white slime that bounces in the Hallow
+* Affected by Guide To Critter Companionship
 * Can be captured with a Bug Net
+* Does not harm the player
 
 ***
 
@@ -272,6 +275,7 @@
 * Show up as "rare creatures" via Lifeform Alalyzer
 * Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts
 * Can be captured with a Bug Net
+* Affected by Guide To Critter Companionship
 * Does not harm the player
 * See [Config](./Config) for more information about how they spawn
 * Spawn rate can be increased via [Jellied Ale](./Items;-Consumables#jellied-ale)
