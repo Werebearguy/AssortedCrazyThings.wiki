@@ -1,5 +1,18 @@
 ------------
-Apr 18, 2022 (1.4.0.1) (latest version)
+Apr 21, 2022 (1.4.0.2) (latest version)
+------------
+Small update to address changes on the 1.4-preview beta of tModLoader.
+
+* FIXES:
+    * Fixed bugs caused by changes on the 1.4-preview beta of tModLoader
+    * Fixed bug that prevented Torch God's Favor from being dropped in multiplayer
+    * Fixed Joyous Slime being targetable by minions
+    * Fixed visual glitch with various slime pets/minions
+* CHANGES:
+    * Changed Joyous Slime, Fairy Slime, and Cute Slimes to get affected by Guide To Critter Companionship
+
+------------
+Apr 18, 2022 (1.4.0.1)
 ------------
 The mod is now available on the 1.4-stable beta of tModLoader!
 
