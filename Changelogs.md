@@ -1,5 +1,5 @@
 ------------
-Apr 21, 2022 (1.4.0.2) (latest version)
+Apr 21, 2022 (1.4.0.3) (latest version)
 ------------
 Small update to address changes on the 1.4-preview beta of tModLoader.
 
