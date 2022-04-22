@@ -16,4 +16,7 @@ Current Status: released on 1.4-preview and 1.4-stable
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 
 ## Premature Changelog
-* Nothing
+* FIXES:
+    * 
+* CHANGES:
+    * Made Fairy Slime, Joyous Slime, and Cute Slimes count as critters in the bestiary
