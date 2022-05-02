@@ -1,5 +1,20 @@
 ------------
-Apr 21, 2022 (1.4.0.3) (latest version)
+May 2, 2022 (1.4.0.4) (latest version)
+------------
+Small update with some tweaks.
+
+* FIXES:
+    * Fixed some Drone Controller minion targeting issues on small enemies
+* CHANGES:
+    * Changed Fairy Slime, Joyous Slime, and Cute Slimes to count as critters in the bestiary
+    * Changed Cloudfish, Bass, and Bloated Bait Thief to get affected by Guide To Critter Companionship
+    * Nerfed Ornery Shrimp catch rate and sell price
+    * Nerfed spawn rate of Stone Soldier in hardmode
+    * Updated sprites for:
+        * Plantera Sprout pet
+
+------------
+Apr 21, 2022 (1.4.0.3)
 ------------
 Small update to address changes on the 1.4-preview beta of tModLoader.
 
