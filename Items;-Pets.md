@@ -556,7 +556,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 * Adheres to 'Biome Torches' toggle if Torch God's Favor was used
 * Alternatively, if doing the Torch God encounter is not possible, the following recipes are available:
     * Crafted at a Demon Altar with Torch x999 + Torch God's Favor x1
-    * Crafted at a Demon Altar with Torch x999 + Life Crystal x2 (Only if Torch God's Favor was already used)
+    * Crafted at a Demon Altar with Torch x999 + Life Crystal x1 (Only if Torch God's Favor was already used)
 * Summoned via Godly Torch
 ![TorchGodLightPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorchGodLightPetItem.png)
 
