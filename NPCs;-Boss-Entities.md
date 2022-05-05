@@ -12,7 +12,7 @@ Once it gorges itself on enough souls, you become the next main course. The boss
     * [Master Mode] 25% chance to drop [Stubborn Bird Soul](./Items;-Pets#stubborn-bird-soul)
     * 10% chance to drop [Soul Harvester Trophy](./Items;-Placeable#soul-harvester-trophy)
     * 10% chance to drop [Soul Harvester Mask](./Items;-Armor#soul-harvester-mask)
-    * 33% chance to drop one of [Sigil of Emergency](./Items;-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](../Items;-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](./Items;-Accessories#sigil-of-retreat)
+    * 100% chance to drop one of [Sigil of Emergency](./Items;-Accessories#sigil-of-emergency), [Sigil of Pain Suppression](../Items;-Accessories#sigil-of-pain-suppression) and [Sigil of Retreat](./Items;-Accessories#sigil-of-retreat)
     * 100% chance to drop 40-60 Bones
     * 100% chance to spawn 15 [Freed Dungeon Souls](./Items;-Materials#freed-dungeon-soul) (multiplied by the number of people participating in the fight)
     * 100% chance to drop [Desiccated Leather](./Items;-Materials#desiccated-leather)
