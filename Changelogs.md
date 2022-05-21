@@ -1,11 +1,15 @@
 ------------
-May 13, 2022 (1.4.0.5) (latest preview version)
+May 13, 18, and 20, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7)
 ------------
+**==Latest preview version==**
+
 Maintenance for preview tml updates.
 
 ------------
-May 2, 2022 (1.4.0.4) (latest stable version)
+May 2, 2022 (1.4.0.4)
 ------------
+**==Latest stable version==**
+
 Small update with some tweaks.
 
 * FIXES:
@@ -216,8 +220,10 @@ Port to tModLoader 1.4 and Journey's End content
     * Bosses
         * Foldfish
 ------------
-Sep 08, 2020 (1.3.1.2) (latest (and last) 1.3 version)
+Sep 08, 2020 (1.3.1.2)
 ------------
+**==Latest (and last) 1.3 version==**
+
 Major and minor bugfixes, and an update to newest Boss Checklist version
 
 * FIXES:
