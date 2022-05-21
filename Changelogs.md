@@ -4,6 +4,7 @@ May 13, 18, and 20, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7)
 **==Latest preview version==**
 
 Maintenance for preview tml updates.
+1.4.0.7: Buffed Sight of Retinazer by halving immunity time (now every shot hits an enemy)
 
 ------------
 May 2, 2022 (1.4.0.4)
