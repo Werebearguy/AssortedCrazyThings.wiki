@@ -1,9 +1,15 @@
+You can find the release dates on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
+
 ------------
-May 13, 18, and 20, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7)
+May preview fixes, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7, 1.4.0.8)
 ------------
-**==Latest preview version==**
+**==Latest preview version, changelogs will be aggregated into the latest release to stable at the end of the month==**
 
 Maintenance for preview tml updates.
+
+**1.4.0.9:**
+
+Fixed Sigil of Emergency not dealing damage
 
 **1.4.0.7:**
 
