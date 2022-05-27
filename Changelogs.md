@@ -1,7 +1,7 @@
 You can find the release dates on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-May preview fixes, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7, 1.4.0.8, 1.4.0.9)
+May preview fixes, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7, 1.4.0.8, 1.4.0.9, 1.4.0.10)
 ------------
 **==Latest preview version, changelogs will be aggregated into the latest release to stable at the end of the month==**
 
