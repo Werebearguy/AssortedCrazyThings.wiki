@@ -6,6 +6,7 @@ May preview fixes, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7, 1.4.0.8, 1.4.0.9, 1.4.0.10)
 **==Latest preview version, changelogs will be aggregated into the latest release to stable at the end of the month==**
 
 Maintenance for preview tml updates.
+* Added hostile slimes towards the list of slimes that are affected by Royal Gel.
 
 **1.4.0.9:**
 
@@ -14,7 +15,7 @@ Maintenance for preview tml updates.
 
 **1.4.0.7:**
 
-Buffed Sight of Retinazer by halving immunity time (now every shot hits an enemy)
+* Buffed Sight of Retinazer by halving immunity time (now every shot hits an enemy)
 
 ------------
 May 2, 2022 (1.4.0.4)
