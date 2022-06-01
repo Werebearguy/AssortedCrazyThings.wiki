@@ -1,26 +1,23 @@
 You can find the release dates on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
-
 ------------
-May preview fixes, 2022 (1.4.0.5, 1.4.0.6, 1.4.0.7, 1.4.0.8, 1.4.0.9, 1.4.0.10)
+May 23, 2022 (1.4.0.10)
 ------------
-**==Latest preview version, changelogs will be aggregated into the latest release to stable at the end of the month==**
+**==Latest preview version==**
 
-Maintenance for preview tml updates.
-* Added hostile slimes towards the list of slimes that are affected by Royal Gel.
+**==Latest stable version==**
 
-**1.4.0.9:**
+Small update with some tweaks between 1.4.0.4 and 1.4.0.10 (preview maintenance)
 
-* Fixed Sigil of Emergency not dealing damage
-* Fixed some incompatibilities with other mods such as Summoner's Shine
-
-**1.4.0.7:**
-
-* Buffed Sight of Retinazer by halving immunity time (now every shot hits an enemy)
+* FIXES:
+    * Fixed Sigil of Emergency not dealing damage
+    * Fixed some incompatibilities with other mods such as Summoner's Shine
+* CHANGES:
+    * Added hostile slimes towards the list of slimes that are affected by Royal Gel.
+    * Buffed Sight of Retinazer by halving immunity time (now every shot hits an enemy)
 
 ------------
 May 2, 2022 (1.4.0.4)
 ------------
-**==Latest stable version==**
 
 Small update with some tweaks.
 
