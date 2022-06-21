@@ -1,8 +1,24 @@
 You can find the release dates on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
+
+------------
+June 21, 2022 (1.4.0.12)
+------------
+**==Latest preview version==**
+
+* Add workshop icon
+
+* FIXES:
+    * Fixed Animated Spell Tome and Gold Giant Grasshopper causing an error on servers
+
+------------
+June 1, 2022 (1.4.0.11)
+------------
+
+* preview maintenance
+
 ------------
 May 23, 2022 (1.4.0.10)
 ------------
-**==Latest preview version==**
 
 **==Latest stable version==**
 
