@@ -273,6 +273,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![SkeletronHand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SkeletronHand.png)
 
 * Rare drop from Skeletron
+* Appearance can be changed with Costume Suitcase
 * Summoned via Skeletron's Spare Hand
 ![SkeletronHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronHandItem.png)
 
@@ -282,6 +283,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![SkeletronPrimeHand](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SkeletronPrimeHand.png)
 
 * Rare drop from Skeletron Prime
+* Appearance can be changed with Costume Suitcase
 * Summoned via Skeletron Prime's Spare Hand
 ![SkeletronPrimeHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronPrimeHandItem.png)
 
