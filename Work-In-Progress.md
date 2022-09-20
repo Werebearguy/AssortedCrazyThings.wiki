@@ -16,3 +16,4 @@ Current Status: released on 1.4-preview and 1.4-stable, working on patches
 ## Premature Changelog
 * Fixes
     * Parasite Container now counts itself as "Dropped Pets" instead of "Hostile NPCs" in the config
+    * Playful Slimelings now counts itself as "Dropped Pets" in the config
