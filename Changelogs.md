@@ -169,6 +169,11 @@ Port to tModLoader 1.4 and Journey's End content
         * New [config](./Config) that lets you control content added by this mod
         * Support for the bestiary
         * Support for Journey Mode research
+    * Accessories
+        * Added [consolation prizes](./Items;-Accessories#consolation) for
+            * Queen Slime
+            * Empress of Light
+        * Added [Crazy Bundle of Assorted Balloons](./Items;-Accessories#crazy-bundle-of-assorted-balloons)
     * Consumables
         * [Soul Harvester Treasure Bag](./Items;-Consumables#treasure-bag-soul-harvester)
     * Pet Vanity
@@ -191,7 +196,7 @@ Port to tModLoader 1.4 and Journey's End content
         * Several vanilla enemies can now drop new pets
             * Lamias drop [Shaking Snake Pot](./Items;-Pets#small-snake)
             * Betsy drops [Parasite Container](./Items;-Pets#metroid)
-            * Empress of [Light drops Bottle of Assorted Fairies](./Items;-Pets#fairy-swarm)
+            * Empress of Light drops [Bottle of Assorted Fairies](./Items;-Pets#fairy-swarm)
             * Eye of Cthulhu drops [Bottle of Restless Eyes](./Items;-Pets#swarm-of-cthulhu)
             * Queen Slime drops [Playful Slimelings](./Items;-Pets#playful-slimelings) and [Bottled Cute Queen Slime](./Items;-Pets#cute-slimes)
         * Several new pets can now be obtained
