@@ -1,6 +1,4 @@
 ## Bugs
-* Soul Harvester's first two stages rarely stand still or behave oddly
-	* Fix: break any blocks or platforms under it to make it fall
 * Consolation Items not dropping in multiplayer because their counter doesn't increment on deaths
 
 ## Issues
