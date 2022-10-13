@@ -1,9 +1,26 @@
-You can find the release dates on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
+You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
+------------
+July 21, 2022 (1.4.0.14)
+------------
+
+**==Latest stable version==**
+
+**==Latest preview version==**
+
+* FIXES:
+    * Fixed mod not loading on 1.4-preview
+    * Fixed True Legendary Wooden Sword projectile not scaling with damage modifiers of any kind
+
+------------
+June 30, 2022 (1.4.0.13)
+------------
+
+* FIXES:
+    * Fixed some pets being visually offset
 
 ------------
 June 21, 2022 (1.4.0.12)
 ------------
-**==Latest preview version==**
 
 * Add workshop icon
 
@@ -19,8 +36,6 @@ June 1, 2022 (1.4.0.11)
 ------------
 May 23, 2022 (1.4.0.10)
 ------------
-
-**==Latest stable version==**
 
 Small update with some tweaks between 1.4.0.4 and 1.4.0.10 (preview maintenance)
 
