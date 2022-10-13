@@ -346,6 +346,15 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 ***
 
+### Woby
+![Woby](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Woby.png)
+
+* Rare drop from Deerclops
+* Summoned via Dog Lover's Badge
+![WobyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WobyItem.png)
+
+***
+
 ## Crafted By Players
 
 ### Abeemination
