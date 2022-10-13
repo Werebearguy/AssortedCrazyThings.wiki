@@ -87,7 +87,7 @@ Note: As of update v1.4, if you use old 1.3 players, your previous costume is no
 * Cute Pumpkin Mask, head slot
 ![PetAccessoryPumpkinMask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryPumpkinMask.png)
 	* Comes in Orange, Green, White, Purple, Melon (Sinister and Innocent variants)
-        * Halloween 2022 special
+	* Halloween update 2022 special
 * Cute Santa Hat, head slot
 * Cute Staff, hand slot
 ![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
