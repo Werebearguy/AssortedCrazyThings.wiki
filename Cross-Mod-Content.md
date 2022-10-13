@@ -2,7 +2,7 @@
 This mod features content or support for other mods if they are enabled. Below you find the additions that will be available in the mod once the respective other mod is enabled.
 
 ## The Amulet of Many Minions
-As of update v1.4.1, and ["The Amulet of Many Minions"]("The Amulet of Many Minions") version 0.16.1, you have access to the following content:
+As of update v1.4.1, and ["The Amulet of Many Minions"](https://steamcommunity.com/sharedfiles/filedetails/?id=2565770836) version 0.16.1, you have access to the following content:
 * 62 combat pets - special items which enable your pets to enter combat:
     * This special item is crafted as a Demon Altar with the original pet item. The recipe is reversible.
     * The item is labeled as "Original Name (AoMM version)".
