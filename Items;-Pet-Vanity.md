@@ -80,7 +80,7 @@ Note: As of update v1.4, if you use old 1.3 players, your previous costume is no
 * Cute Mittens, accessory slot
 ![PetAccessoryMittens](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryMittens.png)
 	* Comes in Red, Orange, Gold, Yellow, Green, Blue, Purple, Pink, White, Gray, Black
-![PetAccessoryXmasHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryXmasHat.png)
+* Cute Santa Hat, head slot ![PetAccessoryXmasHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryXmasHat.png)
 	* Comes in Red, Green
 * Cute Party Hat, head slot
 ![PetAccessoryPartyHat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryPartyHat.png)
@@ -88,7 +88,6 @@ Note: As of update v1.4, if you use old 1.3 players, your previous costume is no
 ![PetAccessoryPumpkinMask](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryPumpkinMask.png)
 	* Comes in Orange, Green, White, Purple, Melon (Sinister and Innocent variants)
 	* Halloween update 2022 special
-* Cute Santa Hat, head slot
 * Cute Staff, hand slot
 ![PetAccessoryStaff](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/PetVanity/PetAccessoryStaff.png)
 	* Comes in Amber, Amethyst, Diamond, Emerald, Ruby, Sapphire, Topaz, Magic
