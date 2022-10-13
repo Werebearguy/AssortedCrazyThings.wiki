@@ -200,6 +200,7 @@ Port to tModLoader 1.4 and Journey's End content
             * Wall Fragments
         * New [Cute Slime vanity items](./Items;-Pet-Vanity#available-items) have been added
             * Cute Bunny Suit
+            * Cute Party Hat
     * Placeables
         * 4 [Paintings](./Items;-Placeable#paintings): "Fields of Joy", "A Study of Slate", "The Portrait", and "SCP-3515"
         * [Soul Harvester Relic](./Items;-Placeable#soul-harvester-relic)
