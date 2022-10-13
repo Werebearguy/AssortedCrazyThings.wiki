@@ -31,6 +31,7 @@ Most of this config contains toggles that let you control content added by this 
 * `Accessories`: Accesssories with effects. Defaults to `On`
 * `Vanity Accessories`: Accessories without effects. Defaults to `On`
 * `Boss Consolation`: [Accessories](./Items;-Accessories#consolation) that drop for failing to defeat a vanilla boss within 5 attempts. Defaults to `On`
+* `'The Amulet of Many Minions' cross-mod content`: Content that is available when the ["The Amulet of Many Minions"](https://steamcommunity.com/sharedfiles/filedetails/?id=2565770836) mod is enabled, such as combat pets
 * `Cute Slimes Potion Only`: Affects the way [Cute Slimes](./NPCs;-Common-Entities#cute-slimes) spawn and how the [Jellied Ale](./Items;-Consumables#jellied-ale) works. Defaults to `On`
     * Only works if `Cute Slimes` are enabled beforehand
     * `On`: Cute Slimes won't naturally spawn. Consuming Jellied Ale makes them spawn for the duration of the buff
