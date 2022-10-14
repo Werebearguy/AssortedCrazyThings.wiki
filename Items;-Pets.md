@@ -196,7 +196,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![BrainOfConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BrainOfConfusion.png)
 
 * Rare drop from Brain of Cthulhu
-* AoMM version: Flying Ranged. Pulses confusion and poison at enemies
+* AoMM version: Flying Ranged. Pulses confusion and neurotoxin (a damage over time debuff) at enemies
 * Summoned via Brain of Confusion 
 ![BrainofConfusionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusionItem.png)
 
