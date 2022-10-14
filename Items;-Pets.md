@@ -1,3 +1,6 @@
+## Disclaimer
+**Pets that mention _AoMM version_ in their description are describing cross-mod content features with ["The Amulet of Many Minions"](.wiki/Cross-Mod-Content#the-amulet-of-many-minions).**
+
 ## Caught With Bug Net
 See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn where to find the required enemies
 
@@ -5,6 +8,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![AnimatedTome](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/AnimatedTome.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Ranged. Fires colorful magic at enemies
 * Summoned via Animated Tome
 ![AnimatedTomeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AnimatedTomeItem.png)
 
@@ -13,6 +17,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Chunky
 ![Chunky](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Chunky.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Chunky
 ![ChunkyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyItem.png)
 
@@ -21,6 +26,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Cute Gastropod
 ![CuteGastropod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteGastropod.png)
 
+* AoMM version: Flying Ranged. Fires lasers at enemies
 * Summoned via Mysterious Pod
 ![CuteGastropodItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteGastropodItem.png)
 
@@ -29,6 +35,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Fairy Slime
 ![FairySlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/FairySlime.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Fairy Slime
 ![FairySlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/FairySlimeItem.png)
 
@@ -37,6 +44,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Horned Slime
 ![HornedSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/HornedSlime.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Horned Slime
 ![HornedSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/HornedSlimeItem.png)
 
@@ -45,6 +53,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Joyous Slime
 ![JoyousSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/JoyousSlime.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Joyous Slime
 ![JoyousSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/JoyousSlimeItem.png)
 
@@ -53,6 +62,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Meatball
 ![Meatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Meatball.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Meatball
 ![MeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MeatballItem.png)
 
@@ -61,6 +71,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Ocean Slime
 ![OceanSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/OceanSlime.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Ocean Slime
 ![OceanSlimelItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/OceanSlimeItem.png)
 
@@ -70,6 +81,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![StingSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/StingSlime.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Sting Slime
 ![StingSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StingSlimeItem.png)
 
@@ -78,6 +90,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Turtle Slime
 ![TurtleSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TurtleSlime.png)
 
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Turtle Slime
 ![TurtleSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TurtleSlimeItem.png)
 
@@ -87,6 +100,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungHarpy.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Clump of Down Feathers
 ![YoungHarpyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungHarpyItem.png)
 
@@ -98,6 +112,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from any Antlion enemy
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Charges at enemies
 * Summoned via Antlion Egg
 ![MiniAntlionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniAntlionItem.png)
 
@@ -107,6 +122,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![BabyOcram](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyOcram.png)
 
 * Rare drop from [Spawn of Ocram](./NPCs;-Common-Entities#spawn-of-ocram)
+* AoMM version: Flying Ranged. Periodically spawns and fires eyes at enemies. Max 3 eyes at any time
 * Summoned via Baby Ocram
 ![BabyOcramItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyOcramItem.png)
 
@@ -116,6 +132,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![Goblet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Goblet.png)
 
 * Rare drop from Goblin Invasion enemies
+* AoMM version: Ground Melee. Charges at enemies
 * Summoned via Goblet Battle Standard
 ![GobletItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GobletItem.png)
 
@@ -125,6 +142,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![IlluminantSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/IlluminantSlime.png)
 
 * Rare drop from Illuminant Slime
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Illuminant Slime
 ![IlluminantSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/IlluminantSlimeItem.png)
 
@@ -135,6 +153,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from any Mummy enemy
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Charges at enemies
 * Summoned via Gilded Coffin
 ![LilWrapsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LilWrapsItem.png)
 
@@ -144,6 +163,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![MiniMegalodon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/MiniMegalodon.png)
 
 * Guaranteed drop from [Little Megalodon](./NPCs;-Common-Entities#megalodon)
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Small Megalodon Tooth
 ![MegalodonItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MiniMegalodonItem.png)
 
@@ -153,6 +173,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![RainbowSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/RainbowSlime.png)
 
 * Rare drop from Rainbow Slime
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Rainbow Slime
 ![RainbowSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/RainbowSlimeItem.png)
 
@@ -163,6 +184,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Lamias
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Ranged. Fires dark magic at enemies
 * Summoned via Shaking Snake Pot
 ![CuteLamiaPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteLamiaPetItem.png)
 
@@ -174,6 +196,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![BrainOfConfusion](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BrainOfConfusion.png)
 
 * Rare drop from Brain of Cthulhu
+* AoMM version: Flying Ranged. Pulses confusion and poison at enemies
 * Summoned via Brain of Confusion 
 ![BrainofConfusionItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BrainofConfusionItem.png)
 
@@ -195,6 +218,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![FairySwarm](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/FairySwarm.png)
 
 * Rare drop from Empress of Light
+* AoMM version: Flying Ranged. Creates a damaging aura around the player with strong knockback
 * Summoned via Bottle of Assorted Fairies
 ![FairySwarmItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/FairySwarmItem.png)
 
@@ -205,6 +229,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Betsy
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Parasite Container
 ![MetroidPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/MetroidPetItem.png)
 
@@ -215,6 +240,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Duke Fishron
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Soggy Fish Cake
 ![PetFishronItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetFishronItem.png)
 
@@ -225,6 +251,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Plantera
 * Latches onto enemies in close proximity
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Cannot be dyed
 * Summoned via Potted Plantera Seed
 ![PetPlanteraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetPlanteraItem.png)
@@ -235,6 +262,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![PetQueenSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetQueenSlime.png)
 
 * Rare drop from Queen Slime
+* AoMM version: Mixed Melee. Flies into and bounces towards enemies
 * Summoned via Playful Slimelings
 ![PetQueenSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetQueenSlimeItem.png)
 
@@ -244,6 +272,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![PrinceSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PrinceSlime.png)
 
 * Rare drop from King Slime
+* AoMM version: Ground Melee. Bounces towards enemies
 * Summoned via Bottled Prince Slime
 ![PrinceSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PrinceSlimeItem.png)
 
@@ -252,7 +281,8 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Queen Larva
 ![QueenLarva](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/QueenLarva.png)
 
-* Rare drop from Queen Bee 
+* Rare drop from Queen Bee
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Appearance can be changed with Costume Suitcase
 * Summoned via Queen Larva
 ![QueenLarvaItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/QueenLarvaItem.png)
@@ -264,6 +294,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Golem 
 * Shoots weak bouncing fireballs towards enemies in close proximity
+* AoMM version: Flying Ranged. Fires bouncing fireballs at enemies
 * Summoned via Replica Golem Head
 ![PetGolemHeadItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGolemHeadItem.png)
 
@@ -274,6 +305,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Skeletron
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Skeletron's Spare Hand
 ![SkeletronHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronHandItem.png)
 
@@ -284,6 +316,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from Skeletron Prime
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Mixed. Saw and Vice fly into and tackle enemies. Laser and Cannon fire lasers and cannonballs at enemies
 * Summoned via Skeletron Prime's Spare Hand
 ![SkeletronPrimeHandItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SkeletronPrimeHandItem.png)
 
@@ -293,6 +326,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![SwarmofCthulhu](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SwarmofCthulhu.png)
 
 * Rare drop from Eye of Cthulhu
+* AoMM version: Flying Ranged. Spawns eyeballs that home in on enemies
 * Summoned via Bottle of Restless Eyes
 ![SwarmofCthulhuItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SwarmofCthulhuItem.png)
 
@@ -302,6 +336,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![TrueObservingEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TrueObservingEye.png)
 
 * Rare drop from Moon Lord
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via True Observing Eye
 ![TrueObservingEyeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TrueObservingEyeItem.png)
 
@@ -311,6 +346,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![PetEaterOfWorlds](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetEaterOfWorlds.png)
 
 * Rare drop from Eater of Worlds
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Cracked Worm Egg
 ![PetEaterofWorldsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetEaterofWorldsItem.png)
 
@@ -321,6 +357,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 * Rare drop from The Destroyer
 * Also summons two drones that fire weak lasers towards enemies in close proximity
+* AoMM version: Flying Mixed. Flies into and tackles enemies. Drones shoot lasers
 * Summoned via Destroyer's Core
 ![PetDestroyerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetDestroyerItem.png)
 
@@ -330,6 +367,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![TinyTwins](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TinyTwins.png)
 
 * Rare drop from The Twins
+* AoMM version: Flying Ranged. Retinazer fires lasers at enemies. Spazmatism fires cursed flames at enemies
 * Summoned via Tiny Twins
 ![TinyTwinsItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TinyTwinsItem.png)
 
@@ -341,6 +379,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 * Rare drop from Wall of Flesh
 * Spawns three pets at once
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Mixed. Eyes shoot lasers at enemies. Mouth flies into and tackles enemies
 * Summoned via Wall Fragment
 ![WallFragmentItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WallFragmentItem.png)
 
@@ -361,6 +400,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![Abeemination](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Abeemination.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Bounces towards enemies
 * Crafted at a Demon Altar with Abeemination x1 + Life Fruit x1
 * Summoned via Abeemination
 ![AbeeminationItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AbeeminationItem.png)
@@ -370,6 +410,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Alien Hornet
 ![AlienHornet](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/AlienHornet.png)
 
+* AoMM version: Flying Ranged. Fires glowing stingers at enemies
 * Crafted at a Demon Altar with Nectar x1 + Vortex Fragment x10
 * Summoned via Vortex Nectar
 ![AlienHornetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AlienHornetItem.png)
@@ -379,6 +420,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Baby Crimera
 ![BabyCrimera](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyCrimera.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Vertebrae x10
 * Summoned via Juicy Vertebrae
 ![BabyCrimeraItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyCrimeraItem.png)
@@ -388,6 +430,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Baby Ichor Sticker
 ![BabyIchorSticker](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/BabyIchorSticker.png)
 
+* AoMM version: Flying Ranged. Spits ichor at enemies. After reaching Hallowed Combat Pet Emblem tier, it will also inflict the Ichor debuff on enemies.
 * Crafted at a Demon Altar with Vertebrae x15 + Ichor x5
 * Summoned via Sleeping Ichor Sticker
 ![BabyIchorStickerItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/BabyIchorStickerItem.png)
@@ -397,6 +440,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Chunky and Meatball
 ![ChunkyAndMeatball](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/ChunkyAndMeatball.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with [Chunky's Eye](./Items;-Materials#chunkys-eye) x1 + [Meatball's Eye](./Items;-Materials#meatballs-eye) x1
 * Summoned via Chunky and Meatball
 ![ChunkyandMeatballItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/ChunkyandMeatballItem.png)
@@ -406,6 +450,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Companion Soul
 ![CompanionDungeonSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CompanionDungeonSoul.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Changes its expression depending on the circumstances
 * Crafted at a Crystal Ball with [Companion Soul (Light Pet slot)](./Items;-Pets#companion-soul-1) x1
 * Summoned via Companion Soul (Pet slot)
@@ -417,6 +462,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![CursedSkull](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CursedSkull.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Bone x10
 * Summoned via Inert Skull
 ![CursedSkullItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CursedSkullItem.png)
@@ -426,6 +472,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Detached Hungry
 ![DetachedHungry](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DetachedHungry.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Hellstone Ore x10 + Rotten Chunk x10
 * Summoned via Unconscious Hungry
 ![DetachedHungryItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DetachedHungryItem.png)
@@ -436,6 +483,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![DocileDemonEye](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DocileDemonEye.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Mixed. Flies into and tackles enemies. Shoots lasers if laser costume is selected
 * Crafted at a Demon Altar with Black Lens x1 + Lens x1
 * Summoned via Docile Demon Eye
 ![DocileDemonEyeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DocileDemonEyeItem.png)
@@ -445,6 +493,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Drumstick Elemental
 ![DrumstickElemental](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DrumstickElemental.png)
 
+* AoMM version: Flying Ranged. Fires chicken nuggets at enemies
 * Crafted at a Cooking Pot with Duck or Mallard Duck x1
 * Summoned via Magical Drumstick
 ![DrumstickElementalItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DrumstickElementalItem.png)
@@ -454,6 +503,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Enchanted Sword
 ![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/EnchantedSword.png)
 
+* AoMM version: Flying Melee. Flies into and swings at enemies
 * Crafted at a Demon Altar with Enchanted Sword x1
 * Summoned via Enchanted Sword
 ![EnchantedSwordItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSwordItem.png)
@@ -464,6 +514,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![DynamiteBunny](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DynamiteBunny.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Charges at and explodes on enemies
 * Crafted at a Demon Altar with Dynamite x1 + Carrot x1 or with Explosive Bunny x1
 * Summoned via Dynamite Carrot
 ![DynamiteBunnyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DynamiteBunnyItem.png)
@@ -474,6 +525,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![LifelikeMechanicalFrog](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/LifelikeMechanicalFrog.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Charges at enemies
 * Crafted at any Anvil with Frog x1
 * Summoned via Lifelike Mechanical Frog
 ![LifelikeMechanicalFrogItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/LifelikeMechanicalFrogItem.png)
@@ -483,6 +535,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Number Muncher
 ![NumberMuncher](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/NumberMuncher.png)
 
+* AoMM version: Ground Ranged. Fires math equations at enemies
 * Crafted at a Bookcase with Text statue "1" x2
 * Summoned via Archaic Storage Device
 ![NumberMuncherItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/NumberMuncherItem.png)
@@ -493,6 +546,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![Pigronata](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Pigronata.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Pigronata x1 + Life Fruit x1
 * Summoned via Pigronata
 ![PigronataItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PigronataItem.png)
@@ -503,6 +557,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![PetGoldfish](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetGoldfish.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Fish Statue x1
 * Summoned via Possessed Fish Idol
 ![PetGoldfishItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetGoldfishItem.png)
@@ -512,6 +567,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Tortured Soul
 ![TorturedSoul](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/TorturedSoul.png)
 
+* AoMM version: Flying Ranged. Fires exorbitant taxes at enemies
 * Crafted at a Demon Altar with Classy Cane x1
 * Summoned via Tortured Soul
 ![TorturedSoulItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorturedSoulItem.png)
@@ -522,6 +578,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![VampireBat](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/VampireBat.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Broken Bat Wing x2 + Soul of Night x10
 * Summoned via Fixed Bat Wing
 ![VampireBatItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/VampireBatItem.png)
@@ -531,6 +588,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Vengeful Invader's Ghost
 ![GhostMartian](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/GhostMartian.png)
 
+* AoMM version: Flying Ranged. Spawns a drone that damages enemies in a small radius
 * Crafted at an Anvil + Ecto Mist with Martian Conduit Plating x25
 * Summoned via K-II Meter
 ![GhostMartianItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/GhostMartianItem.png)
@@ -541,6 +599,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![YoungWyvern](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/YoungWyvern.png)
 
 * Appearance can be changed with Costume Suitcase
+* AoMM version: Ground Melee. Charges at enemies
 * Crafted at a Workbench with Wyverntail x1
 * Summoned via Wyverntail 
 ![YoungWyvernItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/YoungWyvernItem.png)
@@ -613,6 +672,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Demon Heart
 ![DemonHeart](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DemonHeart.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Crafted at a Demon Altar with Demon Heart x1
 * Summoned via Demon Heart 
 ![DemonHeartItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/DemonHeartItem.png)
@@ -625,6 +685,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![StubbornBird](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetHarvester.png)
 
 * Drops from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Summoned via Stubborn Bird Soul
 ![PetHarvesterItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/PetHarvesterItem.png)
 
@@ -636,6 +697,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![StrangeRobot](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/StrangeRobot.png)
 
 * Rarely sold by Traveling Merchant for 1 platinum
+* AoMM version: Ground Ranged. Fires unpredictable lasers at enemies
 * Summoned via Odd Mechanical Device
 ![StrangeRobotItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/StrangeRobotItem.png)
 
@@ -645,6 +707,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![SuspiciousNugget](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/SuspiciousNugget.png)
 
 * Rarely sold by Traveling Merchant for 50 platinum
+* AoMM version: Ground Melee. Charges at and stabs enemies
 * Summoned via Suspicious Nugget
 ![SuspiciousNuggetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/SuspiciousNuggetItem.png)
 
@@ -655,6 +718,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ### Prehistoric Shrimp
 ![Anomalocaris](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Anomalocaris.png)
 
+* AoMM version: Flying Melee. Flies into and tackles enemies
 * Rarely caught from fishing in oceans
 * Summoned via Ornery Shrimp
 ![AnomalocarisItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/AnomalocarisItem.png)
