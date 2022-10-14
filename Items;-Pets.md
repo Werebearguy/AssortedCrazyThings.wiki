@@ -1,5 +1,5 @@
 ## Disclaimer
-**Pets that mention _AoMM version_ in their description are describing cross-mod content features with ["The Amulet of Many Minions"](.wiki/Cross-Mod-Content#the-amulet-of-many-minions).**
+**Pets that mention _AoMM version_ in their description are describing cross-mod content features with ["The Amulet of Many Minions"](./Cross-Mod-Content#the-amulet-of-many-minions).**
 
 ## Caught With Bug Net
 See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn where to find the required enemies
