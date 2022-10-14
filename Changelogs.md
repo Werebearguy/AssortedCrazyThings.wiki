@@ -1,11 +1,40 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
+
 ------------
-July 21, 2022 (1.4.0.14)
+Oct 14, 2022 (1.4.1)
 ------------
 
 **==Latest stable version==**
 
 **==Latest preview version==**
+
+Medium size update containing cross-mod content with the ["The Amulet of Many Minions"](https://steamcommunity.com/sharedfiles/filedetails/?id=2565770836) mod.
+
+* FIXES
+    * Fixed some content being mislabeled in the config causing certain features to not work under some configurations
+    * Fixed Breath of Spazmatism and True Legendary Wooden Sword projectiles not counting as their intended class
+    * Fixed Cute Pink Slime pet not being its proper size and floating above the ground
+    * Fixed Possessed Goldfish running away after the player was submerged in water once
+    * Fixed Tiny Ominous Coin (which summons Dwarf Cultist) not being equipable in the light pet slot
+    * Fixed Swarm of Cthulhu and Fairy Swarm getting stuck inside the player after a while
+* ADDITIONS
+    * General
+        * Added cross-mod content with the ["The Amulet of Many Minions"](./Cross-Mod-Content#the-amulet-of-many-minions) mod
+            * 62 pets (all existing pets except Cute Slimes and light pets) received a ["combat pet"](https://terrariamods.fandom.com/wiki/AmuletOfManyMinions/CombatPets) item
+            * Only available if that mod is enabled (and up-to-date)
+            * Toggleable in the config
+    * Accessories
+        * Added Deerclops [consolation prize](./Items;-Accessories#consolation)
+    * Pets
+        * Several vanilla enemies can now drop new pets
+            * Deerclops drops [Dog Lover's Badge](./Items;-Pets#woby)
+    * Pet Vanity
+        * New [Cute Slime vanity items](./Items;-Pet-Vanity#available-items) have been added
+            * Cute Pumpkin Mask 
+
+------------
+July 21, 2022 (1.4.0.14)
+------------
 
 * FIXES:
     * Fixed mod not loading on 1.4-preview
@@ -200,7 +229,6 @@ Port to tModLoader 1.4 and Journey's End content
             * Wall Fragments
         * New [Cute Slime vanity items](./Items;-Pet-Vanity#available-items) have been added
             * Cute Bunny Suit
-            * Cute Party Hat
     * Placeables
         * 4 [Paintings](./Items;-Placeable#paintings): "Fields of Joy", "A Study of Slate", "The Portrait", and "SCP-3515"
         * [Soul Harvester Relic](./Items;-Placeable#soul-harvester-relic)
