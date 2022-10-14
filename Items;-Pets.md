@@ -630,6 +630,8 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 * Summoned via Godly Torch
 ![TorchGodLightPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorchGodLightPetItem.png)
 
+***
+
 ### Personal Moon
 ![PetMoon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/PetMoon.png)
 
