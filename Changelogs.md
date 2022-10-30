@@ -1,10 +1,25 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-Oct 14, 2022 (1.4.1)
+Oct 30, 2022 (1.4.2)
 ------------
 
 **==Latest stable version==**
+
+Small update containing some halloween themed pet vanity.
+
+* FIXES
+    * Fixed transparency on Baby Ichor Sticker pet
+* ADDITIONS
+    * Pet Vanity
+        * Added new appearances to several pets, found when using the Costume Suitcase
+            * Joyous Slime
+            * Docile Demon Eye
+            * Posessed Goldfish
+
+------------
+Oct 14, 2022 (1.4.1)
+------------
 
 **==Latest preview version==**
 
