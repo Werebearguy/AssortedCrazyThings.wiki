@@ -27,7 +27,7 @@ Medium size update changing the first encounter with the Soul Harvester as well 
         * Buffed Dessicated Leather drop amount from 1 to 2
         * Nerfed soul absorb count from 15 to 36, thus taking longer to transform
     * Buffed Everburning Candle to inflict Hel-fire, Everfrozen Candle to inflict Frostbite. Same buffs apply to Everburning Candelabra
-    * Buffed Plague of Toads cloud duration to 5 minutes
+    * Buffed Plague of Toads cloud duration from 1 to 5 minutes
     * Changed Everglow Lantern recipe and sprite to match new weapons
     * Reworked Sigil of Pain Suppression to [Sigil of the Wing](./Items;-Accessories#sigil-of-the-wing)
     * Reworked Sigil of Retreat to [Sigil of the Talon](./Items;-Accessories#sigil-of-the-talon)
