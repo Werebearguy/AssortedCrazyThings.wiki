@@ -224,6 +224,7 @@ The following items are rewarded for failing to defeat a vanilla boss within 5 a
 * Broken Lens (Eye of Cthulhu) ![EyeOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EyeOfCthulhuGitgud.png)
 * Insanity-B-Gone (Brain of Cthulhu) ![BrainOfCthulhuGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/BrainOfCthulhuGitgud.png)
 * Toy Seagull (Eater of Worlds) ![EaterOfWorldsGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EaterOfWorldsGitgud.png)
+* Deerclops Effigy (Deerclops) ![DeerclopsGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/DeerclopsGitgud.png)
 * Honey Thimble (Queen Bee) ![QueenBeeGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/QueenBeeGitgud.png)
 * Carton of Soy Milk (Skeletron) ![SkeletronGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SkeletronGitgud.png)
 * Wall of Flesh Voodoo Doll (Wall of Flesh) ![WallOfFleshGitgud](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/WallOfFleshGitgud.png)
