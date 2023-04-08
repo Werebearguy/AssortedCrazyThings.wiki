@@ -54,7 +54,7 @@
 ## Dropped By Enemies
 
 ### Treasure Bag (Soul Harvester)
-![HarvesterTreasureBag](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Items/Consumables/HarvesterTreasureBag.png)
+![HarvesterTreasureBag](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Consumables/HarvesterTreasureBag.png)
 
 * Contains the [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)'s usual drops from normal mode
 * Drops in expert mode and above
