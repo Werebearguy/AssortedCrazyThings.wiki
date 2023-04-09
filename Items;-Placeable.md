@@ -1,10 +1,16 @@
 ## Useful
 
+### Antique Chest
+![AntiqueChest](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueChest.png)
+* Obtained from the [Soul Harvester Room](./World-Generation#soul-harvester-room) in the dungeon after unlocking it with a Golden Key ![AntiqueChestItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueChestItem.png)
+
+***
+
 ### Star Rod
 ![StarRod](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/StarRod.png)
 * Crafted via Anvil with Gold/Platinum Bar x10 + Demonite/Crimtane Bar x5 + Fallen Star x25 ![StarRodItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/StarRodItem.png)
 * Attracts Falling Stars when activated and player is in range of the "Star Rod" Buff at night
-	* Technically, this means that any Falling Stars that decide to spawn in a 5 screen range left/right of you are going to be redirected to spawn on the screen instead. This covers 28% of a small world and 15% of a large world
+    * Technically, this means that any Falling Stars that decide to spawn in a 5 screen range left/right of you are going to be redirected to spawn on the screen instead. This covers 28% of a small world and 15% of a large world
 
 ***
 
@@ -14,12 +20,22 @@
 ![WyvernCampfireItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/WyvernCampfireItem.png)
 * Acts like a regular campfire
 * When activated and player is in range of the "Cozy Fire" Buff:
-	* Wyverns will disappear
-	* Player receives no knockback from harpy feathers
+    * Wyverns will disappear
+    * Player receives no knockback from harpy feathers
 
 ***
 
 ## Vanity/Decoration
+
+### Antique Cage
+![AntiqueCage](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueCage.png) 
+![AntiqueCageLocked](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueCageLocked.png)
+* Obtained from the [Soul Harvester Room](./World-Generation#soul-harvester-room) in the dungeon after unlocking it with an Antique Key ![AntiqueCageItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueCageItem.png) ![AntiqueKey](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/AntiqueKey.png)
+* Placeable on walls
+* The item places the open variant, it cannot be closed or locked
+* The key is located in the Antique Chest which is also generated inside the room
+
+***
 
 ### Costume Dresser
 ![VanityDresser](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/VanityDresser.png)
