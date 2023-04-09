@@ -19,7 +19,7 @@
 
 ***
 
-### Sigil the Talon
+### Sigil of the Talon
 ![SigilOfTheTalon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SigilOfTheTalon.png)
 * Allows your grappling hooks to deal damage when extending. Can hit up to 3 enemies
     * First hit deals 75% of your last held weapon's damage
