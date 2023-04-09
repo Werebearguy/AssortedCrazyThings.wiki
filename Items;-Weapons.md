@@ -172,7 +172,7 @@
 * Fast speed
 * Very weak knockback
 * Summons a bone storm that attacks enemies with extending talons
-    * Enemies within 14 tiles and line of sight of the storm will get punched by an extending claw
+    * Enemies within 14 tiles and line of sight of the storm will be struck by an extending claw
     * Storm lasts 5 minutes. Summoning another storm will despawn the old one
 * Recipe: Crafted at any Anvil with Bone x25 + Freed Dungeon Soul x10 + Dessicated Leather x1
 
