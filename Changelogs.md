@@ -12,6 +12,7 @@ Small size update porting the mod to 1.4.4, adding some new pets, and making the
     * Fixed Guide Voodoorang potentially summoning more than one Wall of Flesh if submerged in lava and more than one Guide is present
     * Fixed missing "Daytime" and "Graveyard" bestiary tags on some entities
     * Fixed Stone Soldier sword attack range being inconsistent
+    * Fixed Cute Dungeon and Cute Lava Slime dropping gel
     * Fixed Dessicated Leather drop from Treasure Bag (Soul Harvester) being 1x50% instead of 2x100%
 * CHANGES
     * All stackable items now have a maximum stack of 9999
