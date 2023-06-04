@@ -135,7 +135,7 @@
 * Increased mana regeneration and jump height 
     * Effect does not stack with Star in a Bottle
 * Glows in the dark
-* Recipe: Crafted at a Tinkerer's Workbench with [Massive Bundle of Balloons](./Items;-Accessories#massive-bundle-of-balloons) x1 + [Star Wisp Balloon](./Items;-Accessories#star-wisp-balloon) x1 + [Silly Balloon Kit](/Items;-Accessories#silly-balloon-kit) x1 + Bundled Party Balloons x1 + Balloon Animal x1
+* Recipe: Crafted at a Tinkerer's Workbench with [Massive Bundle of Balloons](./Items;-Accessories#massive-bundle-of-balloons) x1 + [Star Wisp Balloon](./Items;-Accessories#star-wisp-balloon) x1 + [Silly Balloon Kit](./Items;-Accessories#silly-balloon-kit) x1 + Bundled Party Balloons x1 + Balloon Animal x1
 
 ***
 
