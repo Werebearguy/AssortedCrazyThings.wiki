@@ -122,39 +122,6 @@
 * Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Wisp in a Bottle x1
 
 ***
-
-## Vanity
-
-### Cobballoon
-![Cobballoon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/Cobballoon.png)
-* A balloon made of rocks, don't ask how
-* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + White String x1 + Stone Block x25
-
-***
-
-### Eye-lloon
-![Eyelloons](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/Eyelloons.png)
-* A Demon Eye balloon, for your Demon Eye needs!
-    * Comes in four shapes and three colors each
-* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1
-
-***
-    
-### Retinazer Eye-lloon
-![EyelloonRetinazer](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/EyelloonRetinazer.png)
-* A Demon Eye balloon, for your Demon Eye needs!
-    * Eye-lloon that resembles Retinazer
-* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
-
-***
-    
-### Spazmatism Eye-lloon
-![SpazmatismEyelloon](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SpazmatismEyelloon.png)
-* A Demon Eye balloon, for your Demon Eye needs!
-    * Eye-lloon that resembles Spazmatism
-* Recipe: Crafted at a Tinkerer's Workbench with Shiny Red Balloon x1 + Lens x1 + Soul of Sight x1
-
-***
     
 ## Combined Accessories
 
@@ -208,6 +175,14 @@
 * Recipe: Crafted at a Tinkerer's Workbench with [Star in a Balloon](./Items;-Accessories#star-in-a-balloon) x1 + [Wisp in a Balloon](./Items;-Accessories#wisp-in-a-balloon) x1
 
 ***
+
+## Sold by NPCs
+
+![SillyBalloonKitItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SillyBalloonKitItem.png)
+![SillyBalloonKit](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SillyBalloonKit.png)
+* Inflate a fun party balloon to carry around
+* Left click to pick a different balloon
+* Sold by Party Girl for 5 gold
 
 ## Consolation
 The following items are rewarded for failing to defeat a vanilla boss within 5 attempts
