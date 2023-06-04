@@ -269,11 +269,12 @@
 
 ## Cute Slimes
 
-![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/CuteSlime.png)
+![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * Passive humanoid Slimes of various colors
 * Show up as "rare creatures" via Lifeform Alalyzer
-* Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts
+* Bar some exceptions, spawn conditions and size matches their vanilla slime counterparts. Exceptions are listed 
+[here](./Items;-Pets#cute-slimes)
 * Can be captured with a Bug Net
 * Affected by Guide To Critter Companionship
 * Does not harm the player
@@ -281,14 +282,24 @@
 * Spawn rate can be increased via [Jellied Ale](./Items;-Consumables#jellied-ale)
 * No, they don't spawn during Slime Rain Event or the King Slime fight
 * Spawn conditions:
-    * Black, Blue, Green, Pink, Purple, Rainbow, Red and Yellow:
+    * Black, Blue, Green, Purple, Rainbow, Red and Yellow:
         * During the day on the Surface. Doesn't spawn in or around towns and near evil biomes
+    * Pink:
+        * Rare variant that can replace any naturally spawning Cute <Color> Slime that isn't Dungeon, Pink, Lava, Shimmer, Toxic, Golden, or Christmas
     * Corrupt:
         * In Hardmode in the Surface Corruption. During blood moon, in the Surface Crimson
+    * Corrupt Jungle:
+        * In Hardmode in the Surface Corruption Jungle. During blood moon, in the Surface Crimson
     * Crimson:
         * In Hardmode in the Surface Crimson. During blood moon, in the Surface Corruption
+    * Crimson Jungle:
+        * In Hardmode in the Surface Crimson Jungle. During blood moon, in the Surface Corruption Jungle
     * Dungeon:
         * In the Dungeon after Skeletron has been defeated. Doesn't spawn in or around towns and near evil biomes
+    * Golden:
+        * Rare variant that is only found on Celebrationmk10 and get fixed boi worlds that can replace any naturally spawning Cute <Color> Slime that isn't Dungeon, Pink, Lava, Shimmer, Toxic, Golden, or Christmas
+    * Honey:
+        * Inside Bee Hives (The player does not have to be inside one). Doesn't spawn in or around towns
     * Ice:
         * During the day in the Surface Tundra. Doesn't spawn in or around towns
     * Illuminant:
@@ -297,11 +308,19 @@
         * During the day in the Surface Jungle. Doesn't spawn in or around towns
     * Lava:
         * In the Underworld. Doesn't spawn in or around towns
+    * Pink Ice:
+        * During the day in the Hallowed Surface Tundra
+    * Purple Ice:
+        * During the day in the Corrupted Surface Tundra
+    * Red Ice:
+        * During the day in the Crimson Surface Tundra
     * Sand:
         * In the Surface Desert. Doesn't spawn in or around towns and near evil biomes
     * Toxic:
         * In Hardmode in the Underground (between Surface and Caverns). Doesn't spawn in or around towns and near evil biomes
     * Christmas:
         * During the holiday season, during the day on the Surface. Doesn't spawn in or around towns and near evil biomes
-		
+    * Shimmer:
+        * When any Cute Slime that isn't Dungeon, Pink, Lava, Shimmer, Toxic, Golden, or Christmas is submerged in Shimmer
+
 ***
