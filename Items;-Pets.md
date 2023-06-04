@@ -731,12 +731,12 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![CuteSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/CuteSlime.png)
 
 * [Captured with a Bug Net](./NPCs;-Common-Entities#cute-slimes)
-* Summoned via Bottled Cute <Color> Slime
+* Summoned via Bottled Cute \<Color\> Slime
 * Bottled Cute Princess Slime is a rare drop from King Slime
 * Bottled Cute Queen Slime is a rare drop from Queen Slime
-* Bottled Cute Shimmer Slime is obtained by throwing any Bottled Cute <Color> Slime into Shimmer.
+* Bottled Cute Shimmer Slime is obtained by throwing any Bottled Cute \<Color\> Slime into Shimmer.
     * It is also obtained by capturing a Cute Slime that was submerged in Shimmer:
         * [Cute Gastropod](./Items;-Pets#cute-gastropod)
-        * Any Cute <Color> Slime that isn't Dungeon, Pink, Lava, Shimmer, Toxic, Golden, or Christmas
+        * Any Cute \<Color\> Slime that isn't Dungeon, Pink, Lava, Shimmer, Toxic, Golden, or Christmas
 
 ![CuteSlimeItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/CuteSlimeItem.png)
