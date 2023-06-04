@@ -60,6 +60,7 @@
 ![StrangeSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StrangeSlime.png)
 
 * Slimes carrying Strange Plants on their head
+* Will transform into Shimmer Slime when submerged into Shimmer
 * Drops a matching Strange Plant upon defeat
 
 ***
@@ -89,6 +90,7 @@
 ![Bass](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/Bass.png)
 
 * Friendly fish that flees when you enter water in its proximity
+* Will transform into Faeling when submerged into Shimmer
 * Drops Bass
 * Does not harm the player
 
@@ -98,6 +100,7 @@
 ![BloatedBaitThief](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/BloatedBaitThief.png)
 
 * A fat and friendly fish that flees when you enter water in its proximity
+* Will transform into Faeling when submerged into Shimmer
 * Drops multiple Worms, rarely drops Golden Worm
 * Does not harm the player
 
@@ -109,6 +112,7 @@
 ![StingSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/StingSlime.png)
 
 * A scorpion-themed slime that comes in two colors
+* Will transform into Shimmer Slime when submerged into Shimmer
 * Can be captured with a Bug Net
 * Drops Stinger
 
@@ -162,6 +166,7 @@
 ![TurtleSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/TurtleSlime.png)
 
 * A Jungle Slime with a turtle shell on its head
+* Will transform into Shimmer Slime when submerged into Shimmer
 * Can be captured with a Bug Net
 * Does NOT drop Turtle Shell
 
@@ -201,6 +206,7 @@
 ![OceanSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/OceanSlime.png)
 
 * A bouyant slime that appears in salt water
+* Will transform into Shimmer Slime when submerged into Shimmer
 * Can be captured with a Bug Net
 
 ***
@@ -212,6 +218,8 @@
 
 * Friendly fish that flees when you enter water in its proximity
 * Can be killed for a random assortment of Cloud Blocks
+* Affected by Guide To Critter Companionship
+* Will transform into Faeling when submerged into Shimmer
 * Can be captured with a Bug Net
 * Does not harm the player
 
@@ -221,6 +229,7 @@
 ![YoungHarpy](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/YoungHarpy.png)
 
 * A friendly Harpy that wants to fly with you
+* Will transform into Faeling when submerged into Shimmer
 * Can be captured with a Bug Net
 * Does not harm the player
 
@@ -242,6 +251,7 @@
 ![HornedSlime](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/NPCCommonEntities/HornedSlime.png)
 
 * A pink slime with lava resistance
+* Will transform into Shimmer Slime when submerged into Shimmer
 * Can be captured with a Bug Net
 
 ***
@@ -262,6 +272,7 @@
 
 * A cute white slime that bounces in the Hallow
 * Affected by Guide To Critter Companionship
+* Will transform into Faeling when submerged into Shimmer
 * Can be captured with a Bug Net
 * Does not harm the player
 
