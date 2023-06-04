@@ -178,7 +178,9 @@
 
 ## Sold by NPCs
 
+### Silly Balloon Kit
 ![SillyBalloonKitItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SillyBalloonKitItem.png)
+
 ![SillyBalloonKit](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Accessories/SillyBalloonKit.png)
 * Inflate a fun party balloon to carry around
 * Left click to pick a different balloon
