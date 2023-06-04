@@ -5,6 +5,7 @@
 * Summons fractured souls to seek out enemies in combat. Frequency and intensity increases the lower your health gets
     * In combat: Has (been) hit (by) enemies within the last 5 seconds. Excludes the souls themselves
     * Fractured souls deal 30 damage
+* Transforms into Sigil of the Talon when thrown into Shimmer
 * Source: Drop from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
 
 ***
@@ -15,6 +16,7 @@
     * While in soul form, you cannot use items, you are immune to non-environmental damage (i.e. Spikes), you can fly, and your aggro is reduced
     * Cooldown ticks down even when not worn or worn in the vanity slot
     * Remaining cooldown in minutes can be seen in the tooltip
+* Transforms into Sigil of the Beak when thrown into Shimmer
 * Source: Drop from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
 
 ***
@@ -24,6 +26,7 @@
 * Allows your grappling hooks to deal damage when extending. Can hit up to 3 enemies
     * First hit deals 75% of your last held weapon's damage
     * Consecutive hits deal decreased damage
+* Transforms into Sigil of the Wing when thrown into Shimmer
 * Source: Drop from [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester)
 
 ***
