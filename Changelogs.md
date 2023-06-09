@@ -1,9 +1,19 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-June 4th, 2023 (1.4.4)
+June 9th, 2023 (1.4.4.1)
 ------------
 **==Latest preview version==**
+
+Preview maintenance.
+* FIXES
+    * Fixed Mod not working on preview
+    * Fixed Slime Handler Knapsack default slimes not appearing
+    * Fixed Boss Checklist compatibility not working
+
+------------
+June 4th, 2023 (1.4.4)
+------------
 
 Small size update porting the mod to 1.4.4, adding some new pets, and making the mod localizable
 
