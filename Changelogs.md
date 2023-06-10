@@ -8,7 +8,7 @@ June 9th, 2023 (1.4.4.2)
 Preview maintenance.
 * FIXES
     * Fixed Boss Checklist compatibility with newest version
-    * Fixed various enemies not tinting their color from Hunter Potion and some debuffs
+    * Fixed various enemies and critters not tinting their color from Hunter Potion and some debuffs
 
 ------------
 June 9th, 2023 (1.4.4.1)
