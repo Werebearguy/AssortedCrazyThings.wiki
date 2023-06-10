@@ -1,9 +1,18 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-June 9th, 2023 (1.4.4.1)
+June 9th, 2023 (1.4.4.2)
 ------------
 **==Latest preview version==**
+
+Preview maintenance.
+* FIXES
+    * Fixed Boss Checklist compatibility with newest version
+    * Fixed various enemies not tinting their color from Hunter Potion and some debuffs
+
+------------
+June 9th, 2023 (1.4.4.1)
+------------
 
 Preview maintenance.
 * FIXES
