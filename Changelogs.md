@@ -1,7 +1,7 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-June 9th, 2023 (1.4.4.2)
+June 10th, 2023 (1.4.4.2)
 ------------
 **==Latest preview version==**
 
