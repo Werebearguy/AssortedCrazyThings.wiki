@@ -1,9 +1,19 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-June 10th, 2023 (1.4.4.2)
+June 24th, 2023 (1.4.4.3)
 ------------
 **==Latest preview version==**
+
+Preview maintenance.
+* FIXES
+    * Now possible to achieve 100% Bestiary completion (several entities were bugged)
+    * Fixed several hostile entities which can be caught sometimes taking damage on spawn
+    * Fixed Lil Wraps not having a walking animation
+
+------------
+June 10th, 2023 (1.4.4.2)
+------------
 
 Preview maintenance.
 * FIXES
