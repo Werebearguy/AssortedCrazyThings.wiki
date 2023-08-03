@@ -1,7 +1,7 @@
 ## Update As We Work
 This is basically where we will say what we're working on.
 
-Current Status: Maintaining 1.4.4-preview release
+Current Status: post-1.4.4 mayhem
 
 ## To-Do List: Both
 * Nothing
@@ -13,4 +13,5 @@ Current Status: Maintaining 1.4.4-preview release
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 
 ## Premature Changelog
-Nothing
+* FIXES
+    * Fixed incompatibility with Stars Above
