@@ -7,3 +7,4 @@
 	* This is similar to how Etherian Mana does not disappear when in chests
 * Slime Beacon currently only works in singleplayer
 * Soul Savior Robe shows in full when riding a mount
+* Enemy spawns (and bestiary) may not work correctly on special world seeds like "don't dig up"
