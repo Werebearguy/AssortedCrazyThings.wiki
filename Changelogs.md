@@ -1,9 +1,27 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
+August 6th, 2023 (1.4.4.4)
+------------
+**==Latest stable version==**
+
+Maintenance.
+* FIXES
+    * Fixed Cute Slimes not spawning on the "don't dig up" seed
+    * Fixed Horned Slime spawning on the starting island on the "don't dig up" seed
+    * Fixed Godly Torch not dropping
+    * Fixed Soul Harvester not spawning gore on death
+    * Fixed glitches with various visual effects when the "Blood and Gore" setting is disabled
+    * Fixed incompatibility with Stars Above
+* CHANGES
+    * Nerfed Stone Soldier sword and contact damage
+    * [AoMM] Nerfed Bottle of Restless Eyes pet firerate
+* ADDITIONS
+    * Added Magic Storage Shadow Diamond to Soul Harvester loot on first defeat
+
+------------
 June 24th, 2023 (1.4.4.3)
 ------------
-**==Latest preview version==**
 
 Preview maintenance.
 * FIXES
