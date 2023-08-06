@@ -22,4 +22,6 @@ Current Status: post-1.4.4 mayhem
     * Fixed Cute Slimes not spawning on the "don't dig up" seed
     * Fixed Horned Slime spawning on the starting island on the "don't dig up" seed
     * Fixed Godly Torch not dropping
+    * Fixed Soul Harvester not spawning gore on death
+    * Fixed glitches with various visual effects when the "Blood and Gore" setting is disabled.
     * Fixed incompatibility with Stars Above
