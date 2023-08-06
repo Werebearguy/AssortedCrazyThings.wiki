@@ -13,5 +13,10 @@ Current Status: post-1.4.4 mayhem
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 
 ## Premature Changelog
+* ADDITIONS
+    * Added Magic Storage Shadow Diamond to Soul Harvester loot on first defeat
 * FIXES
+    * Fixed Cute Slimes not spawning on the "don't dig up" seed
+    * Fixed Horned Slime spawning on the starting island on the "don't dig up" seed
+    * Fixed Godly Torch not dropping
     * Fixed incompatibility with Stars Above
