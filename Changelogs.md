@@ -15,7 +15,7 @@ Preview Maintenance.
     * Sigil of the Wing now displays a blue outline on the health bar while invincible
     * All Demon Eye and Wandering Eye variants now count towards the vanilla (basic) Demon Eye and Wandering Eye kill counts in the bestiary
 * ADDITIONS
-    * Added [Soul Harvester Relic (Colored)](./wiki/Items;-Placeable#soul-harvester-relic)
+    * Added [Soul Harvester Relic (Colored)](./Items;-Placeable#soul-harvester-relic)
 
 ------------
 August 6th, 2023 (1.4.4.4)
