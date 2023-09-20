@@ -13,4 +13,13 @@ Current Status: post-1.4.4 mayhem
 * Update oldest sprites to look more fitting with newer content, to the wiki aswell -- IN PROGRESS
 
 ## Premature Changelog
-* Nothing
+Preview Maintenance.
+* FIXES
+    * Fixed silent error in logs when certain pets are summoned in multiplayer
+    * Fixed some entities not having the correct name on mouseover, lifeform analyzer, and bestiary
+* CHANGES
+    * Golden Extendo-Net now catches underworld critters
+    * Guide Voodoorang now affected by Bangarang mod
+    * All Demon Eye and Wandering Eye variants now count towards the vanilla (basic) Demon Eye and Wandering Eye kill counts in the bestiary
+* ADDITIONS
+    * Added Soul Harvester Relic (Colored)
