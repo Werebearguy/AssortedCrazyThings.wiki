@@ -1,6 +1,23 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
+Sep 20th, 2023 (1.4.4.5)
+------------
+**==Latest preview version==**
+
+Preview Maintenance.
+* FIXES
+    * Fixed silent error in logs when certain pets are summoned in multiplayer
+    * Fixed some entities not having the correct name on mouseover, lifeform analyzer, and bestiary
+* CHANGES
+    * Golden Extendo-Net now catches underworld critters
+    * Guide Voodoorang now affected by Bangarang mod
+    * Sigil of the Wing now displays a blue outline on the health bar while invincible
+    * All Demon Eye and Wandering Eye variants now count towards the vanilla (basic) Demon Eye and Wandering Eye kill counts in the bestiary
+* ADDITIONS
+    * Added [Soul Harvester Relic (Colored)](./wiki/Items;-Placeable#soul-harvester-relic)
+
+------------
 August 6th, 2023 (1.4.4.4)
 ------------
 **==Latest stable version==**
