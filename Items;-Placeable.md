@@ -64,6 +64,7 @@
 
 ### Soul Harvester Relic
 ![HarvesterRelic](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterRelic.png)
+* Colored variant can be crafted from the default one, and vice versa.
 * Dropped by [Soul Harvester](./NPCs;-Boss-Entities#soul-harvester) in Master Mode
 ![HarvesterRelicItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Placeable/HarvesterRelicItem.png)
 
