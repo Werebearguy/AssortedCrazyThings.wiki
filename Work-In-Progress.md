@@ -20,7 +20,7 @@ Preview Maintenance.
 * CHANGES
     * Golden Extendo-Net now catches underworld critters
     * Guide Voodoorang now affected by Bangarang mod
-    * All Demon Eye and Wandering Eye variants now count towards the vanilla (basic) Demon Eye and Wandering Eye kill counts in the bestiary
     * Sigil of the Wing now displays a blue outline on the health bar while invincible
+    * All Demon Eye and Wandering Eye variants now count towards the vanilla (basic) Demon Eye and Wandering Eye kill counts in the bestiary
 * ADDITIONS
     * Added Soul Harvester Relic (Colored)
