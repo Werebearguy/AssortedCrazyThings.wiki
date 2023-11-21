@@ -220,7 +220,7 @@
 ## Dropped from Enemies
 
 ### Satchel of Goodies
-![GoblinUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/GoblinUnderlingItem.png)
+![EagerUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EagerUnderlingItem.png)
 * 8 summon damage
 * Uses 10 mana
 * Drop: 100% chance to drop after Goblin Invasion is completed (if the player does not have it in the inventory already)
