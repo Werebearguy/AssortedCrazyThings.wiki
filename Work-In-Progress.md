@@ -22,6 +22,10 @@ Current Status: post-1.4.4 mayhem
         * Two new tiers (post-Wall of Flesh, post-Cultist)
         * Right Click functionality changed to cycle through classes (Melee -> Ranged -> Magic), each with their own attacks and armor
         * Reworked and expanded chatter
+    * Buffed Everglow Lantern and Everhallowed Lantern:
+        * Minions now don't lose track of the attacked enemy after dashing through tiles
+        * Everglow Lantern: Minions now use local i-frames
+        * Everhallowed Lantern: Soul of Fright now inflicts Venom instead of Poison
 * ADDITIONS:
     * General
         * Added Simplified Chinese localization (thanks GamMa!)
