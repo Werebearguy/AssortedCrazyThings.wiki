@@ -24,8 +24,8 @@ Current Status: post-1.4.4 mayhem
         * Reworked and expanded chatter
     * Buffed Everglow Lantern and Everhallowed Lantern:
         * Minions now don't lose track of the attacked enemy after dashing through tiles
-        * Everglow Lantern: Minions now use local i-frames
-        * Everhallowed Lantern: Soul of Fright now inflicts Venom instead of Poison
+        * Everglow Lantern: Minions now use local i-frames (it was static before)
+        * Everhallowed Lantern: Soul of Fright now inflicts Acid Venom instead of Poison
 * ADDITIONS:
     * General
         * Added Simplified Chinese localization (thanks GamMa!)
