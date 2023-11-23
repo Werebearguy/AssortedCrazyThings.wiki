@@ -4,7 +4,7 @@ This mod features an ingame config accessed by pressing the cog icon near the "?
 ### Client Config
 This config contains individual adjustments which won't affect the other player's experience if played on a server.
 
-* [Satches of Goodies](./Items;-Weapons#satchel-of-goodies) - Minion Options:
+* [Goblin Underlings](./Items;-Weapons#goblin-underlings) - Minion Options:
     * `Auto-summon`: Enable to auto-summon this minion upon spawning if the item is in your inventory. Defaults to `On`
     * `Armor progression`: Enable to show armor progression. Defaults to `On`
     * `Dialogue frequency`: Control how often this minion will display dialogue (in percent). 0 for off. Defaults to `100%`
