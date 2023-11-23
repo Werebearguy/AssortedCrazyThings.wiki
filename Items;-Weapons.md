@@ -222,12 +222,12 @@
 ### Goblin Underlings
 A set of minions resembling loyal goblins that fight by your side
 * Only one can be summoned (per item)
-* Will gain new attacks, stats, and visuals as the player progresses through the game (see tables below)
+* Will gain new attacks, stats, and visuals as the player progresses through the game (see [Stat Tables](./Items;-Weapons#stat-tables) below)
 * The class can be changed via right click (cycles through Melee -> Magic -> Ranged)
     * **Melee**: Will melee the target with a sword, but will throw darts if they cannot reach (with ranged attack speed penalty)
-    * **Ranged**: Will shoot arrows with a bow 
     * **Magic**: Will cast magic fireballs that inflict debuffs in an area around the impact
-    * Attack pattern, stats, and visuals change accordingly (see tables below)
+    * **Ranged**: Will shoot arrows with a bow
+    * Attack pattern, stats, and visuals change accordingly (see Stat Tables below)
 * 3 different personalities:
     * **Eager Underling**, summoned by Satchel of Goodies
     * **Serious Underling**, summoned by Well-Loved Doll
