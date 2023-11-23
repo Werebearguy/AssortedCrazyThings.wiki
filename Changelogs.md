@@ -1,11 +1,38 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
+Nov 23rd, 2023 (1.4.5)
+------------
+**==Latest stable version==**
+
+Goblin Underling overhaul.
+
+* FIXES:
+    * Fixed Everglow Lantern not having right click targeting functionality
+* CHANGES:
+    * Satchel of Goodies:
+        * Now a minion that uses minion slots
+        * Rebalanced to account for using a minion slot
+        * Two new tiers (post-Wall of Flesh, post-Cultist)
+        * Right Click functionality changed to cycle through classes (Melee -> Magic -> Ranged), each with their own attacks and armor
+        * Reworked and expanded chatter
+    * Buffed Everglow Lantern and Everhallowed Lantern:
+        * Minions now don't lose track of the attacked enemy after dashing through tiles
+        * Everglow Lantern: Minions now use local i-frames (it was static before)
+        * Everhallowed Lantern: Soul of Fright now inflicts Acid Venom instead of Poison
+* ADDITIONS:
+    * General
+        * Added Simplified Chinese localization (thanks GamMa!)
+    * Weapons
+        * [Dented Coin](./Items;-Weapons#dented-coin) and [Well-Loved Doll](./Items;-Weapons#well-loved-doll)
+            * Minion summoning weapons that function similarly to the Satchel of Goodies. These minions can be used alongside the Satchel of Goodies
+
+------------
 Sep 20th, 2023 (1.4.4.5)
 ------------
-**==Latest preview version==**
 
 Preview Maintenance.
+
 * FIXES
     * Fixed silent error in logs when certain pets are summoned in multiplayer
     * Fixed some entities not having the correct name on mouseover, lifeform analyzer, and bestiary
