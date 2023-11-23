@@ -220,6 +220,8 @@
 ## Dropped from Enemies
 
 ### Goblin Underlings
+![GoblinUnderlings](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/GoblinUnderlings.png)
+
 A set of minions resembling loyal goblins that fight by your side
 * Only one can be summoned (per item)
 * Will gain new attacks, stats, and visuals as the player progresses through the game (see [Stat Tables](./Items;-Weapons#stat-tables) below)
