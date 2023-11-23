@@ -219,27 +219,91 @@
 
 ## Dropped from Enemies
 
-### Satchel of Goodies
+### Goblin Underlings
+A set of minions resembling loyal goblins that fight by your side
+* Only one can be summoned (per item)
+* Will gain new attacks, stats, and visuals as the player progresses through the game (see tables below)
+* The class can be changed via right click (cycles through Melee -> Magic -> Ranged)
+    * **Melee**: Will melee the target with a sword, but will throw darts if they cannot reach (with ranged attack speed penalty)
+    * **Ranged**: Will shoot arrows with a bow 
+    * **Magic**: Will cast magic fireballs that inflict debuffs in an area around the impact
+    * Attack pattern, stats, and visuals change accordingly (see tables below)
+* 3 different personalities:
+    * **Eager Underling**, summoned by Satchel of Goodies
+    * **Serious Underling**, summoned by Well-Loved Doll
+    * **Shy Underling**, summoned by Dented Coin
+* Visual changes can be disabled in the mod's [configuration](./Config)
+* Will periodically talk to the player. Can be adjusted in the mod's configuration
+* Drop: 100% chance to drop after Goblin Invasion is completed. Chosen randomly based on the items the player already has. Requires completing the invasion 3 times to get all of them
+
+#### Stat Tables
+Notes:
+* Use Time reflects Attack Speed, less is faster
+* Armor Penetration (Armor Pen): Each 2 points is 1 more damage on targets with enough armor
+
+**Melee:**
+| Progression | Damage | Knockback | Use Time | Armor Pen | Extra |
+|---|---|---|---|---|---|
+| Base | 8 | 1.5 | 22 | 0 | - |
+| Eye of Cthulhu | 11 | 1.8 | 22 | 0 | - |
+| Brain of Cthulhu/Eater of Worlds | 12 | 2.1 | 22 | 5 | - |
+| Skeletron | 13 | 2.4 | 18 | 5 | - |
+| Wall of Flesh | 19 | 2.7 | 18 | 10 | - |
+| Any Mechanical Boss | 22 | 3 | 18 | 10 | - |
+| Plantera | 24 | 3.3 | 14 | 10 | Gains Terra Blade ranged attack, no ranged attack speed penalty |
+| Lunatic Cultist | 24 | 3.6 | 14 | 10 | Gains Daybreak ranged attack, no ranged attack speed penalty |
+
+**Magic:**
+
+One tier's attack stats are determined as follows:
+* All values matching current progression tier
+* Inflicted debuff is cycled between all previous tiers and current tier (for prehm or hm). Example: Plantera tier would cycle between Hellfire, Frostbite, and Cursed Inferno
+
+| Progression | Damage | Knockback | Use Time | Armor Pen | Debuff | Duration | Radius |
+|---|---|---|---|---|---|---|---|
+| Base | 14 | 1.5 | 48 | 0 | On Fire! (4 dps) | 3s | 3 Tiles |
+| Eye of Cthulhu | 21 | 1.8 | 48 | 0 | On Fire! (4 dps) | 4s | 3.5 Tiles |
+| Brain of Cthulhu/Eater of Worlds | 21 | 2.1 | 44 | 5 | Frostburn (8 dps) | 5s | 4 Tiles |
+| Skeletron | 20 | 2.4 | 44 | 5 | Shadowflame (15 dps) | 6s | 5 Tiles |
+| Wall of Flesh | 32 | 2.4 | 40 | 10 | Hellfire (15 dps) | 3s | 6 Tiles |
+| Any Mechanical Boss | 35 | 2.7 | 40 | 10 | Frostbite (25 dps) | 4s | 6.5 Tiles |
+| Plantera | 41 | 3 | 36 | 10 | Cursed Inferno (24 dps) | 5s | 7 Tiles |
+| Lunatic Cultist | 46 | 3.4 | 32 | 10 | Oiled (x2 debuffs' dps) | 6s | 7.5 Tiles |
+
+**Ranged:**
+| Progression | Damage | Knockback | Use Time | Armor Pen | Extra |
+|---|---|---|---|---|---|
+| Base | 9 | 1.5 | 32 | 2 | Wooden Arrows |
+| Eye of Cthulhu | 12 | 1.8 | 32 | 4 | Flaming Arrows |
+| Brain of Cthulhu/Eater of Worlds | 13 | 2.1 | 28 | 6 | Jester Arrows |
+| Skeletron | 14 | 2.4 | 28 | 8 | Unholy Arrows |
+| Wall of Flesh | 20 | 2.4 | 24 | 10 | Unholy Arrows |
+| Any Mechanical Boss | 24 | 2.7 | 20 | 10 | Hellfire Arrows |
+| Plantera | 24 | 3 | 16 | 10 | Holy Arrows |
+| Lunatic Cultist | 27 | 3 | 12 | 10 | Vortex Blaster |
+
+#### Satchel of Goodies
 ![EagerUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/EagerUnderlingItem.png)
 * 8 summon damage
 * Uses 10 mana
-* Drop: 100% chance to drop after Goblin Invasion is completed (if the player does not have it in the inventory already)
-* Summons a Goblin Underling to fight for you
-* Notes:
-    * Does not occupy a minion slot. Only one can be summoned
-    * The summoned underling will gain new stats and visuals as the player progresses through the game (see table below)
-    * Visual changes can be disabled in the mod's [configuration](./Config)
-    * The summoned underling will periodically talk to the player. Can be adjusted in the mod's configuration
-    * The underling will attempt to melee her target, but will throw darts if she cannot reach (with ranged attack speed penalty)
-* Stats and progression table (based on strongest beaten boss):
+* Summons an eager underling to fight for you
+* Starts as the Melee class
+* 'Inside, there's a spiky ball, a coin, and a... moon?'
 
-| Progression | Damage | Knockback | "Attack Speed" (Use Time) | Armor Penetration | Extra |
-|---|---|---|---|---|---|
-| Base | 8 | 1.5 | 22 | 0 | - |
-| Eye of Cthulhu | 10 | 1.8 | 22 | 0 | - |
-| Brain of Cthulhu/Eater of Worlds | 12 | 2.1 | 22 | 0 | - |
-| Skeletron | 14 | 2.4 | 18 | 10 | - |
-| Any Mechanical Boss | 24 | 2.7 | 18 | 10 | - |
-| Plantera | 28 | 3 | 14 | 10 | Gains Terra Blade ranged attack, no ranged attack speed penalty |
+#### Well-Loved Doll
+![SeriousUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/SeriousUnderlingItem.png)
+* 14 summon damage
+* Uses 10 mana
+* Summons a serious underling to fight for you
+* Starts as the Magic class
+* 'A simple voodoo doll made of loose straw and hay.'
+
+#### Dented Coin
+![ShyUnderlingItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/ShyUnderlingItem.png)
+* 9 summon damage
+* Uses 10 mana
+* Summons a shy underling to fight for you
+* Starts as the Ranged class
+* 'This coin has been used as target practice for a long time'
 
 ***
