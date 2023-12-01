@@ -1,9 +1,24 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-Nov 23rd, 2023 (1.4.5)
+Dec 1st, 2023 (1.4.6)
 ------------
 **==Latest stable version==**
+**==Latest preview version==**
+
+Russian localization.
+
+* FIXES:
+    * Fixed Goblin Underling Ranged classes' Jester's Arrows flying past the target
+    * Fixed Sigil of the Wing displaying the wrong cooldown duration
+    * Fixed some typos
+* ADDITIONS:
+    * General
+        * Added Russian localization (thanks GodHybrid!)
+
+------------
+Nov 23rd, 2023 (1.4.5)
+------------
 
 Goblin Underling overhaul.
 
