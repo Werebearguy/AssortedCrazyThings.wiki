@@ -1,10 +1,19 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-Dec 1st, 2023 (1.4.6)
+Dec 10th, 2023 (1.4.6.1)
 ------------
 **==Latest stable version==**
 **==Latest preview version==**
+
+Hotfix.
+
+* FIXES:
+    * Fixed Wyvern Campfire and Star Rod not dropping when turned off
+
+------------
+Dec 1st, 2023 (1.4.6)
+------------
 
 Russian localization.
 
