@@ -1,10 +1,39 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-Dec 10th, 2023 (1.4.6.1)
+Mar 9th, 2024 (1.4.6.2)
 ------------
 **==Latest stable version==**
+
 **==Latest preview version==**
+
+Minor update to flesh out some things
+
+* FIXES:
+    * Fixed Possessed Goldfish name swap on "Crimson" and "Corruption" alternate costumes
+    * Fixed Possessed Goldfish facing the wrong way when swimming
+
+* ADDITIONS:
+    * Pets
+        * Woby now has an AoMM version with a different appearance
+    * Pet Vanity
+        * Added new appearances to several pets, found when using the Costume Suitcase:
+            * Ocean Slime (dedicated to GodHybrid)
+
+* CHANGES:
+    * Sigil of the Talon now prevents the grappling hook from latching onto a tile if atleast one enemy was hit
+    * Goblin Underling items can now be transmuted into one another via Shimmer
+        * Satchel of Goodies -> Well-Loved Doll -> Dented Coin -> repeat
+    * Goblin Underlings now have visible rocket boots displayed based on the progression tier. This can be disabled in the configuration
+    * Enchanted Sword (vanity pet) is now a light pet and emits light
+        * Updated its glow to be more visually pleasing
+        * As a consequence, it loses its AoMM version
+    * Modified the sprites for the following Minions:
+        * Drone Controller drones
+
+------------
+Dec 10th, 2023 (1.4.6.1)
+------------
 
 Hotfix.
 
