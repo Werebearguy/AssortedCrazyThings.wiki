@@ -501,16 +501,6 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 
 ***
 
-### Enchanted Sword
-![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/EnchantedSword.png)
-
-* AoMM version: Flying Melee. Flies into and swings at enemies
-* Crafted at a Demon Altar with Enchanted Sword x1
-* Summoned via Enchanted Sword
-![EnchantedSwordItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSwordItem.png)
-
-***
-
 ### Explosive Bunny
 ![DynamiteBunny](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/DynamiteBunny.png)
 
@@ -630,6 +620,16 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
     * Crafted at a Demon Altar with Torch x999 + Life Crystal x1 (Only if Torch God's Favor was already used)
 * Summoned via Godly Torch
 ![TorchGodLightPetItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/TorchGodLightPetItem.png)
+
+***
+
+### Enchanted Sword
+![EnchantedSword](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/EnchantedSword.png)
+
+* AoMM version: Flying Melee. Flies into and swings at enemies
+* Crafted at a Demon Altar with Enchanted Sword x1
+* Summoned via Enchanted Sword
+![EnchantedSwordItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/EnchantedSwordItem.png)
 
 ***
 
