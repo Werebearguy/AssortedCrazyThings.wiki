@@ -389,6 +389,7 @@ See the [NPCs: Common Entities](./NPCs;-Common-Entities) wiki page to learn wher
 ![Woby](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Woby.png)
 
 * Rare drop from Deerclops
+* AoMM version: Changes appearance to "Big Woby". Ground Melee. Charges at enemies
 * Summoned via Dog Lover's Badge
 ![WobyItem](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Pets/Items/WobyItem.png)
 
