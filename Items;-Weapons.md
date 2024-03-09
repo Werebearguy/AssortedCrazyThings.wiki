@@ -237,6 +237,7 @@ A set of minions resembling loyal goblins that fight by your side
 * Visual changes can be disabled in the mod's [configuration](./Config)
 * Will periodically talk to the player. Can be adjusted in the mod's configuration
 * Drop: 100% chance to drop after Goblin Invasion is completed. Chosen randomly based on the items the player already has. Requires completing the invasion 3 times to get all of them
+* Items can be transmuted into one another via Shimmer: Satchel of Goodies -> Well-Loved Doll -> Dented Coin -> repeat
 
 #### Stat Tables
 Notes:
