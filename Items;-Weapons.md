@@ -28,13 +28,12 @@
 
 ### Breath of Spazmatism
 ![BreathOfSpazmatism](https://raw.githubusercontent.com/Werebearguy/AssortedCrazyThings/master/Wiki/Weapons/BreathOfSpazmatism.png)
-* 35 ranged damage
+* 38 ranged damage
 * 4% critical strike chance
-* Insanely fast speed
+* Average speed
 * Extremely weak knockback
-* Fires a stream of cursed flames
-    * Uses gel as ammo
-    * has a 80% chance to not consume ammo
+* Uses gel to fire a stream of cursed flames
+* Ignores 15 points of enemy Defense
 * Recipe: Crafted at any Hardmode Anvil with Flamethrower x1 + Hallowed Bar x5 + Soul of Sight x5
 
 ***
