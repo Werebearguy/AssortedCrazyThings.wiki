@@ -1,11 +1,27 @@
 You can find the changelogs on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/changelog/2795859323) too.
 
 ------------
-Mar 9th, 2024 (1.4.6.2)
+May 16th, 2024 (1.4.6.3)
 ------------
 **==Latest stable version==**
 
 **==Latest preview version==**
+
+Small update to address feedback from players
+
+* FIXES:
+    * Fixed some effects not applying properly on sentry damage
+    * Fixed Infinity Rocket not working with Celebration MK2 and other fancy rocket launchers
+    * Fixed Young Harpy being damageable even with Guide to Critter Companionship active
+    * Fixed Animated (Spell) Tome enemies not facing in the direction they are moving
+
+* CHANGES:
+    * Changed Animated Tome, Chunky, Meatball, Horned Slime, Ocean Slime, Sting Slime, and Turtle Slime to be actual critters with 5 health and 0 damage
+    * Changed Breath of Spazmatism to match 1.4.4 Flamethrower visuals and functionality. This results in a ~100% buff overall
+
+------------
+Mar 9th, 2024 (1.4.6.2)
+------------
 
 Minor update to flesh out some things
 
