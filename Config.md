@@ -19,7 +19,7 @@ Most of this config contains toggles that let you control content added by this 
 * `Cute Slimes`: Toggles all [Cute Slime](./NPCs;-Common-Entities#cute-slimes) content, such as the [pets](./Items;-Pets#cute-slimes) and their [vanity](./Items;-Pet-Vanity#cute-slime-vanity). Defaults to `Off`
     * Takes precedence over more specific configs
 * `Hostile`: Harmful entities - This includes pets obtained by catching. Defaults to `On`
-* `Friendly`: Harmful entities - Harmless entities - This includes pets obtained by catching. Defaults to `On`
+* `Friendly`: Harmless entities - This includes pets obtained by catching. Defaults to `On`
 * `Dropped Pets`: Pets that drop from hostile entities. Defaults to `On`
 * `Other Pets`: Pets that are crafted, sold, or otherwise obtained - This does not include NPCs caught as pets. Defaults to `On`
 * `Weapons`: Items that deal damage - Includes ammunition. Defaults to `On`
