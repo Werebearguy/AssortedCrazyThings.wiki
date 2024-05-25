@@ -7,7 +7,7 @@ This config contains individual adjustments which won't affect the other player'
 * [Goblin Underlings](./Items;-Weapons#goblin-underlings) - Minion Options:
     * `Auto-summon`: Enable to auto-summon this minion upon spawning if the item is in your inventory. Defaults to `On`
     * `Armor progression`: Enable to show armor progression. Defaults to `On`
-    * `Rocket Boots`: Enable to show rocket boots (with progression) while flying
+    * `Rocket Boots`: Enable to show rocket boots (with progression) while flying. Defaults to `On`
     * `Dialogue frequency`: Control how often this minion will display dialogue (in percent). 0 for off. Defaults to `100%`
 
 ### Content Config (Server)
