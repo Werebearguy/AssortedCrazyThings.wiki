@@ -1,4 +1,4 @@
-# Cross-Mod Provided Support
+# Cross Mod Provided Support
 This mod provides ways for other mods to access, add, or modify things about this mod.
 
 ## Mod.Call
